@@ -1,0 +1,10 @@
+{
+  "title": "SAM-3 Dual-Zero Conoid",
+  "upload_type": "software",
+  "description": "SAM-3 / Dual-Zero framework, originated by Shawn Lee Dykes: geometric and spectral research on a right conoid with Dual-Zero regularisation, with the hardening documents (docs/hardening) and their reproducible scripts and tests. Exploratory research; see each document's stated assumptions and caveats.",
+  "creators": [
+    {"name": "Dykes, Shawn Lee"}
+  ],
+  "access_right": "open",
+  "keywords": ["SAM-3", "Dual-Zero", "noncommutative geometry", "spectral action", "Pati-Salam", "conoid"]
+}
