@@ -60,4 +60,7 @@ def figure():
     fig.tight_layout()
     fig.savefig(FIG, dpi=120)
     shutil.copy(FIG, FIG_DOC)
+    # doc 77 (e): also write a text SVG copy (the GitHub API mirror can only publish text files)
+    plt.rcParams["svg.fonttype"] = "none"
+    fig.savefig(FIG_DOC[:-4] + ".svg")
     print("figure", FIG_DOC)

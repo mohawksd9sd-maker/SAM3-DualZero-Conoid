@@ -1,0 +1,50 @@
+{
+ "A_regulator_universality_S4_scalar": {
+  "Gaussian e^{-x}": {
+   "c0": 0.322222092528601,
+   "ratio_to_29_90": 0.9999995975025548
+  },
+  "Gaussian e^{-x} + DZ Reg2 pairing": {
+   "c0": 0.3222220467716171,
+   "ratio_to_29_90": 0.999999455498122
+  },
+  "e^{-x^2}": {
+   "c0": 0.3222224465770785,
+   "ratio_to_29_90": 1.0000006962736918
+  },
+  "e^{-x^2} + DZ Reg2 pairing": {
+   "c0": 0.322222523962926,
+   "ratio_to_29_90": 1.0000009364366669
+  },
+  "(1+x)^{-6}": {
+   "c0": 0.3222073304605305,
+   "ratio_to_29_90": 0.9999537841878533
+  },
+  "(1+x)^{-6} + DZ Reg2 pairing": {
+   "c0": 0.322203688593339,
+   "ratio_to_29_90": 0.9999424818413968
+  },
+  "Gaussian with F(0)=1+|eps(2)| (IR shifted)": {
+   "c0": 0.3968970768035715,
+   "ratio_to_29_90": 1.231749548700739
+  }
+ },
+ "B_sen_inputs": {
+  "C_local pure gravity": "212/45",
+  "per ln A: S_mixed": "106/45",
+  "S_mc": "167/90",
+  "S_singlet": "77/90",
+  "inputs": "field content (n_S, n_V, n_F, n_3/2, graviton 424 from its own a_4) + N_C, N_R (symmetries)"
+ },
+ "C_numerology_control": {
+  "n_constants": 9,
+  "hits_DZ": 3,
+  "examples": [
+   "2/1*w0 = 1.85400 ~ 167/90 1.85556",
+   "8/1*|eps2| = 1.85400 ~ 167/90 1.85556",
+   "5/7*sum|eps| = 0.85502 ~ 77/90 0.85556"
+  ],
+  "random_constants_mean_hits": 1.8975,
+  "random_p_ge": 0.295
+ }
+}
