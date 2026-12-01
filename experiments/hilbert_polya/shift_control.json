@@ -1,0 +1,16 @@
+{
+ "80x128": {
+  "n": 1556,
+  "unshifted": 0.38036071286995704,
+  "shifted_mean": 0.33731162109817875,
+  "shifted_sd": 0.017168903474241475,
+  "fraction_of_shifts_closer": 0.99
+ },
+ "96x192": {
+  "n": 2100,
+  "unshifted": 0.31873588370687056,
+  "shifted_mean": 0.3231933137838619,
+  "shifted_sd": 0.011650984350223773,
+  "fraction_of_shifts_closer": 0.385
+ }
+}
