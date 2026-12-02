@@ -1,0 +1,35 @@
+LSP ~o1 mass 7379.621
+MASS ~o1 7379.621
+MASS ~l1 8232.972
+MASS ~L1 8232.972
+MASS ~o2 10703.862
+MASS ~1+ 10704.020
+Wrong particle name '~n3'
+MASS ~n3 0.000
+MASS ~l2 14392.105
+MASS ~eL 16876.967
+MASS ~eR 14954.984
+MASS ~mL 16870.689
+MASS ~mR 14940.665
+MASS ~ne 16876.437
+MASS ~nm 16870.159
+MASS ~o3 10705.015
+MASS ~o4 13100.734
+MASS ~2+ 13100.897
+MASS ~g 28820.019
+Zn11..14 0.99995 -0.00009 0.00832 -0.00590
+OMEGA_NOCOANN Xf=20.8869 Omega=1.121080e+02 err=0
+OMEGA_FAST Xf=21.2924 Omega=1.027521e+02 err=0
+OMEGA_FULL Xf=21.2955 Omega=1.027145e+02 err=0
+# Channels which contribute to 1/(omega) more than 1%.
+# Relative contributions in % are displayed
+   19% ~o1 ~o1 ->W+ H- 
+   19% ~o1 ~o1 ->W- H+ 
+   19% ~o1 ~o1 ->h H3 
+   18% ~o1 ~o1 ->Z H 
+    6% ~o1 ~o1 ->l L 
+    5% ~o1 ~l1 ->A l 
+    2% ~o1 ~l1 ->nl H- 
+    2% ~o1 ~o1 ->m M 
+    2% ~o1 ~o1 ->e E 
+    2% ~o1 ~l1 ->Z l 
