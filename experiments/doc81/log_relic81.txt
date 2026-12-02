@@ -1,0 +1,5 @@
+out_0.75_+0.0.txt      LSP ~l1 6956 stau1 6956 (ratio 1.000) Omega h2: no-coann 5.06, full 5.83 (x49 over 0.12)
+out_0.75_-0.6.txt      LSP ~l1 6101 stau1 6101 (ratio 1.000) Omega h2: no-coann 3.53, full 3.54 (x30 over 0.12)
+out_0.90_+0.0.txt      LSP ~o1 7380 stau1 8233 (ratio 1.116) Omega h2: no-coann 112, full 103 (x856 over 0.12)
+out_0.90_-0.6.txt      LSP ~o1 7394 stau1 7505 (ratio 1.015) Omega h2: no-coann 124, full 32.3 (x269 over 0.12)
+out_1.00_-0.6.txt      LSP ~o1 7404 stau1 8455 (ratio 1.142) Omega h2: no-coann 125, full 119 (x994 over 0.12)

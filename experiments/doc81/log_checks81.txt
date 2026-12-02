@@ -1,0 +1,47 @@
+{
+ "a_width_goldstino_limit": [
+  {
+   "m": 1345.0,
+   "mG": 22.8,
+   "ratio_doc76_over_goldstino": 0.9988510585056525
+  },
+  {
+   "m": 4417.0,
+   "mG": 25.0,
+   "ratio_doc76_over_goldstino": 0.9998718660126061
+  },
+  {
+   "m": 6101.0,
+   "mG": 25.4,
+   "ratio_doc76_over_goldstino": 0.9999306711361129
+  }
+ ],
+ "b_matter_parity": {
+  "Hu Q U": 1,
+  "Hd Q D": 1,
+  "Hd L E": 1,
+  "mu Hu Hd": 1,
+  "L L E": -1,
+  "L Q D": -1,
+  "U D D": -1,
+  "kappa L Hu": -1
+ },
+ "c_r_reference": {
+  "poisson": 0.38606293731808367,
+  "goe": 0.532405455001455,
+  "gue": 0.5992013364664054,
+  "poisson_exact": 0.3862943611198906,
+  "doc79_values": {
+   "poisson": 0.386,
+   "goe": 0.531,
+   "gue": 0.6,
+   "gse": 0.674,
+   "source": "doc 79 table, Atas et al. 2013"
+  }
+ },
+ "d_sommerfeld_estimate": {
+  "photon alpha(m)=1/128": 1.0346649262020007,
+  "photon + Higgs-exchange alpha_eff=0.03": 1.1373769241921725,
+  "generous alpha_eff=0.1": 1.5020436632533272
+ }
+}

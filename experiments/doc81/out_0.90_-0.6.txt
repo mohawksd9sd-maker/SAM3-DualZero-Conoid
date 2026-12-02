@@ -1,0 +1,73 @@
+PROCESS: ~o1,~o1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: Z->2*x
+PROCESS: h->2*x
+PROCESS: W+->2*x
+PROCESS: h->W+,e,Ne
+Delete diagrams with W+<1
+PROCESS: h->Z,ne,Ne
+Delete diagrams with Z<1
+PROCESS: H->2*x
+PROCESS: H3->2*x
+PROCESS: H-->2*x
+PROCESS: ~o1,~l1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~l1,~l1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~l1,~L1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~o1,~o2->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~o1,~o3->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~o2,~l1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~1+,~o1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~1+,~l1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~1+,~L1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~o3,~l1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~o1,~o4->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~o4,~l1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~2+,~o1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~2+,~l1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+PROCESS: ~2+,~L1->AllEven,1*x{A,Z,W+,W-,G,ne,Ne,e,E,nm,Nm,m,M,nl,Nl,l,L,u,U,d,D,s,S,c,C,t,T,b,B,h,H,H3,H+,H-
+LSP ~o1 mass 7394.252
+MASS ~o1 7394.252
+MASS ~l1 7505.466
+MASS ~L1 7505.466
+MASS ~o2 12523.916
+MASS ~1+ 12524.186
+Wrong particle name '~n3'
+MASS ~n3 0.000
+MASS ~l2 14207.341
+MASS ~eL 16882.116
+MASS ~eR 14957.656
+MASS ~mL 16876.188
+MASS ~mR 14944.136
+MASS ~ne 16881.587
+MASS ~nm 16875.659
+MASS ~o3 12528.890
+MASS ~o4 13135.424
+MASS ~2+ 13135.589
+MASS ~g 28829.051
+Zn11..14 0.99998 -0.00005 0.00561 -0.00341
+OMEGA_NOCOANN Xf=20.8229 Omega=1.235285e+02 err=0
+OMEGA_FAST Xf=22.9688 Omega=3.226368e+01 err=0
+OMEGA_FULL Xf=22.9693 Omega=3.226197e+01 err=0
+# Channels which contribute to 1/(omega) more than 1%.
+# Relative contributions in % are displayed
+   19% ~l1 ~l1 ->l l 
+   14% ~o1 ~l1 ->A l 
+    9% ~l1 ~L1 ->H+ H- 
+    5% ~l1 ~L1 ->A A 
+    5% ~o1 ~l1 ->nl H- 
+    4% ~l1 ~L1 ->H3 H3 
+    4% ~l1 ~L1 ->H H 
+    4% ~o1 ~l1 ->Z l 
+    4% ~l1 ~L1 ->W+ W- 
+    3% ~l1 ~L1 ->A Z 
+    3% ~o1 ~o1 ->W+ H- 
+    3% ~o1 ~o1 ->W- H+ 
+    3% ~o1 ~o1 ->h H3 
+    3% ~o1 ~o1 ->Z H 
+    2% ~o1 ~l1 ->l H 
+    2% ~o1 ~l1 ->l H3 
+    2% ~l1 ~L1 ->Z Z 
+    2% ~l1 ~L1 ->h h 
+    1% ~l1 ~L1 ->W+ H- 
+    1% ~l1 ~L1 ->W- H+ 
+    1% ~l1 ~L1 ->h H 
+    1% ~l1 ~L1 ->Z H3 

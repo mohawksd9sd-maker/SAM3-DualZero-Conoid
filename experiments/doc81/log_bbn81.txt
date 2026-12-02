@@ -1,0 +1,20 @@
+r2_0.5_0      m(SS)= 5023 Omega_stau h2=2.95 kappa_ours=0.426 (doc76: 0.4-1.5) m(doc77)= 4417 mGmax(had,worst)=300.0 mGmax(NTP)=232
+    benchmark  m_G=  25.0 tau=    0.22 s had ratio 0.0022-0.011 (pass/pass) [doc77 0.0021-0.039] tau-meson 0.00062 Omega_NTP h2=0.0129
+    mG=100     m_G= 100.0 tau=    3.51 s had ratio 0.013-0.063 (pass/pass) [doc77 0.012-0.22] tau-meson 0.0025 Omega_NTP h2=0.0516
+    SMDR benchmark m_G=  14.3 tau=    1.01 s had ratio 0.0023-0.011 (pass/pass) [doc77 0.0021-0.04] tau-meson 0.00046 Omega_NTP h2=0.00434
+r2_0.75_-0.2  m(SS)= 7570 Omega_stau h2=7.04 kappa_ours=0.447 (doc76: 0.4-1.5) m(doc77)= 6101 mGmax(had,worst)=300.0 mGmax(NTP)=160
+    benchmark  m_G=  25.4 tau=  0.0451 s had ratio 0.0011-0.0054 (pass/pass) [doc77 0.00097-0.018] tau-meson 0.00083 Omega_NTP h2=0.0191
+    mG=100     m_G= 100.0 tau=   0.697 s had ratio 0.017-0.087 (pass/pass) [doc77 0.016-0.29] tau-meson 0.0022 Omega_NTP h2=0.0749
+    SMDR benchmark m_G=  14.4 tau=    0.21 s had ratio 0.0012-0.0061 (pass/pass) [doc77 0.0011-0.02] tau-meson 0.00041 Omega_NTP h2=0.00632
+b2_0.3_-0.6   m(SS)= 1440 Omega_stau h2=0.0819 kappa_ours=0.144 (doc76: 0.4-1.5) m(doc77)= 1345 mGmax(had,worst)=28.771077539338968 mGmax(NTP)=2259
+    benchmark  m_G=  22.8 tau=    69.6 s had ratio 0.056-0.28 (pass/marginal) [doc77 0.16-2.9] tau-meson 0.0044 Omega_NTP h2=0.00121
+    mG=100     m_G= 100.0 tau=1.37e+03 s had ratio 3.7-18 (EXCLUDED/EXCLUDED) [doc77 10-1.9e+02] tau-meson 0.33 Omega_NTP h2=0.00531
+    SMDR benchmark m_G=  13.4 tau=     295 s had ratio 0.27-1.4 (marginal/EXCLUDED) [doc77 0.76-14] tau-meson 0.022 Omega_NTP h2=0.00043
+b2_0.8_-0.6   m(SS)= 6466 Omega_stau h2=4.2 kappa_ours=0.366 (doc76: 0.4-1.5) m(doc77)= 5321 mGmax(had,worst)=300.0 mGmax(NTP)=225
+    benchmark  m_G=  23.9 tau=  0.0786 s had ratio 0.00064-0.0032 (pass/pass) [doc77 0.0007-0.013] tau-meson 0.00052 Omega_NTP h2=0.0128
+    mG=100     m_G= 100.0 tau=    1.38 s had ratio 0.014-0.069 (pass/pass) [doc77 0.015-0.28] tau-meson 0.0019 Omega_NTP h2=0.0534
+    SMDR benchmark m_G=  13.7 tau=   0.353 s had ratio 0.0017-0.0087 (pass/pass) [doc77 0.0019-0.035] tau-meson 0.00034 Omega_NTP h2=0.00435
+b2_0_0        m(SS)= 2694 Omega_stau h2=0.421 kappa_ours=0.211 (doc76: 0.4-1.5) m(doc77)= 2466 mGmax(had,worst)=92.90491516492385 mGmax(NTP)=839
+    benchmark  m_G=  24.4 tau=    3.84 s had ratio 0.0014-0.0068 (pass/pass) [doc77 0.0026-0.048] tau-meson 0.0004 Omega_NTP h2=0.00349
+    mG=100     m_G= 100.0 tau=    64.9 s had ratio 0.35-1.7 (marginal/EXCLUDED) [doc77 0.66-12] tau-meson 0.018 Omega_NTP h2=0.0143
+    SMDR benchmark m_G=  14.0 tau=    17.2 s had ratio 0.00044-0.0022 (pass/pass) [doc77 0.00083-0.016] tau-meson 0.00043 Omega_NTP h2=0.00119
