@@ -1,0 +1,121 @@
+{
+ "tool": "micrOMEGAs 6.2.4 (Zenodo 15676046, md5 348dd32d5dc328d038a700ede4bf2401), MSSM model, relic81.c",
+ "cosmology": "standard radiation-dominated freeze-out, T_R >> T_f, no entropy injection",
+ "rows": [
+  {
+   "file": "out_0.75_+0.0.txt",
+   "lsp": "~l1",
+   "m_lsp": 6956.089,
+   "m_stau1": 6956.089,
+   "m_chi2": 11179.385,
+   "m_cha1": 11179.583,
+   "bino_fraction_Zn11": 0.99996,
+   "xf": 23.661,
+   "omega_no_coann": 5.058097,
+   "omega_fast": 5.833067,
+   "omega_full": 5.832567,
+   "channels": [
+    "32% ~l1 ~l1 ->l l",
+    "18% ~l1 ~L1 ->H+ H-",
+    "9% ~l1 ~L1 ->A A",
+    "9% ~l1 ~L1 ->H3 H3",
+    "9% ~l1 ~L1 ->H H",
+    "6% ~l1 ~L1 ->A Z",
+    "5% ~l1 ~L1 ->W+ W-",
+    "3% ~l1 ~L1 ->Z Z"
+   ]
+  },
+  {
+   "file": "out_0.75_-0.6.txt",
+   "lsp": "~l1",
+   "m_lsp": 6101.36,
+   "m_stau1": 6101.36,
+   "m_chi2": 12927.656,
+   "m_cha1": 12927.782,
+   "bino_fraction_Zn11": 0.99998,
+   "xf": 24.0871,
+   "omega_no_coann": 3.534085,
+   "omega_fast": 3.544682,
+   "omega_full": 3.544194,
+   "channels": [
+    "29% ~l1 ~l1 ->l l",
+    "14% ~l1 ~L1 ->W+ W-",
+    "8% ~l1 ~L1 ->A A",
+    "8% ~l1 ~L1 ->H+ H-",
+    "8% ~l1 ~L1 ->Z Z",
+    "7% ~l1 ~L1 ->h h",
+    "5% ~l1 ~L1 ->A Z",
+    "4% ~l1 ~L1 ->H3 H3"
+   ]
+  },
+  {
+   "file": "out_0.90_+0.0.txt",
+   "lsp": "~o1",
+   "m_lsp": 7379.621,
+   "m_stau1": 8232.972,
+   "m_chi2": 10703.862,
+   "m_cha1": 10704.02,
+   "bino_fraction_Zn11": 0.99995,
+   "xf": 21.2955,
+   "omega_no_coann": 112.108,
+   "omega_fast": 102.7521,
+   "omega_full": 102.7145,
+   "channels": [
+    "19% ~o1 ~o1 ->W+ H-",
+    "19% ~o1 ~o1 ->W- H+",
+    "19% ~o1 ~o1 ->h H3",
+    "18% ~o1 ~o1 ->Z H",
+    "6% ~o1 ~o1 ->l L",
+    "5% ~o1 ~l1 ->A l",
+    "2% ~o1 ~l1 ->nl H-",
+    "2% ~o1 ~o1 ->m M"
+   ]
+  },
+  {
+   "file": "out_0.90_-0.6.txt",
+   "lsp": "~o1",
+   "m_lsp": 7394.252,
+   "m_stau1": 7505.466,
+   "m_chi2": 12523.916,
+   "m_cha1": 12524.186,
+   "bino_fraction_Zn11": 0.99998,
+   "xf": 22.9693,
+   "omega_no_coann": 123.5285,
+   "omega_fast": 32.26368,
+   "omega_full": 32.26197,
+   "channels": [
+    "19% ~l1 ~l1 ->l l",
+    "14% ~o1 ~l1 ->A l",
+    "9% ~l1 ~L1 ->H+ H-",
+    "5% ~l1 ~L1 ->A A",
+    "5% ~o1 ~l1 ->nl H-",
+    "4% ~l1 ~L1 ->H3 H3",
+    "4% ~l1 ~L1 ->H H",
+    "4% ~o1 ~l1 ->Z l"
+   ]
+  },
+  {
+   "file": "out_1.00_-0.6.txt",
+   "lsp": "~o1",
+   "m_lsp": 7404.446,
+   "m_stau1": 8455.227,
+   "m_chi2": 12195.56,
+   "m_cha1": 12195.815,
+   "bino_fraction_Zn11": 0.99998,
+   "xf": 21.0207,
+   "omega_no_coann": 124.8758,
+   "omega_fast": 119.348,
+   "omega_full": 119.3235,
+   "channels": [
+    "20% ~o1 ~o1 ->W+ H-",
+    "20% ~o1 ~o1 ->W- H+",
+    "20% ~o1 ~o1 ->h H3",
+    "19% ~o1 ~o1 ->Z H",
+    "7% ~o1 ~o1 ->l L",
+    "3% ~o1 ~l1 ->A l",
+    "2% ~o1 ~o1 ->m M",
+    "2% ~o1 ~o1 ->e E"
+   ]
+  }
+ ]
+}
