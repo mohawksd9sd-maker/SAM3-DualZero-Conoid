@@ -29,7 +29,7 @@ Reasons, none of which refer to M_h (see `inputs82_DECISION.md`):
 
 A comparison matching, `v4mw`, evaluates the Buttazzo-v4 linear fit at the **same M_W** that the full-SMDR scheme uses (predicted, or imposed). It is a method comparison, not a second baseline.
 
-**JSON note.** In `results_unif82_qvar.json` the field `M_S_phys` was written as Q × c, which is the physical M_S only for c = 1. For the Q = M_S/2 and Q = 2M_S runs, the matching scale is `M_S` and the physical scale is `M_S / c`. The tables below use that correction. The M_h, M_t and threshold values are unaffected.
+**JSON note.** In `results_unif82_qvar.json` the field `M_S_phys` was written as Q × c, which is the physical M_S only for c = 1. For the Q = M_S/2 and Q = 2M_S runs, the matching scale is `M_S` and the physical scale is `M_S / c`. The tables below use that correction. The M_h, M_t and threshold values are unaffected. **Fixed in doc 83:** `unif82.py` now stores `M_S_phys = M_S / c`, and `results_unif82_qvar.json` was corrected in place (`res.M_S_phys` and the `hist[].M_S` entries now hold the physical M_S).
 
 ## 2. The five points, full SMDR, baseline (M_W is an output) [D]
 

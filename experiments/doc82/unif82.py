@@ -50,10 +50,9 @@ def job(a):
             break
     keep = {k: r.get(k) for k in ("ok", "M_S", "Mt", "Mh", "tanb", "Lambda", "fg1", "fg2", "fg3", "dyt", "dyt2", "lam")} if r else {"ok": False}
     if keep.get("ok"):
-        # keep["M_S"] is the matching scale Q from solve72. Physical M_S is Q/c.
-        # The field below was written as Q*c, which equals the physical scale only for c=1.
-        # For @Qhalf/@Qtwo, use M_S/c (documented in doc 82). Stored results are left as they are.
-        keep["M_S_phys"] = keep["M_S"] * c
+        # keep["M_S"] is the matching scale Q from solve72; physical M_S is Q/c.
+        # (Fixed in doc 83: was Q*c, correct only for c=1; results_unif82_qvar.json corrected accordingly.)
+        keep["M_S_phys"] = keep["M_S"] / c
         keep["MW_at_solution"] = G.val("MW", keep["Mt"], keep["Mh"])
     return dict(tag=tag, method=method, res=h75.clean(keep), hist=h75.clean(hist), seconds=time.time() - t0)
 
