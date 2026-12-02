@@ -1,0 +1,2 @@
+max |MW - target| = 9.08e-06 GeV
+done mw80.3559 68
