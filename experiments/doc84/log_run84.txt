@@ -1,0 +1,6 @@
+{'c_i': ['11', '27', '72'], 'gstar': 228.75, 'omega_over_c': 0.0016300909925281459, 'omega_ps_over_c': [0.0016363636363636363, 0.0016296296296296295, 0.0016250000000000001], 'width_check': (1.1184355395793392e-26, 1.118435539579339e-26)}
+r2_0.5_0      M_S=11698 m_stau=2776 mchi/mstau=1.46 kappa=0.426 g(1e7)=['0.394', '0.642', '0.853'] mG allowed 0.1-121 GeV, TR_max(DM)=5.6e+06 GeV at mG=121 (tau=52.3 s, Om_NTP=0.0391)
+r2_0.75_-0.2  M_S=11880 m_stau=3806 mchi/mstau=1.06 kappa=0.447 g(1e7)=['0.394', '0.642', '0.853'] mG allowed 0.1-255 GeV, TR_max(DM)=5.75e+06 GeV at mG=167 (tau=20.7 s, Om_NTP=0.0779)
+b2_0.3_-0.6   M_S=10783 m_stau=873 mchi/mstau=4.44 kappa=0.144 g(1e7)=['0.395', '0.642', '0.854'] mG allowed 0.1-13.8 GeV, TR_max(DM)=9.84e+04 GeV at mG=13.8 (tau=220 s, Om_NTP=0.000474)
+b2_0.8_-0.6   M_S=11039 m_stau=3354 mchi/mstau=1.12 kappa=0.366 g(1e7)=['0.394', '0.642', '0.854'] mG allowed 0.1-188 GeV, TR_max(DM)=1.16e+07 GeV at mG=188 (tau=49.7 s, Om_NTP=0.0634)
+b2_0_0        M_S=11606 m_stau=1572 mchi/mstau=2.62 kappa=0.211 g(1e7)=['0.395', '0.642', '0.853'] mG allowed 0.1-35.6 GeV, TR_max(DM)=6.15e+05 GeV at mG=35.6 (tau=77.8 s, Om_NTP=0.00324)
