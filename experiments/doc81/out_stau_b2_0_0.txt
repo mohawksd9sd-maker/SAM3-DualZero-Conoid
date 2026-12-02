@@ -1,0 +1,42 @@
+PROCESS: ~l1,~L1->H3,ne,Ne
+Delete diagrams with %Z+W<1
+PROCESS: ~l1,~L1->H,ne,Ne
+Delete diagrams with %Z+W<1
+PROCESS: ~l1,~L1->H-,E,ne
+Delete diagrams with %Z+W<1
+PROCESS: ~l1,~L1->H+,e,Ne
+Delete diagrams with %Z+W<1
+slhaRead  warnings:
+     3    stau LSP # Warning
+     3    stau LSP # Warning
+LSP ~l1 mass 2694.456
+MASS ~o1 7060.793
+MASS ~l1 2694.456
+MASS ~L1 2694.456
+MASS ~o2 11835.671
+MASS ~1+ 11835.926
+Wrong particle name '~n3'
+MASS ~n3 0.000
+MASS ~l2 8760.553
+MASS ~eL 9367.863
+MASS ~eR 5450.251
+MASS ~mL 9366.365
+MASS ~mR 5444.915
+MASS ~ne 9367.192
+MASS ~nm 9365.694
+MASS ~o3 11839.812
+MASS ~o4 12561.552
+MASS ~2+ 12561.716
+MASS ~g 27520.658
+Zn11..14 0.99997 -0.00006 0.00604 -0.00374
+OMEGA_NOCOANN Xf=25.4537 Omega=4.211406e-01 err=0
+OMEGA_FAST Xf=25.4535 Omega=4.214185e-01 err=0
+OMEGA_FULL Xf=25.4540 Omega=4.211243e-01 err=0
+# Channels which contribute to 1/(omega) more than 1%.
+# Relative contributions in % are displayed
+   41% ~l1 ~L1 ->W+ W- 
+   21% ~l1 ~L1 ->h h 
+   21% ~l1 ~L1 ->Z Z 
+    8% ~l1 ~l1 ->l l 
+    5% ~l1 ~L1 ->A A 
+    3% ~l1 ~L1 ->A Z 

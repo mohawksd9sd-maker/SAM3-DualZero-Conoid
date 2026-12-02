@@ -1,0 +1,41 @@
+slhaRead  warnings:
+     3    stau LSP # Warning
+     3    stau LSP # Warning
+LSP ~l1 mass 6466.101
+MASS ~o1 7257.990
+MASS ~l1 6466.101
+MASS ~L1 6466.101
+MASS ~o2 12640.782
+MASS ~1+ 12640.967
+Wrong particle name '~n3'
+MASS ~n3 0.000
+MASS ~l2 13039.451
+MASS ~eL 15407.545
+MASS ~eR 13330.727
+MASS ~mL 15402.458
+MASS ~mR 13318.828
+MASS ~ne 15406.999
+MASS ~nm 15401.912
+MASS ~o3 12652.510
+MASS ~o4 12924.473
+MASS ~2+ 12924.540
+MASS ~g 28321.107
+Zn11..14 0.99998 -0.00005 0.00538 -0.00318
+OMEGA_NOCOANN Xf=23.9934 Omega=4.088743e+00 err=0
+OMEGA_FAST Xf=23.9287 Omega=4.198691e+00 err=0
+OMEGA_FULL Xf=23.9290 Omega=4.198225e+00 err=0
+# Channels which contribute to 1/(omega) more than 1%.
+# Relative contributions in % are displayed
+   30% ~l1 ~l1 ->l l 
+   11% ~l1 ~L1 ->W+ W- 
+   10% ~l1 ~L1 ->H+ H- 
+    9% ~l1 ~L1 ->A A 
+    6% ~l1 ~L1 ->Z Z 
+    6% ~l1 ~L1 ->h h 
+    5% ~l1 ~L1 ->A Z 
+    5% ~l1 ~L1 ->H3 H3 
+    5% ~l1 ~L1 ->H H 
+    3% ~l1 ~L1 ->h H 
+    3% ~l1 ~L1 ->W- H+ 
+    3% ~l1 ~L1 ->W+ H- 
+    3% ~l1 ~L1 ->Z H3 
