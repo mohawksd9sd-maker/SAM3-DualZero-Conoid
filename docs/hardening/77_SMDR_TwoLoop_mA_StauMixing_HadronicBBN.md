@@ -121,6 +121,7 @@ The τ-meson (n/p) channel is ≤ 0.05 at every Buttazzo-v4 benchmark; under SMD
 - The gravitino route survives hadronic BBN at four of five points with the gaugino-mediation-like benchmark m₃/₂ ≈ 23–25 GeV [C].
 - Point (0.3, −0.6) needs m₃/₂ ≲ 20 GeV. That is below its benchmark and inside the window where Ω_NTP is small. Under SMDR matching it is excluded at the benchmark.
 - This is an order-of-magnitude check, not a recast. A proper one would fold Steffen's hadronic spectrum into the KKMT shower code.
+- **Update (doc 81):** the yield κ = 0.4–1.5 was replaced by our own micrOMEGAs freeze-out yield on these spectra, κ = 0.14–0.45. The verdicts hold or loosen: (0.3, −0.6) becomes pass/marginal at its v4 benchmark, with m₃/₂ ≲ 29 GeV. The BBN bounds and BR are still [R].
 
 ## 5. Doc 70 figure (item e)
 

@@ -69,10 +69,10 @@ Only options already inside the doc 75 assumptions:
   - valid bino-LSP points exist only in a narrow window: m₀/M½ = 0.9 (A₀ = 0), and 0.9–1.0 (A₀ = −0.6). Bino 7.38–7.40 TeV, stau 1.02–1.14× heavier;
   - above that the points are invalid (charged-Higgs tachyon or unbounded-from-below potential);
   - the pole m_A there is only 2.1–3.9 TeV, back near the LHC ττ reach at tan β ≈ 59;
-  - a ~7.4 TeV bino overcloses the universe in standard cosmology: the stau-coannihilation strip ends near m½ ≈ 0.9–1.35 TeV [R] ("Closing in on the Tip of the CMSSM Stau Coannihilation Strip", PRD 90 (2014) 055031, arXiv:1404.5061);
+  - ~~overclosure taken from the CMSSM strip of arXiv:1404.5061~~ **Superseded by doc 81** (Shawn's rule: published math is not assumed for this model). micrOMEGAs on our own SOFTSUSY spectra, with stau coannihilation and standard radiation-era freeze-out, gives **Ω h² = 32–119** at these points and **≥ 17.5** anywhere in the bino window, so it overcloses [D];
   - these points were **not** re-solved with exact unification (M_t, M_h not computed there).
 - **Gravitino LSP: still the only consistent route, and it is assumed [U] with a chosen mass [C]** (docs 76–77: 4 of 5 points pass hadronic BBN; T_R ≲ 2×10⁶ GeV). The new M_W sensitivity of M_S (×~2 over 28 MeV) feeds directly into the stau lifetime, so those BBN verdicts carry that uncertainty too.
 
-**Verdict: nothing derived inside the model solves the charged-stau LSP.** A neutralino LSP needs a chosen m₀ in a narrow window and then overcloses; the gravitino route works only as an added assumption.
+**Verdict: nothing derived inside the model solves the charged-stau LSP.** A neutralino LSP needs a chosen m₀ in a narrow window and then overcloses (computed in doc 81: Ω h² ≥ 17.5); the gravitino route works only as an added assumption.
 
 *Credit: Shawn Dykes (originator). Computations: Grok Bot. No paper or public write-up is implied by this note.*
