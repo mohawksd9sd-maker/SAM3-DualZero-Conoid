@@ -1,0 +1,26 @@
+B  base     tanb=59.40 mA=3260 mu=8081 stau1=3701 chi1=3511 lsp=chi1  R=1.0703
+B  mb+      tanb=59.32 mA=3249 mu=8080 stau1=3722 chi1=3511 lsp=chi1  R=1.0708
+B  mb-      tanb=59.49 mA=3272 mu=8081 stau1=3680 chi1=3511 lsp=chi1  R=1.0697
+B  as+      tanb=59.76 mA=3191 mu=8043 stau1=3602 chi1=3499 lsp=chi1  R=1.0826
+B  as-      tanb=59.05 mA=3332 mu=8119 stau1=3799 chi1=3523 lsp=chi1  R=1.0587
+B  mt+      tanb=59.42 mA=3345 mu=8115 stau1=3701 chi1=3514 lsp=chi1  R=1.0657
+B  mt-      tanb=59.39 mA=3173 mu=8046 stau1=3702 chi1=3508 lsp=chi1  R=1.0760
+B  db+10    tanb=60.49 mA=3420 mu=8085 stau1=3415 chi1=3508 lsp=stau1  R=1.0625
+B  db-10    tanb=58.64 mA=3031 mu=8039 stau1=3878 chi1=3502 lsp=chi1  R=1.0925
+B  dtau+20  tanb=59.15 mA=3321 mu=8083 stau1=3593 chi1=3510 lsp=chi1  R=1.0600
+B  dtau-20  tanb=59.64 mA=3111 mu=8044 stau1=3809 chi1=3509 lsp=chi1  R=1.0879
+B  A0       tanb=58.19 mA=2817 mu=6360 stau1=4244 chi1=3353 lsp=chi1  R=1.0210
+B  A0.5     tanb=58.90 mA=2954 mu=7069 stau1=4028 chi1=3410 lsp=chi1  R=1.0528
+B  A1.5     tanb=60.06 mA=3660 mu=9366 stau1=3070 chi1=3651 lsp=stau1  R=1.0812
+B  s+1      tanb=58.32 mA=2350 mu=5642 stau1=3939 chi1=3282 lsp=chi1  R=0.9409
+B  R(base) = 1.0703 ; parametric budget {'m_b': 0.0006, 'alpha_s': 0.012, 'M_t': -0.0051, 'Delta_b(gluino) +-10%': -0.015, 'Delta_tau +-20%': -0.0139} ; total parametric 0.0242 ; NP-calculation (30% of R-1) 0.0211 ; total 0.0321
+B  structural [U]: A-normalisation / sign: {'A0': 1.021, 'A0.5': 1.0528, 'A1.5': 1.0812, 's+1': 0.9409}
+B  SM (Bobeth formula, 2024-26 inputs, inclusive Vcb): 3.686 +- 0.119 e-9 ; parts {'fBs': 0.042, 'Vcb': 0.089, 'Mt': 0.019, 'als': -0.005, 'tauH': 0.016, 'ratio': 0.008} ; Czaja-Misiak 2024: 3.64 +- 0.12
+B  prediction (inclusive Vcb): 3.896 +- 0.174 e-9 (model part 0.117, SM part 0.128) ; exclusive-Vcb variant 3.506
+B  our BLUE average (f_s/f_d correlated) LHCb+CMS+ATLAS: 3.359 +- 0.239 e-9 (weights [0.658, 0.256, 0.087]) ; LHCb+CMS: 3.413 +- 0.248
+B  pulls vs LHCb_2026: delta=0 point +1.94 sigma ; SM +1.26 sigma ; delta=0 with exclusive Vcb +0.79 sigma
+B  pulls vs average  : delta=0 point +1.82 sigma ; SM +1.05 sigma ; delta=0 with exclusive Vcb +0.52 sigma
+B  pulls vs CMS_2023 : delta=0 point +0.14 sigma ; SM -0.42 sigma ; delta=0 with exclusive Vcb -0.71 sigma
+B  structural variants vs average: {'A0': 1.22, 'A0.5': 1.61, 'A1.5': 1.95, 's+1': 0.23}
+B  HL-LHC: combined exp error ~0.122 e-9 (3.6%) [uncorrelated approx]; to separate the point from the SM at 3 sigma needs total 0.085 e-9 (2.3%), i.e. SM theory <= 0.000 with exp at HL-LHC
+B  if the central value stays at 3.36: HL-LHC pull 2.53 sigma (with today's theory errors)
