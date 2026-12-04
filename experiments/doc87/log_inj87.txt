@@ -1,0 +1,51 @@
+SBBN {'Yp': 0.2470199, 'DH': 2.45416e-05, 'He3H': 1.03272e-05, 'Li7H': 5.381927e-10, 'Li6H': 1.079474e-14} EM (5.336841890124264, 46345.25308588746) stop/nuc {'1.0': 1.0471413391723667e-08, '0.1': 3.290982893551945e-08, '0.03': 0.0008149953464301953, '0.01': 3.9220872795509654} cascade 1/10/100 GeV (0.5683892974287821, 0.8020021052445263) (0.6009896431472025, 0.28079223497537287) (0.5953928835746854, 0.08617093015808776)
+r2_0.5_0 nominal Bh=3.56e-03 HeDest/ev=0.27 n/ev=0.26 D/ev=0.08 ['D/H'] ceiling m_G=303.9 GeV tau=346.1 s (doc84 120.5 GeV) TRmax=1.19e+07 at doc84 ceiling dD/H=+0.000 dYp=+0.00002
+r2_0.5_0 conservative Bh=3.97e-03 HeDest/ev=0.36 n/ev=0.38 D/ev=0.21 ['D/H'] ceiling m_G=245.98 GeV tau=223.0 s (doc84 120.5 GeV) TRmax=1.08e+07 at doc84 ceiling dD/H=+0.000 dYp=+0.00003
+r2_0.5_0 optimistic Bh=3.56e-03 HeDest/ev=0.19 n/ev=0.19 D/ev=0.03 ['D/H'] ceiling m_G=378.88 GeV tau=552.7 s (doc84 120.5 GeV) TRmax=1.19e+07 at doc84 ceiling dD/H=+0.000 dYp=+0.00001
+r2_0.5_0 cascade_x10 Bh=3.97e-03 HeDest/ev=2.76 n/ev=0.26 D/ev=0.83 ['D/H'] ceiling m_G=286.41 GeV tau=305.8 s (doc84 120.5 GeV) TRmax=1.19e+07 at doc84 ceiling dD/H=-0.000 dYp=+0.00002
+r2_0.5_0 cascade_x100 Bh=3.97e-03 HeDest/ev=27.60 n/ev=0.26 D/ev=8.28 ['D/H'] ceiling m_G=197.85 GeV tau=142.7 s (doc84 120.5 GeV) TRmax=8.72e+06 at doc84 ceiling dD/H=-0.002 dYp=+0.00000
+    nominal combined ceiling 303.9 GeV tau 346 s (hadronic) TRmax 1.19e+07 at mG 247.5
+    conservative combined ceiling 246.0 GeV tau 223 s (hadronic) TRmax 1.19e+07 at mG 246.0
+    optimistic combined ceiling 369.7 GeV tau 524 s (Omega_NTP) TRmax 1.19e+07 at mG 247.5
+    cascade_x10 combined ceiling 286.4 GeV tau 306 s (hadronic) TRmax 1.19e+07 at mG 247.5
+    cascade_x100 combined ceiling 197.9 GeV tau 143 s (hadronic) TRmax 1.06e+07 at mG 197.9
+r2_0.75_-0.2 nominal Bh=4.34e-03 HeDest/ev=0.28 n/ev=0.25 D/ev=0.08 ['D/H'] ceiling m_G=571.75 GeV tau=264.0 s (doc84 254.8 GeV) TRmax=5.75e+06 at doc84 ceiling dD/H=+0.000 dYp=+0.00003
+r2_0.75_-0.2 conservative Bh=4.97e-03 HeDest/ev=0.36 n/ev=0.37 D/ev=0.22 ['D/H'] ceiling m_G=474.41 GeV tau=176.6 s (doc84 254.8 GeV) TRmax=5.75e+06 at doc84 ceiling dD/H=+0.000 dYp=+0.00005
+r2_0.75_-0.2 optimistic Bh=4.34e-03 HeDest/ev=0.20 n/ev=0.18 D/ev=0.03 ['D/H'] ceiling m_G=710.21 GeV tau=428.5 s (doc84 254.8 GeV) TRmax=5.75e+06 at doc84 ceiling dD/H=+0.000 dYp=+0.00002
+r2_0.75_-0.2 cascade_x10 Bh=4.97e-03 HeDest/ev=2.83 n/ev=0.26 D/ev=0.85 ['D/H'] ceiling m_G=573.47 GeV tau=265.8 s (doc84 254.8 GeV) TRmax=5.75e+06 at doc84 ceiling dD/H=-0.000 dYp=+0.00003
+r2_0.75_-0.2 cascade_x100 Bh=4.97e-03 HeDest/ev=28.29 n/ev=0.26 D/ev=8.49 ['D/H'] ceiling m_G=378.35 GeV tau=109.8 s (doc84 254.8 GeV) TRmax=5.75e+06 at doc84 ceiling dD/H=-0.002 dYp=+0.00001
+    nominal combined ceiling 256.8 GeV tau 50 s (Omega_NTP) TRmax 5.75e+06 at mG 166.8
+    conservative combined ceiling 256.8 GeV tau 50 s (Omega_NTP) TRmax 5.75e+06 at mG 166.8
+    optimistic combined ceiling 256.8 GeV tau 50 s (Omega_NTP) TRmax 5.75e+06 at mG 166.8
+    cascade_x10 combined ceiling 256.8 GeV tau 50 s (Omega_NTP) TRmax 5.75e+06 at mG 166.8
+    cascade_x100 combined ceiling 256.8 GeV tau 50 s (Omega_NTP) TRmax 5.75e+06 at mG 166.8
+b2_0.3_-0.6 nominal Bh=1.29e-03 HeDest/ev=0.23 n/ev=0.28 D/ev=0.07 [] ceiling m_G=436.41 GeV tau=699309.4 s (doc84 13.8 GeV) TRmax=8.16e+07 at doc84 ceiling dD/H=+0.000 dYp=+0.00000
+b2_0.3_-0.6 conservative Bh=1.55e-03 HeDest/ev=0.31 n/ev=0.39 D/ev=0.19 [] ceiling m_G=436.41 GeV tau=699309.4 s (doc84 13.8 GeV) TRmax=8.16e+07 at doc84 ceiling dD/H=+0.002 dYp=+0.00000
+b2_0.3_-0.6 optimistic Bh=1.29e-03 HeDest/ev=0.16 n/ev=0.22 D/ev=0.02 [] ceiling m_G=436.41 GeV tau=699309.4 s (doc84 13.8 GeV) TRmax=8.16e+07 at doc84 ceiling dD/H=+0.000 dYp=+0.00000
+b2_0.3_-0.6 cascade_x10 Bh=1.55e-03 HeDest/ev=2.42 n/ev=0.29 D/ev=0.73 ['D/H'] ceiling m_G=69.68 GeV tau=5786.3 s (doc84 13.8 GeV) TRmax=2.03e+06 at doc84 ceiling dD/H=+0.001 dYp=-0.00000
+b2_0.3_-0.6 cascade_x100 Bh=1.55e-03 HeDest/ev=24.20 n/ev=0.29 D/ev=7.26 ['D/H'] ceiling m_G=21.66 GeV tau=546.4 s (doc84 13.8 GeV) TRmax=2.1e+05 at doc84 ceiling dD/H=+0.001 dYp=-0.00002
+    nominal combined ceiling 35.5 GeV tau 1472 s (CBBN) TRmax 7.02e+05 at mG 35.5
+    conservative combined ceiling 35.5 GeV tau 1472 s (CBBN) TRmax 7.02e+05 at mG 35.5
+    optimistic combined ceiling 35.5 GeV tau 1472 s (CBBN) TRmax 7.02e+05 at mG 35.5
+    cascade_x10 combined ceiling 35.5 GeV tau 1472 s (CBBN) TRmax 7.02e+05 at mG 35.5
+    cascade_x100 combined ceiling 21.7 GeV tau 546 s (hadronic) TRmax 2.52e+05 at mG 21.7
+b2_0.8_-0.6 nominal Bh=3.98e-03 HeDest/ev=0.28 n/ev=0.26 D/ev=0.08 ['D/H'] ceiling m_G=466.65 GeV tau=326.3 s (doc84 188.1 GeV) TRmax=1.31e+07 at doc84 ceiling dD/H=+0.000 dYp=+0.00002
+b2_0.8_-0.6 conservative Bh=4.52e-03 HeDest/ev=0.36 n/ev=0.38 D/ev=0.22 ['D/H'] ceiling m_G=378.7 GeV tau=209.2 s (doc84 188.1 GeV) TRmax=1.31e+07 at doc84 ceiling dD/H=+0.000 dYp=+0.00003
+b2_0.8_-0.6 optimistic Bh=3.98e-03 HeDest/ev=0.19 n/ev=0.18 D/ev=0.03 ['D/H'] ceiling m_G=578.93 GeV tau=524.2 s (doc84 188.1 GeV) TRmax=1.31e+07 at doc84 ceiling dD/H=+0.000 dYp=+0.00001
+b2_0.8_-0.6 cascade_x10 Bh=4.52e-03 HeDest/ev=2.80 n/ev=0.26 D/ev=0.84 ['D/H'] ceiling m_G=440.7 GeV tau=288.6 s (doc84 188.1 GeV) TRmax=1.31e+07 at doc84 ceiling dD/H=-0.000 dYp=+0.00002
+b2_0.8_-0.6 cascade_x100 Bh=4.52e-03 HeDest/ev=27.99 n/ev=0.26 D/ev=8.40 ['D/H'] ceiling m_G=301.19 GeV tau=129.9 s (doc84 188.1 GeV) TRmax=1.31e+07 at doc84 ceiling dD/H=-0.001 dYp=+0.00000
+    nominal combined ceiling 356.3 GeV tau 184 s (Omega_NTP) TRmax 1.31e+07 at mG 232.0
+    conservative combined ceiling 356.3 GeV tau 184 s (Omega_NTP) TRmax 1.31e+07 at mG 232.0
+    optimistic combined ceiling 356.3 GeV tau 184 s (Omega_NTP) TRmax 1.31e+07 at mG 232.0
+    cascade_x10 combined ceiling 356.3 GeV tau 184 s (Omega_NTP) TRmax 1.31e+07 at mG 232.0
+    cascade_x100 combined ceiling 301.2 GeV tau 130 s (hadronic) TRmax 1.31e+07 at mG 232.0
+b2_0_0 nominal Bh=2.33e-03 HeDest/ev=0.26 n/ev=0.27 D/ev=0.08 ['D/H'] ceiling m_G=163.23 GeV tau=1706.6 s (doc84 35.6 GeV) TRmax=1.27e+07 at doc84 ceiling dD/H=-0.000 dYp=+0.00000
+b2_0_0 conservative Bh=2.65e-03 HeDest/ev=0.34 n/ev=0.39 D/ev=0.20 ['D/H'] ceiling m_G=96.78 GeV tau=583.2 s (doc84 35.6 GeV) TRmax=4.02e+06 at doc84 ceiling dD/H=+0.000 dYp=+0.00001
+b2_0_0 optimistic Bh=2.33e-03 HeDest/ev=0.18 n/ev=0.20 D/ev=0.03 [] ceiling m_G=785.92 GeV tau=119735.2 s (doc84 35.6 GeV) TRmax=1.48e+08 at doc84 ceiling dD/H=-0.000 dYp=+0.00000
+b2_0_0 cascade_x10 Bh=2.65e-03 HeDest/ev=2.64 n/ev=0.28 D/ev=0.79 ['D/H'] ceiling m_G=96.51 GeV tau=580.0 s (doc84 35.6 GeV) TRmax=4.02e+06 at doc84 ceiling dD/H=-0.000 dYp=+0.00000
+b2_0_0 cascade_x100 Bh=2.65e-03 HeDest/ev=26.39 n/ev=0.28 D/ev=7.92 ['D/H'] ceiling m_G=78.79 GeV tau=384.7 s (doc84 35.6 GeV) TRmax=2.72e+06 at doc84 ceiling dD/H=-0.002 dYp=-0.00001
+    nominal combined ceiling 146.7 GeV tau 1367 s (CBBN) TRmax 1.07e+07 at mG 146.7
+    conservative combined ceiling 96.8 GeV tau 583 s (hadronic) TRmax 4.68e+06 at mG 96.8
+    optimistic combined ceiling 146.7 GeV tau 1367 s (CBBN) TRmax 1.07e+07 at mG 146.7
+    cascade_x10 combined ceiling 96.5 GeV tau 580 s (hadronic) TRmax 4.66e+06 at mG 96.5
+    cascade_x100 combined ceiling 78.8 GeV tau 385 s (hadronic) TRmax 3.1e+06 at mG 78.8
