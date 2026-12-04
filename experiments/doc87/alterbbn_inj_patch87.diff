@@ -1,0 +1,108 @@
+diff --git a/src/bbn.c b/src/bbn.c
+index a8bb73e..a71de48 100755
+--- a/src/bbn.c
++++ b/src/bbn.c
+@@ -2,6 +2,71 @@
+ 	
+ /*----------------------------------------------------*/
+ 
++
++/* ===== Doc 87 (SAM-3, Shawn Dykes): hadronic energy injection from stau -> tau G~ (q qbar) decays ===== */
++int INJ_on = 0;
++double INJ_t = 0.;
++double INJ_tau = 1., INJ_nX0 = 0.;          /* stau lifetime [s], n_X/n_b at t << tau */
++double INJ_Bh = 0.;                         /* hadronic (q qbar) branching ratio */
++double INJ_n = 0., INJ_p = 0., INJ_D = 0., INJ_T = 0., INJ_He3 = 0., INJ_HeDest = 0.; /* per hadronic event, after the neutron cascade */
++double INJ_pbar = 0., INJ_nbar = 0.;        /* antinucleons per hadronic event (annihilate on p, n, 4He) */
++double INJ_pip = 0., INJ_pim = 0., INJ_Km = 0.; /* stopped mesons per stau decay (q qbar x Bh + tau decay) */
++double INJ_sv_pipn = 1.7, INJ_sv_pimp = 1.5, INJ_sv_Kmp = 10.; /* <sigma v> at threshold [mb c] */
++double INJ_conv_Kmp = 0.5;                  /* fraction of K- p captures that end as a neutron */
++
++static void inj_apply(double yY[], double Y0[], double dt, double T9, double rhob)
++{
++    double R, Rh, nb, np_, nn_, wp, wn, wHe, wt, ann, c, ppi1, ppi2, pK, Tm, v, xi, Cc, mu;
++    if (!INJ_on || INJ_nX0 <= 0.) return;
++    R = INJ_nX0 * exp(-INJ_t / INJ_tau) / INJ_tau;       /* stau decays per baryon per s */
++    if (R <= 0.) return;
++    Rh = R * INJ_Bh;
++    /* nucleons, light nuclei from the cascade (per hadronic event) */
++    yY[1] += Rh * INJ_n * dt;
++    yY[2] += Rh * INJ_p * dt;
++    {
++        /* the cascade yields were computed for the post-BBN 4He abundance; scale with the 4He present now */
++        double sHe = Y0[6] / 0.0617, x;
++        if (sHe > 1.) sHe = 1.;
++        if (sHe < 0.) sHe = 0.;
++        x = Rh * INJ_HeDest * sHe * dt;
++        if (x > 0.5 * yY[6]) x = 0.5 * yY[6];
++        yY[6] -= x;
++        if (INJ_HeDest > 0.) {
++            yY[3] += x * INJ_D / INJ_HeDest;
++            yY[4] += x * INJ_T / INJ_HeDest;
++            yY[5] += x * INJ_He3 / INJ_HeDest;
++        }
++    }
++    /* antinucleon annihilation: targets weighted by number x geometric cross-section (4He: 4^(2/3)) */
++    wp = Y0[2]; wn = Y0[1]; wHe = 2.52 * Y0[6]; wt = wp + wn + wHe;
++    ann = Rh * (INJ_pbar + INJ_nbar) * dt;
++    if (wt > 0.) {
++        yY[2] -= ann * wp / wt;
++        yY[1] -= fmin(ann * wn / wt, 0.5 * yY[1]);
++        yY[6] -= fmin(ann * wHe / wt, 0.5 * yY[6]);
++        yY[4] += 0.5 * ann * wHe / wt;      /* pbar/nbar + 4He -> 3 nucleons: T or 3He [C] */
++        yY[5] += 0.5 * ann * wHe / wt;
++    }
++    /* stopped mesons: p <-> n conversion probability n sigma v tau_dec / (1 + n sigma v tau_dec) */
++    nb = rhob / 1.66054e-24;                                  /* cm^-3 */
++    np_ = Y0[2] * nb; nn_ = Y0[1] * nb;
++    c = 2.998e10 * 1e-27;                                     /* mb c -> cm^3/s */
++    Tm = T9 * 0.08617;                                        /* MeV */
++    mu = 139.57 * 938.27 / (139.57 + 938.27);
++    v = sqrt(8. * Tm / (3.14159265 * mu));
++    xi = 2. * 3.14159265 / (137.036 * v);
++    Cc = xi / (1. - exp(-xi));                                /* Sommerfeld, attractive pi- p */
++    ppi1 = nn_ * INJ_sv_pipn * c * 2.603e-8; ppi1 = ppi1 / (1. + ppi1);
++    ppi2 = np_ * INJ_sv_pimp * Cc * c * 2.603e-8; ppi2 = ppi2 / (1. + ppi2);
++    pK = np_ * INJ_sv_Kmp * Cc * c * 1.238e-8; pK = pK / (1. + pK);
++    {
++        double dnp = R * (INJ_pim * ppi2 + INJ_Km * pK * INJ_conv_Kmp - INJ_pip * ppi1) * dt;  /* p -> n net */
++        yY[1] += dnp; yY[2] -= dnp;
++    }
++}
++/* ===== end doc 87 ===== */
++
+ int linearize(double T9, double reacparam[][10], double f[], double r[],
+     int loop, int inc, int ip, double dt, double Y0[], double Y[],
+     double dY_dt[], double H, double rhob)
+@@ -370,9 +435,11 @@ int linearize(double T9, double reacparam[][10], double f[], double r[],
+     }
+     while(test);
+     // Derivatives of abundances
++    for(i=1;i<=NNUC;i++) yY[i]=yx[NNUC+1-i];
++    inj_apply(yY, Y0, dt, T9, rhob);   /* doc 87 */
+     for(i=1;i<=NNUC;i++)
+     {
+-        yY[i]=yx[NNUC+1-i];
++        if (yY[i] < 1e-30) yY[i] = 1e-30;
+         dY_dt[i]=(yY[i]-Y0[i])/dt;
+     }
+ 
+@@ -1023,6 +1090,7 @@ int nucl(int err, struct relicparam paramrelic, double ratioH[])
+ 
+             rate_all(err,f,T9,paramrelic);
+ 
++            INJ_t = t;   /* doc 87 */
+             fail=linearize(T9,reacparam,f,r,loop,inc,ip,dt,Y0,Y,dY_dt,H,rho_baryons);
+ 
+ 			if(fail>0) return 0;
+@@ -1822,6 +1890,7 @@ int nucl_failsafe(int err, struct relicparam paramrelic, double ratioH[])
+ 
+             rate_all(err,f,T9,paramrelic);
+ 
++            INJ_t = t;   /* doc 87 */
+             fail=linearize(T9,reacparam,f,r,loop,inc,ip,dt,Y0,Y,dY_dt,H,rho_baryons);
+ 
+             if(fail>0) return 0;
+diff --git a/src/libbbn.a b/src/libbbn.a
+index b379505..b1cec7a 100644
+Binary files a/src/libbbn.a and b/src/libbbn.a differ
