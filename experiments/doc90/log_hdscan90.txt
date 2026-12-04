@@ -1,0 +1,134 @@
+valid 133 / 169 ; Bs->mumu excluded 34 ; bino LSP 47
+0.0 -0.4 tanb(MS)=58.73 mA=4032 stau1=764 Bs=3.619
+0.0 -0.2 tanb(MS)=58.52 mA=3956 stau1=1276 Bs=3.588
+0.0 +0.0 tanb(MS)=58.35 mA=3876 stau1=1494 Bs=3.564
+0.0 +0.2 tanb(MS)=58.21 mA=3793 stau1=1548 Bs=3.522
+0.0 +0.4 tanb(MS)=58.11 mA=3706 stau1=1454 Bs=3.480
+0.0 +0.6 tanb(MS)=58.04 mA=3613 stau1=1177 Bs=3.465
+0.1 -0.4 tanb(MS)=58.71 mA=4020 stau1=877 Bs=3.620
+0.1 -0.2 tanb(MS)=58.51 mA=3944 stau1=1347 Bs=3.590
+0.1 +0.0 tanb(MS)=58.34 mA=3864 stau1=1557 Bs=3.565
+0.1 +0.2 tanb(MS)=58.21 mA=3781 stau1=1609 Bs=3.520
+0.1 +0.4 tanb(MS)=58.10 mA=3693 stau1=1519 Bs=3.481
+0.1 +0.6 tanb(MS)=58.03 mA=3600 stau1=1257 Bs=3.466
+0.2 -0.4 tanb(MS)=58.68 mA=3984 stau1=1152 Bs=3.624
+0.2 -0.2 tanb(MS)=58.48 mA=3907 stau1=1544 Bs=3.594
+0.2 +0.0 tanb(MS)=58.31 mA=3827 stau1=1732 Bs=3.570
+0.2 +0.2 tanb(MS)=58.18 mA=3743 stau1=1780 Bs=3.515
+0.2 +0.4 tanb(MS)=58.08 mA=3655 stau1=1701 Bs=3.484
+0.2 +0.6 tanb(MS)=58.01 mA=3561 stau1=1472 Bs=3.469
+0.2 +0.8 tanb(MS)=57.97 mA=3463 stau1=997 Bs=3.453
+0.3 -0.6 tanb(MS)=58.86 mA=3997 stau1=874 Bs=3.666
+0.3 -0.4 tanb(MS)=58.63 mA=3923 stau1=1507 Bs=3.631
+0.3 -0.2 tanb(MS)=58.43 mA=3845 stau1=1829 Bs=3.601
+0.3 +0.0 tanb(MS)=58.27 mA=3764 stau1=1993 Bs=3.578
+0.3 +0.2 tanb(MS)=58.15 mA=3680 stau1=2038 Bs=3.509
+0.3 +0.4 tanb(MS)=58.04 mA=3590 stau1=1971 Bs=3.490
+0.3 +0.6 tanb(MS)=57.97 mA=3496 stau1=1779 Bs=3.475
+0.3 +0.8 tanb(MS)=57.93 mA=3396 stau1=1410 Bs=3.458
+0.4 -0.6 tanb(MS)=58.78 mA=3911 stau1=1443 Bs=3.677
+0.4 -0.4 tanb(MS)=58.56 mA=3835 stau1=1903 Bs=3.642
+0.4 -0.2 tanb(MS)=58.38 mA=3757 stau1=2171 Bs=3.614
+0.4 +0.0 tanb(MS)=58.22 mA=3676 stau1=2316 Bs=3.587
+0.4 +0.2 tanb(MS)=58.10 mA=3590 stau1=2358 Bs=3.510
+0.4 +0.4 tanb(MS)=58.00 mA=3499 stau1=2303 Bs=3.499
+0.4 +0.6 tanb(MS)=57.93 mA=3403 stau1=2142 Bs=3.483
+0.4 +0.8 tanb(MS)=57.88 mA=3300 stau1=1848 Bs=3.465
+0.4 +1.0 tanb(MS)=57.87 mA=3191 stau1=1334 Bs=3.450
+0.5 -0.8 tanb(MS)=58.94 mA=3872 stau1=1347 Bs=3.734
+0.5 -0.6 tanb(MS)=58.70 mA=3798 stau1=1956 Bs=3.694
+0.5 -0.4 tanb(MS)=58.49 mA=3721 stau1=2323 Bs=3.660
+0.5 -0.2 tanb(MS)=58.32 mA=3642 stau1=2555 Bs=3.632
+0.5 +0.0 tanb(MS)=58.17 mA=3559 stau1=2684 Bs=3.584
+0.5 +0.2 tanb(MS)=58.04 mA=3472 stau1=2724 Bs=3.524
+0.5 +0.4 tanb(MS)=57.95 mA=3379 stau1=2679 Bs=3.512
+0.5 +0.6 tanb(MS)=57.88 mA=3280 stau1=2544 Bs=3.494
+0.5 +0.8 tanb(MS)=57.83 mA=3175 stau1=2303 Bs=3.477
+0.5 +1.0 tanb(MS)=57.82 mA=3061 stau1=1913 Bs=3.462
+0.5 +1.2 tanb(MS)=57.83 mA=2940 stau1=1243 Bs=3.447
+0.6 -1.0 tanb(MS)=59.11 mA=3805 stau1=1210 Bs=3.804
+0.6 -0.8 tanb(MS)=58.84 mA=3731 stau1=1989 Bs=3.759
+0.6 -0.6 tanb(MS)=58.61 mA=3655 stau1=2454 Bs=3.719
+0.6 -0.4 tanb(MS)=58.42 mA=3578 stau1=2765 Bs=3.685
+0.6 -0.2 tanb(MS)=58.25 mA=3498 stau1=2968 Bs=3.660
+0.6 +0.0 tanb(MS)=58.10 mA=3414 stau1=3086 Bs=3.560
+0.6 +0.2 tanb(MS)=57.98 mA=3325 stau1=3126 Bs=3.545
+0.6 +0.4 tanb(MS)=57.88 mA=3230 stau1=3090 Bs=3.530
+0.6 +0.6 tanb(MS)=57.82 mA=3127 stau1=2976 Bs=3.511
+0.6 +0.8 tanb(MS)=57.77 mA=3017 stau1=2773 Bs=3.494
+0.6 +1.0 tanb(MS)=57.75 mA=2898 stau1=2458 Bs=3.480
+0.6 +1.2 tanb(MS)=57.77 mA=2769 stau1=1978 Bs=3.467
+0.7 -1.2 tanb(MS)=59.27 mA=3708 stau1=1015 Bs=3.892 X
+0.7 -1.0 tanb(MS)=58.98 mA=3634 stau1=2005 Bs=3.841
+0.7 -0.8 tanb(MS)=58.74 mA=3559 stau1=2567 Bs=3.795
+0.7 -0.6 tanb(MS)=58.52 mA=3483 stau1=2953 Bs=3.754
+0.7 -0.4 tanb(MS)=58.33 mA=3404 stau1=3224 Bs=3.722
+0.7 -0.2 tanb(MS)=58.17 mA=3323 stau1=3408 Bs=3.688
+0.7 +0.0 tanb(MS)=58.03 mA=3238 stau1=3516 Bs=3.578
+0.7 +0.2 tanb(MS)=57.91 mA=3147 stau1=3556 Bs=3.573
+0.7 +0.4 tanb(MS)=57.81 mA=3048 stau1=3529 Bs=3.555
+0.7 +0.6 tanb(MS)=57.75 mA=2941 stau1=3433 Bs=3.537
+0.7 +0.8 tanb(MS)=57.70 mA=2825 stau1=3260 Bs=3.520
+0.7 +1.0 tanb(MS)=57.69 mA=2697 stau1=2996 Bs=3.508
+0.7 +1.2 tanb(MS)=57.70 mA=2558 stau1=2614 Bs=3.499
+0.8 -1.2 tanb(MS)=59.13 mA=3504 stau1=2002 Bs=3.948 X
+0.8 -1.0 tanb(MS)=58.86 mA=3428 stau1=2664 Bs=3.896 X
+0.8 -0.8 tanb(MS)=58.63 mA=3353 stau1=3123 Bs=3.848
+0.8 -0.6 tanb(MS)=58.42 mA=3276 stau1=3458 Bs=3.807
+0.8 -0.4 tanb(MS)=58.24 mA=3198 stau1=3701 Bs=3.779
+0.8 -0.2 tanb(MS)=58.08 mA=3115 stau1=3870 Bs=3.662
+0.8 +0.0 tanb(MS)=57.94 mA=3028 stau1=3972 Bs=3.626
+0.8 +0.2 tanb(MS)=57.83 mA=2933 stau1=4013 Bs=3.613
+0.8 +0.4 tanb(MS)=57.73 mA=2831 stau1=3993 Bs=3.593
+0.8 +0.6 tanb(MS)=57.67 mA=2718 stau1=3911 Bs=3.575
+0.8 +0.8 tanb(MS)=57.62 mA=2593 stau1=3762 Bs=3.562
+0.8 +1.0 tanb(MS)=57.61 mA=2454 stau1=3537 Bs=3.553
+0.8 +1.2 tanb(MS)=57.62 mA=2300 stau1=3217 Bs=3.553
+0.9 -1.2 tanb(MS)=58.99 mA=3260 stau1=2749 Bs=4.035 X
+0.9 -1.0 tanb(MS)=58.74 mA=3184 stau1=3279 Bs=3.979 X
+0.9 -0.8 tanb(MS)=58.52 mA=3109 stau1=3674 Bs=3.929 X
+0.9 -0.6 tanb(MS)=58.32 mA=3032 stau1=3973 Bs=3.889 X
+0.9 -0.4 tanb(MS)=58.14 mA=2953 stau1=4195 Bs=3.860
+0.9 -0.2 tanb(MS)=57.98 mA=2869 stau1=4352 Bs=3.682
+0.9 +0.0 tanb(MS)=57.84 mA=2779 stau1=4449 Bs=3.692
+0.9 +0.2 tanb(MS)=57.73 mA=2680 stau1=4491 Bs=3.673
+0.9 +0.4 tanb(MS)=57.64 mA=2571 stau1=4478 Bs=3.654
+0.9 +0.6 tanb(MS)=57.57 mA=2449 stau1=4409 Bs=3.639
+0.9 +0.8 tanb(MS)=57.53 mA=2312 stau1=4280 Bs=3.632
+0.9 +1.0 tanb(MS)=57.51 mA=2157 stau1=4084 Bs=3.637
+0.9 +1.2 tanb(MS)=57.53 mA=1980 stau1=3810 Bs=3.658
+1.0 -1.2 tanb(MS)=58.85 mA=2972 stau1=3423 Bs=4.172 X
+1.0 -1.0 tanb(MS)=58.61 mA=2896 stau1=3876 Bs=4.113 X
+1.0 -0.8 tanb(MS)=58.40 mA=2821 stau1=4227 Bs=4.061 X
+1.0 -0.6 tanb(MS)=58.20 mA=2744 stau1=4499 Bs=4.027 X
+1.0 -0.4 tanb(MS)=58.03 mA=2663 stau1=4705 Bs=3.860
+1.0 -0.2 tanb(MS)=57.87 mA=2577 stau1=4853 Bs=3.802
+1.0 +0.0 tanb(MS)=57.74 mA=2482 stau1=4948 Bs=3.795
+1.0 +0.2 tanb(MS)=57.62 mA=2377 stau1=4991 Bs=3.776
+1.0 +0.4 tanb(MS)=57.53 mA=2258 stau1=4984 Bs=3.761
+1.0 +0.6 tanb(MS)=57.46 mA=2123 stau1=4926 Bs=3.758
+1.0 +0.8 tanb(MS)=57.42 mA=1967 stau1=4813 Bs=3.773
+1.0 +1.0 tanb(MS)=57.41 mA=1784 stau1=4641 Bs=3.821
+1.0 +1.2 tanb(MS)=57.42 mA=1566 stau1=4402 Bs=3.935 X
+1.1 -1.2 tanb(MS)=58.71 mA=2627 stau1=4067 Bs=4.416 X
+1.1 -1.0 tanb(MS)=58.48 mA=2552 stau1=4467 Bs=4.350 X
+1.1 -0.8 tanb(MS)=58.27 mA=2476 stau1=4786 Bs=4.300 X
+1.1 -0.6 tanb(MS)=58.08 mA=2398 stau1=5038 Bs=4.276 X
+1.1 -0.4 tanb(MS)=57.90 mA=2315 stau1=5231 Bs=3.955 X
+1.1 -0.2 tanb(MS)=57.75 mA=2223 stau1=5373 Bs=4.002 X
+1.1 +0.0 tanb(MS)=57.62 mA=2122 stau1=5465 Bs=3.991 X
+1.1 +0.2 tanb(MS)=57.50 mA=2005 stau1=5511 Bs=3.982 X
+1.1 +0.4 tanb(MS)=57.41 mA=1870 stau1=5509 Bs=3.993 X
+1.1 +0.6 tanb(MS)=57.34 mA=1711 stau1=5460 Bs=4.043 X
+1.1 +0.8 tanb(MS)=57.30 mA=1519 stau1=5361 Bs=4.167 X
+1.1 +1.0 tanb(MS)=57.28 mA=1279 stau1=5209 Bs=4.489 X
+1.1 +1.2 tanb(MS)=57.30 mA=955 stau1=4998 Bs=5.655 X
+1.2 -1.2 tanb(MS)=58.56 mA=2205 stau1=4696 Bs=4.927 X
+1.2 -1.0 tanb(MS)=58.34 mA=2128 stau1=5059 Bs=4.862 X
+1.2 -0.8 tanb(MS)=58.13 mA=2051 stau1=5354 Bs=4.838 X
+1.2 -0.6 tanb(MS)=57.94 mA=1969 stau1=5590 Bs=4.446 X
+1.2 -0.4 tanb(MS)=57.77 mA=1880 stau1=5773 Bs=4.425 X
+1.2 -0.2 tanb(MS)=57.62 mA=1779 stau1=5909 Bs=4.467 X
+1.2 +0.0 tanb(MS)=57.48 mA=1661 stau1=6000 Bs=4.499 X
+1.2 +0.4 tanb(MS)=57.27 mA=1350 stau1=6050 Bs=4.799 X
+1.2 +0.6 tanb(MS)=57.20 mA=1132 stau1=6010 Bs=5.369 X
