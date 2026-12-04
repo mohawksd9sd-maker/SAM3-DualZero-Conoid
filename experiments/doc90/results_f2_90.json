@@ -1,0 +1,17 @@
+{
+ "g_Lambda": 0.683967019,
+ "f0": 10.548711838547495,
+ "f2Lambda2_min": 7.314888144381132e+36,
+ "f2_over_f0_Lambda2_min": 6.934389958071274e+35,
+ "f2_min_at_Lambda": 132568.86911238465,
+ "M12": 8228.671804060692,
+ "delta_derived_max": -4.096460484434675e+28,
+ "scalar_m2_universal_max": -2.7737559832285094e+36,
+ "scalar_mass_tachyonic_GeV": 1.6654596912650002e+18,
+ "higgs_ccm_mu0_GeV": 1.1776578414863355e+18,
+ "doc88_valid_delta": [
+  -0.7,
+  0.4
+ ],
+ "tuning_needed": 9.764527242966958e-30
+}
