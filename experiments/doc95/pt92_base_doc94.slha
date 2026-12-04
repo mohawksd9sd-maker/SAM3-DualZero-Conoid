@@ -1,0 +1,176 @@
+# WARNING: Don't understand data input 20 0.00000000e+00 in block SOFTSUSY: ignoring it
+# SOFTSUSY4.1.13 SLHA compliant output
+# B.C. Allanach, Comput. Phys. Commun. 143 (2002) 305-331, hep-ph/0104145
+Block SPINFO          # Program information
+     1    SOFTSUSY    # spectrum calculator
+     2    4.1.13       # version number
+Block MODSEL  # Select model
+     1    0   # nonUniversal
+Block SMINPUTS             # Standard Model inputs
+     1    1.27934000e+02   # alpha_em^(-1)(MZ) SM MSbar
+     2    1.16637870e-05   # G_Fermi
+     3    1.18000000e-01   # alpha_s(MZ)MSbar
+     4    9.11876000e+01   # MZ(pole)
+     5    4.18300000e+00   # mb(mb)
+     6    1.72600000e+02   # Mtop(pole)
+     7    1.77686000e+00   # Mtau(pole)
+Block MINPAR               # SUSY breaking input parameters
+     3    5.94047300e+01   # tanb, DRbar, Feynman gauge
+     4    1.00000000e+00   # sign(mu)
+Block EXTPAR               # non-universal SUSY breaking parameters
+      0    7.42819100e+15  # MX scale
+      1    7.43790400e+03  # M_1(MX)
+      2    7.43790400e+03  # M_2(MX)
+      3    7.43790400e+03  # M_3(MX)
+     11   -8.22677200e+03  # At(MX)
+     12   -8.22677200e+03  # Ab(MX)
+     13   -6.53633900e+03  # Atau(MX)
+     21    6.70574700e+07  # mHd^2(MX)
+     22    6.70574700e+07  # mHu^2(MX)
+     31    8.18886200e+03  # meL(MX)
+     32    8.18886200e+03  # mmuL(MX)
+     33    8.18886200e+03  # mtauL(MX)
+     34    7.76863700e+03  # meR(MX)
+     35    7.76863700e+03  # mmuR(MX)
+     36    7.76863700e+03  # mtauR(MX)
+     41    9.60229200e+03  # mqL1(MX)
+     42    9.60229200e+03  # mqL2(MX)
+     43    9.60229200e+03  # mqL3(MX)
+     44    9.24652700e+03  # muR(MX)
+     45    9.24652700e+03  # mcR(MX)
+     46    9.24652700e+03  # mtR(MX)
+     47    9.24652700e+03  # mdR(MX)
+     48    9.24652700e+03  # msR(MX)
+     49    9.24652700e+03  # mbR(MX)
+# SOFTSUSY-specific non SLHA information:
+# mixing=0 Desired accuracy=1.00000000e-04 Achieved accuracy=9.14465453e-06
+# 3-loop RGE corrections are off. 2-loop Yukawa/g3 thresholds are off
+# 2-loop SUSY QCD computation of squark/gluino pole masses are off
+# Matching scale=1.72600000e+02
+Block MASS                      # Mass spectrum
+# PDG code     mass             particle
+        24     8.03639770e+01   # MW
+        25     1.27569141e+02   # h0
+        35     3.26008994e+03   # H0
+        36     3.26007279e+03   # A0
+        37     3.26117561e+03   # H+
+   1000021     1.45934023e+04   # ~g
+   1000022     3.51106452e+03   # ~neutralino(1)
+   1000023     6.33353151e+03   # ~neutralino(2)
+   1000024     6.33369511e+03   # ~chargino(1)
+   1000025    -8.07311431e+03   # ~neutralino(3)
+   1000035     8.07481044e+03   # ~neutralino(4)
+   1000037     8.07513426e+03   # ~chargino(2)
+   1000001     1.57676970e+04   # ~d_L
+   1000002     1.57676211e+04   # ~u_L
+   1000003     1.57671649e+04   # ~s_L
+   1000004     1.57670889e+04   # ~c_L
+   1000005     1.21893962e+04   # ~b_1
+   1000006     1.12219050e+04   # ~t_1
+   1000011     9.42542314e+03   # ~e_L
+   1000012     9.42475003e+03   # ~nue_L
+   1000013     9.42207399e+03   # ~mu_L
+   1000014     9.42140076e+03   # ~numu_L
+   1000015     3.70149847e+03   # ~stau_1
+   1000016     7.87919002e+03   # ~nu_tau_L
+   2000001     1.49804400e+04   # ~d_R
+   2000002     1.50453293e+04   # ~u_R
+   2000003     1.49793468e+04   # ~s_R
+   2000004     1.50452902e+04   # ~c_R
+   2000005     1.26836311e+04   # ~b_2
+   2000006     1.26850938e+04   # ~t_2
+   2000011     8.22062949e+03   # ~e_R
+   2000013     8.21288557e+03   # ~mu_R
+   2000015     7.88109643e+03   # ~stau_2
+Block alpha                     # Effective Higgs mixing parameter
+          -1.69000098e-02       # alpha - evaluated at p^2=0
+Block nmix                  # neutralino mixing matrix Q=1.16978314e+04
+  1  1     9.99971599e-01   # N_{1,1}
+  1  2    -9.44930930e-05   # N_{1,2}
+  1  3     6.86719869e-03   # N_{1,3}
+  1  4    -3.10389607e-03   # N_{1,4}
+  2  1     3.02424304e-04   # N_{2,1}
+  2  2     9.99598385e-01   # N_{2,2}
+  2  3    -2.24934685e-02   # N_{2,3}
+  2  4     1.72342930e-02   # N_{2,4}
+  3  1    -2.66062704e-03   # N_{3,1}
+  3  2     3.72055690e-03   # N_{3,2}
+  3  3     7.07086755e-01   # N_{3,3}
+  3  4     7.07112014e-01   # N_{3,4}
+  4  1    -7.04493584e-03   # N_{4,1}
+  4  2     2.80930057e-02   # N_{4,2}
+  4  3     7.06735599e-01   # N_{4,3}
+  4  4    -7.06884676e-01   # N_{4,4}
+Block Umix                  # chargino U mixing matrix  at Q=1.16978314e+04
+  1  1     9.99493840e-01   # U_{1,1}
+  1  2    -3.18129517e-02   # U_{1,2}
+  2  1     3.18129517e-02   # U_{2,1}
+  2  2     9.99493840e-01   # U_{2,2}
+Block Vmix                  # chargino V mixing matrix  at Q=1.16978314e+04
+  1  1     9.99702889e-01   # V_{1,1}
+  1  2    -2.43748431e-02   # V_{1,2}
+  2  1     2.43748431e-02   # V_{2,1}
+  2  2     9.99702889e-01   # V_{2,2}
+Block stopmix               # stop mixing matrix at Q=1.16978314e+04
+  1  1     5.06395642e-02   # F_{11}
+  1  2     9.98716994e-01   # F_{12}
+  2  1     9.98716994e-01   # F_{21}
+  2  2    -5.06395642e-02   # F_{22}
+Block sbotmix               # sbottom mixing matrix at Q=1.16978314e+04
+  1  1     7.37836609e-02   # F_{11}
+  1  2     9.97274271e-01   # F_{12}
+  2  1     9.97274271e-01   # F_{21}
+  2  2    -7.37836609e-02   # F_{22}
+Block staumix               # stau mixing matrix at Q=1.16978314e+04
+  1  1     1.93822630e-02   # F_{11}
+  1  2     9.99812146e-01   # F_{12}
+  2  1     9.99812146e-01   # F_{21}
+  2  2    -1.93822630e-02   # F_{22}
+Block gauge Q= 1.16978314e+04  # SM gauge couplings
+     1     3.67585384e-01   # g'(Q)MSSM DRbar
+     2     6.28662371e-01   # g(Q)MSSM DRbar
+     3     9.46367669e-01   # g3(Q)MSSM DRbar
+Block yu Q= 1.16978314e+04  
+  3  3     7.73528650e-01   # Yt(Q)MSSM DRbar
+Block yd Q= 1.16978314e+04  
+  3  3     6.56542380e-01   # Yb(Q)MSSM DRbar
+Block ye Q= 1.16978314e+04  
+  3  3     6.67275389e-01   # Ytau(Q)MSSM DRbar
+Block hmix Q= 1.16978314e+04 # Higgs mixing parameters
+     1     8.08067467e+03    # mu(Q)MSSM DRbar
+     2     5.92461593e+01    # tan beta(Q)MSSM DRbar Feynman gauge
+     3     2.42092703e+02    # higgs vev(Q)MSSM DRbar Feynman gauge
+     4     3.72783089e+07    # mA^2(Q)MSSM DRbar
+Block msoft Q= 1.16978314e+04  # MSSM DRbar SUSY breaking parameters
+     1     3.54315480e+03      # M_1(Q)
+     2     6.13561988e+03      # M_2(Q)
+     3     1.39869379e+04      # M_3(Q)
+    21    -5.27155199e+07      # mH1^2(Q)
+    22    -6.32631241e+07      # mH2^2(Q)
+    31     9.38119536e+03      # meL(Q)
+    32     9.37783062e+03      # mmuL(Q)
+    33     7.87064813e+03      # mtauL(Q)
+    34     8.19829921e+03      # meR(Q)
+    35     8.19054143e+03      # mmuR(Q)
+    36     3.74969697e+03      # mtauR(Q)
+    41     1.54282860e+04      # mqL1(Q)
+    42     1.54277392e+04      # mqL2(Q)
+    43     1.24511433e+04      # mqL3(Q)
+    44     1.47194819e+04      # muR(Q)
+    45     1.47194418e+04      # mcR(Q)
+    46     1.09897163e+04      # mtR(Q)
+    47     1.46515247e+04      # mdR(Q)
+    48     1.46504004e+04      # msR(Q)
+    49     1.19360925e+04      # mbR(Q)
+Block au Q= 1.16978314e+04  
+  1  1    -1.06254471e+04      # Au(Q)MSSM DRbar
+  2  2    -1.06251604e+04      # Ac(Q)MSSM DRbar
+  3  3    -1.30164368e+04      # At(Q)MSSM DRbar
+Block ad Q= 1.16978314e+04  
+  1  1    -1.07562699e+04      # Ad(Q)MSSM DRbar
+  2  2    -1.07554779e+04      # As(Q)MSSM DRbar
+  3  3    -1.39972526e+04      # Ab(Q)MSSM DRbar
+Block ae Q= 1.16978314e+04  
+  1  1     6.09751602e+02      # Ae(Q)MSSM DRbar
+  2  2     6.09891358e+02      # Amu(Q)MSSM DRbar
+  3  3    -2.99403268e+03      # Atau(Q)MSSM DRbar
