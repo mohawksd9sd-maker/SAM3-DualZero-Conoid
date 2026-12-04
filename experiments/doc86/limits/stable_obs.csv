@@ -1,0 +1,19 @@
+#: table_doi: 10.17182/hepdata.158643.v1/t30
+#: name: Figure_figaux_07_obs
+#: description: The 95\% CL exclusion limits from the di-track search on cross-section versus mass for staus with a detector-stable lifetime.
+#: data_file: figaux_07_obs.yaml
+#: keyword cmenergies: 13000.0
+#: keyword reactions: Stau --> tau Gluino
+#: keyword phrases: Proton-Proton Scattering | Supersymmetry | SUSY | Long-lived particles
+#: keyword observables: CLS | SIG
+#: SQRT(S) [GeV],13000
+#: LUMINOSITY [fb$^{-1}$],140
+#: Limit,Observed
+Mass [GeV],Upper limit on cross-section [pb]
+200,0.01969
+300,0.0029
+400,0.0015
+500,0.00078
+600,0.00061
+700,0.00055
+
