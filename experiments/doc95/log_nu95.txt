@@ -1,0 +1,16 @@
+A  one-loop MSSM at Lambda: g1,g2,g3 = 0.6790 0.6763 0.6821 ; y_t = 0.5456 y_b = 0.4691 y_tau = 0.8437 ; y_t/g2 = 0.8066 (spectral boundary sqrt(5/9) = 0.7454)
+A  variant: y_nu3(Lambda) = sqrt(5/9) g2(Lambda) = 0.5041 (spectral boundary) => M_R3 ~ 1.327e+14 GeV
+A  trace-level (third generation) seesaw: y_nu3(M_R) = 0.5302, RG factor kappa(M_Z)/kappa(M_R) = 0.9144, m3 = 0.0501 eV (NO, m1=0)  =>  M_R3 = 1.5540e+14 GeV = Lambda/47.8
+A  DESI DR2 Sigma m_nu < 0.0642 eV => NO: m1 < 0.0042 eV, m3 in [0.0501, 0.0503]; IO excluded at 95% (Sigma_min(IO) = 0.0989)
+A  Y_nu = Y_u eigenvalues at M_R: [2.9382e-06 1.4321e-03 5.3024e-01] (ratios u/t at M_R 5.582e-06, c/t 2.721e-03)
+A  VL=1    NO: smallest heaviest-M_R over phases at m_light=1e-6: 6.56e+17 GeV ; M_k <= Lambda needs m_light >= 8.71e-05 eV
+A  VL=1    IO: smallest heaviest-M_R over phases at m_light=1e-6: 3.43e+18 GeV ; M_k <= Lambda needs m_light >= 4.86e-04 eV
+A  VL=CKM  NO: smallest heaviest-M_R over phases at m_light=1e-6: 7.81e+17 GeV ; M_k <= Lambda needs m_light >= 1.03e-04 eV
+A  VL=CKM  IO: smallest heaviest-M_R over phases at m_light=1e-6: 3.10e+18 GeV ; M_k <= Lambda needs m_light >= 4.86e-04 eV
+A  VL=1    NO window: m1 in [8.71e-05, 0.0042] eV ; Sigma m_nu in [0.0589, 0.0642] ; m_bb in [0.08, 6.54] meV ; lightest M_R in [3.7e+04, 2.8e+06] GeV
+A  VL=1    NO window LFV (N_R-mass-basis logs): BR(mu->e gamma) in [9.0e-34, 1.3e-29], median over phases 6.2e-32 (MEG II 2025 < 1.5e-13) ; BR(tau->mu gamma) up to 3.3e-20
+A  VL=CKM  NO window: m1 in [1.03e-04, 0.0042] eV ; Sigma m_nu in [0.0589, 0.0642] ; m_bb in [0.10, 6.52] meV ; lightest M_R in [2.3e+04, 9.5e+06] GeV
+A  VL=CKM  NO window LFV (N_R-mass-basis logs): BR(mu->e gamma) in [5.3e-23, 1.0e-18], median over phases 3.2e-20 (MEG II 2025 < 1.5e-13) ; BR(tau->mu gamma) up to 2.4e-15
+A  LFV VL=1   : BR(mu->e gamma) = 0.0e+00 (MEG II 2025 < 1.5e-13) ; BR(tau->mu gamma) = 0.0e+00 ; BR(tau->e gamma) = 0.0e+00 (Belle II reach ~1e-9)
+A  LFV VL=CKM : BR(mu->e gamma) = 2.7e-19 (MEG II 2025 < 1.5e-13) ; BR(tau->mu gamma) = 6.4e-16 ; BR(tau->e gamma) = 2.8e-17 (Belle II reach ~1e-9)
+A  for contrast, a PMNS-like Y_nu (not Pati-Salam) would give BR(mu->e gamma) = 2.2e-14
