@@ -1,0 +1,26 @@
+1  Landau-Zener p/sqrt(gamma)=0.2 : numeric |beta|^2 = 0.881912 ; exp(-pi p^2/gamma) = 0.881911
+1  Landau-Zener p/sqrt(gamma)=0.5 : numeric |beta|^2 = 0.455939 ; exp(-pi p^2/gamma) = 0.455938
+1  Landau-Zener p/sqrt(gamma)=0.8 : numeric |beta|^2 = 0.133905 ; exp(-pi p^2/gamma) = 0.133906
+1  Landau-Zener p/sqrt(gamma)=1.2 : numeric |beta|^2 = 0.010847 ; exp(-pi p^2/gamma) = 0.010847
+2  CPT vacuum integral I = 0.12593 (in-out vacuum would be 0.44311) ; rho_DM/s = 4.3733e-10 GeV
+2  DM nu_R mass (g* = 106.75): M_1 = 4.919e+08 GeV  [BFT 2018 quote: 4.8e8 GeV]
+2   variant g*=106.75+3.5 (3 nu_R x 7/8 x 2... as g*=110.25) M_1 = 4.935e+08 GeV
+2   variant Omega_c h^2 = 0.118 (P-ACT-LB)                M_1 = 4.886e+08 GeV
+2   variant in-out vacuum instead of CPT vacuum           M_1 = 2.974e+08 GeV
+3  lightest neutrino massless (NO): Sigma m_nu = 0.0588 eV (DESI DR2+CMB < 0.0642 [I]) ; m_bb in [1.50, 3.72] meV (KamLAND-Zen < 28-122 meV [I])
+3  IO with m3 = 0 would give Sigma = 0.1004 eV: excluded by DESI DR2 at 95% ; so the framework needs NO
+4  at M_Pbar: alpha_Y=0.0176 alpha_2=0.0207 alpha_3=0.0196 ; c_beta=-0.00333 ; P_R(k_P)=1.016e-10 ; n_s = 1-7a3/pi = 0.9564 ; A_s(k*) self-consistent = 1.62e-09
+4  at M_Pl  : alpha_Y=0.0182 alpha_2=0.0203 alpha_3=0.0189 ; c_beta=-0.00308 ; P_R(k_P)=8.684e-11 ; n_s = 1-7a3/pi = 0.9579 ; A_s(k*) self-consistent = 1.26e-09
+4  pull (data - prediction)/sigma, M_Pbar | CMB-SPA (Planck+ACT+SPT 2025)       : +4.0 sigma
+4  pull (data - prediction)/sigma, M_Pbar | P-ACT-LB (ACT DR6 2025)             : +5.3 sigma
+4  pull (data - prediction)/sigma, M_Pbar | CMB-SPA + DESI DR2                  : +6.1 sigma
+4  pull (data - prediction)/sigma, M_Pbar | SPA+BK (arXiv:2512.10613)           : +3.7 sigma
+4  pull (data - prediction)/sigma, M_Pbar | Planck 2018 (no running)            : +2.0 sigma
+4  pull (data - prediction)/sigma, M_Pl | CMB-SPA (Planck+ACT+SPT 2025)         : +3.5 sigma
+4  pull (data - prediction)/sigma, M_Pl | P-ACT-LB (ACT DR6 2025)               : +4.8 sigma
+4  pull (data - prediction)/sigma, M_Pl | CMB-SPA + DESI DR2                    : +5.5 sigma
+4  pull (data - prediction)/sigma, M_Pl | SPA+BK (arXiv:2512.10613)             : +3.2 sigma
+4  pull (data - prediction)/sigma, M_Pl | Planck 2018 (no running)              : +1.7 sigma
+4  amplitude: self-consistent 1.62e-09 ; with measured n_s = 0.9684: 7.56e-10 ; measured A_s = 2.10e-9 (ratios 0.77, 0.36)
+4  amplitude: self-consistent 1.26e-09 ; with measured n_s = 0.9684: 6.46e-10 ; measured A_s = 2.10e-9 (ratios 0.60, 0.31)
+5  prediction r = 0 (no primordial long-wavelength tensors) ; data: r < 0.036 (BK18), < 0.034 (SPA+BK, 2025), < 0.033 (BK+SPTpol+SPT-3G+Planck+WMAP, 2026) [I] -> consistent ; sigma(r) ~ 1e-3 expected from SO / South Pole Observatory / LiteBIRD in the 2030s [I]
