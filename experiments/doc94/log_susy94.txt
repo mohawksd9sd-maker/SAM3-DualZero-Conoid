@@ -1,0 +1,11 @@
+A1 exp         f0: F=1.0000 B=0.00e+00 | f2: F=1.00000 B=1.00000 | f4 ratio B/F=2.0000 (m(2)=2) | f6 ratio=3.0000 (m(3)=3)
+A1 gauss       f0: F=1.0000 B=0.00e+00 | f2: F=0.88623 B=0.88623 | f4 ratio B/F=2.0000 (m(2)=2) | f6 ratio=3.0000 (m(3)=3)
+A1 bump3       f0: F=1.0000 B=0.00e+00 | f2: F=0.25000 B=0.25000 | f4 ratio B/F=2.0000 (m(2)=2) | f6 ratio=3.0000 (m(3)=3)
+A1 smooth_step f0: F=0.9997 B=0.00e+00 | f2: F=1.00004 B=1.00004 | f4 ratio B/F=2.0000 (m(2)=2) | f6 ratio=3.0000 (m(3)=3)
+A1 doc 92 f_B = (2u - u^2/2)e^-u equals m(s) = s(3-s)/2 applied to e^-u: max dev 6.66e-10
+A2 S^4 exp    a4 term: fermion-type 0.32234 (f0 a4 = 0.32222), boson f_B: -1.22e-04 ; Lambda dS/dLambda = 1.70773e+06 vs 2 Tr f_B = 1.70773e+06
+A2 S^4 gauss  a4 term: fermion-type 0.32222 (f0 a4 = 0.32222), boson f_B: 1.23e-07 ; Lambda dS/dLambda = 854279 vs 2 Tr f_B = 854279
+A2 S^4 smooth_step a4 term: fermion-type 0.32211 (f0 a4 = 0.32211), boson f_B: -3.27e-07 ; Lambda dS/dLambda = 898256 vs 2 Tr f_B = 898256
+A3a monopole S^2: Str f(Q^2) = {'n=0,exp': 0.0, 'n=0,gauss': 0.0, 'n=1,exp': 1.0, 'n=1,gauss': 1.0, 'n=2,exp': 2.0, 'n=2,gauss': 2.0, 'n=5,exp': 5.0, 'n=5,gauss': 5.0} (= f(0) x index; all Lambda^2 terms, incl. gravity, cancel)
+A3c fermion-determinant route: Lambda d/dLambda(-1/2 log det) ~ zeta(0) = a4 - n_0 = -0.6778 != 0 (log Lambda gauge terms, route-3 type)
+A4 F^2 coefficients from the fermion trace: SM fermions [4.0, 4.0, 4.0] (unified), MSSM fermions [4.4, 6.0, 6.0] (positive, NOT unified)
