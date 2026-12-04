@@ -1,0 +1,8 @@
+0.3 -1.0 FAILED None {'reason': 'tachyonic sfermion'}
+0.0 -0.6 FAILED None {'reason': 'tachyonic sfermion'}
+0.9 -0.3 FAILED None {'reason': 'm_A^2 <= 0', 'mA2': -0.006424531841418002}
+0.65 -0.45 Xt^=-1.103 M_S=20313 Mt=171.474 Mh=126.934 tanb=58.97 mA/MS=0.183
+0.0 0.4 Xt^=-0.866 M_S=22105 Mt=171.327 Mh=126.159 tanb=59.06 mA/MS=0.237
+0.15 -0.3 Xt^=-1.109 M_S=19075 Mt=171.562 Mh=126.261 tanb=59.72 mA/MS=0.274
+0.6 0.4 Xt^=-0.822 M_S=25701 Mt=171.177 Mh=126.658 tanb=58.24 mA/MS=0.131
+0.85 -0.6 Xt^=-1.114 M_S=24056 Mt=171.406 Mh=127.395 tanb=58.54 mA/MS=0.068
