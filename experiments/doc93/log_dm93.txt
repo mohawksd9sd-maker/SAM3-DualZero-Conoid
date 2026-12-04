@@ -1,0 +1,50 @@
+A  Lambda/(sqrt3 Mbar_P) = 1.7613e-03
+A  M12=7438: m32(k=1, Mmed=Lambda) = 13.10 GeV ; k=4pi: 1.042 GeV ; k=1, Mmed=Mbar_P: 4294 GeV ; GMSB N=1 at Lambda: 4415 GeV, N=5: 883 GeV
+A  M12=8170: m32(k=1, Mmed=Lambda) = 14.39 GeV ; k=4pi: 1.145 GeV ; k=1, Mmed=Mbar_P: 4717 GeV ; GMSB N=1 at Lambda: 4850 GeV, N=5: 970 GeV
+A  anomaly-mediated gaugino masses at m32 = 13 GeV: ['0.255', '0.039', '-0.116'] GeV (negligible vs 7.4 TeV)
+B  SBBN reference: {'Yp': 0.2470199, 'DH': 2.45416e-05, 'He3H': 1.03272e-05, 'Li7H': 5.381927e-10, 'Li6H': 1.079474e-14}
+B  base      bino m=3511 Om=20.2  [nominal] BBN ceiling m32 <= 19.17 GeV (tau 0.406 s); first fail: mG=22.5 tau=0.558 dD/H=-0.018 dYp=+0.0062 ['Yp']
+B  base      bino m=3511 Om=20.2  [conservative] BBN ceiling m32 <= 13.92 GeV (tau 0.214 s); first fail: mG=16.3 tau=0.295 dD/H=-0.025 dYp=+0.0063 ['Yp']
+B  base      bino m=3511 Om=20.2  [stress_x10] BBN ceiling m32 <= 19.17 GeV (tau 0.406 s); first fail: mG=22.5 tau=0.558 dD/H=-0.018 dYp=+0.0062 ['Yp']
+B  base      cited KKMT(uubar,1TeV) ceiling: m32 <= None GeV (tau None s); natural Bh m Y = 1.37e-08 GeV vs bound 2.79e-09
+B  base      Ly-alpha: v0=1.14e-08 c, m_WDM,eq=5.16 keV, f_NTP=0.63 vs f_max=0.93 -> ok ; Ly-a ceiling m32 <= 20.36 GeV
+B  base      window m32 in ['1.04', '19.17'] GeV (nominal), ['1.04', '13.92'] (conservative); natural m32=13.10 tau=0.189 s Om_NTP=0.0755 TR=3.45e+04 lambda_FS=0.06 Mpc f_NTP=0.63; TR range ['479', '3.46e+04']
+B  dbqcd+15  stau m=3271 Om=1.19  [nominal] BBN ceiling m32 <= 400.0 GeV (tau 267 s); first fail: None
+B  dbqcd+15  stau m=3271 Om=1.19  [conservative] BBN ceiling m32 <= 340.89 GeV (tau 191 s); first fail: mG=400.0 tau=267 dD/H=+0.112 dYp=+0.0000 ['D/H']
+B  dbqcd+15  stau m=3271 Om=1.19  [stress_x10] BBN ceiling m32 <= 400.0 GeV (tau 267 s); first fail: None
+B  dbqcd+15  Ly-alpha: v0=1.27e-08 c, m_WDM,eq=2.39 keV, f_NTP=0.04 vs f_max=0.41 -> ok ; Ly-a ceiling m32 <= 308.47 GeV
+B  dbqcd+15  window m32 in ['1.04', '329.18'] GeV (nominal), ['1.04', '329.18'] (conservative); natural m32=13.09 tau=0.269 s Om_NTP=0.0048 TR=9.29e+04 lambda_FS=0.07 Mpc f_NTP=0.04; TR range ['503', '1.09e+07']
+B  dbqcd-15  bino m=3515 Om=41.6  [nominal] BBN ceiling m32 <= 11.87 GeV (tau 0.155 s); first fail: mG=13.9 tau=0.213 dD/H=-0.027 dYp=+0.0067 ['Yp']
+B  dbqcd-15  bino m=3515 Om=41.6  [conservative] BBN ceiling m32 <= 10.11 GeV (tau 0.112 s); first fail: mG=11.9 tau=0.155 dD/H=-0.035 dYp=+0.0071 ['Yp']
+B  dbqcd-15  bino m=3515 Om=41.6  [stress_x10] BBN ceiling m32 <= 11.87 GeV (tau 0.155 s); first fail: mG=13.9 tau=0.213 dD/H=-0.027 dYp=+0.0067 ['Yp']
+B  dbqcd-15  cited KKMT(uubar,1TeV) ceiling: m32 <= None GeV (tau None s); natural Bh m Y = 2.81e-08 GeV vs bound 2.81e-09
+B  dbqcd-15  Ly-alpha: v0=1.14e-08 c, m_WDM,eq=6.18 keV, f_NTP=1.29 vs f_max=1.00 -> FAIL ; Ly-a ceiling m32 <= 9.79 GeV
+B  dbqcd-15  window m32 in ['1.04', '10.13'] GeV (nominal), ['1.04', '10.11'] (conservative); natural m32=13.11 tau=0.189 s Om_NTP=0.1553 TR=0 lambda_FS=0.06 Mpc f_NTP=1.29; TR range ['452', '7.73e+03']
+B  dtau0     bino m=3516 Om=42.5  [nominal] BBN ceiling m32 <= 11.87 GeV (tau 0.154 s); first fail: mG=13.9 tau=0.213 dD/H=-0.027 dYp=+0.0068 ['Yp']
+B  dtau0     bino m=3516 Om=42.5  [conservative] BBN ceiling m32 <= 10.11 GeV (tau 0.112 s); first fail: mG=11.9 tau=0.154 dD/H=-0.036 dYp=+0.0072 ['Yp']
+B  dtau0     bino m=3516 Om=42.5  [stress_x10] BBN ceiling m32 <= 11.87 GeV (tau 0.154 s); first fail: mG=13.9 tau=0.213 dD/H=-0.027 dYp=+0.0068 ['Yp']
+B  dtau0     cited KKMT(uubar,1TeV) ceiling: m32 <= None GeV (tau None s); natural Bh m Y = 2.87e-08 GeV vs bound 2.81e-09
+B  dtau0     Ly-alpha: v0=1.14e-08 c, m_WDM,eq=6.22 keV, f_NTP=1.32 vs f_max=1.00 -> FAIL ; Ly-a ceiling m32 <= 9.8 GeV
+B  dtau0     window m32 in ['1.04', '9.92'] GeV (nominal), ['1.04', '9.92'] (conservative); natural m32=13.12 tau=0.189 s Om_NTP=0.1586 TR=0 lambda_FS=0.06 Mpc f_NTP=1.32; TR range ['450', '7.39e+03']
+B  dtau2     stau m=3109 Om=0.954  [nominal] BBN ceiling m32 <= 340.89 GeV (tau 247 s); first fail: mG=400.0 tau=346 dD/H=+0.066 dYp=+0.0000 ['D/H']
+B  dtau2     stau m=3109 Om=0.954  [conservative] BBN ceiling m32 <= 290.52 GeV (tau 177 s); first fail: mG=340.9 tau=247 dD/H=+0.078 dYp=+0.0000 ['D/H']
+B  dtau2     stau m=3109 Om=0.954  [stress_x10] BBN ceiling m32 <= 340.89 GeV (tau 247 s); first fail: mG=400.0 tau=346 dD/H=+0.082 dYp=-0.0001 ['D/H']
+B  dtau2     Ly-alpha: v0=1.37e-08 c, m_WDM,eq=2.16 keV, f_NTP=0.03 vs f_max=0.37 -> ok ; Ly-a ceiling m32 <= 322.42 GeV
+B  dtau2     window m32 in ['1.04', '340.89'] GeV (nominal), ['1.04', '290.52'] (conservative); natural m32=13.08 tau=0.347 s Om_NTP=0.0040 TR=9.35e+04 lambda_FS=0.08 Mpc f_NTP=0.03; TR range ['504', '1.58e+07']
+B  A0.5      bino m=3410 Om=35.5  [nominal] BBN ceiling m32 <= 11.87 GeV (tau 0.18 s); first fail: mG=13.9 tau=0.248 dD/H=-0.026 dYp=+0.0067 ['Yp']
+B  A0.5      bino m=3410 Om=35.5  [conservative] BBN ceiling m32 <= 10.11 GeV (tau 0.131 s); first fail: mG=11.9 tau=0.18 dD/H=-0.034 dYp=+0.0074 ['Yp']
+B  A0.5      bino m=3410 Om=35.5  [stress_x10] BBN ceiling m32 <= 11.87 GeV (tau 0.18 s); first fail: mG=13.9 tau=0.248 dD/H=-0.026 dYp=+0.0067 ['Yp']
+B  A0.5      cited KKMT(uubar,1TeV) ceiling: m32 <= None GeV (tau None s); natural Bh m Y = 2.39e-08 GeV vs bound 2.32e-09
+B  A0.5      Ly-alpha: v0=1.19e-08 c, m_WDM,eq=5.75 keV, f_NTP=1.11 vs f_max=1.00 -> FAIL ; Ly-a ceiling m32 <= 11.2 GeV
+B  A0.5      window m32 in ['1.01', '11.53'] GeV (nominal), ['1.01', '10.11'] (conservative); natural m32=12.75 tau=0.208 s Om_NTP=0.1327 TR=0 lambda_FS=0.07 Mpc f_NTP=1.11; TR range ['459', '1.07e+04']
+B  A1.5      stau m=3070 Om=0.68  [nominal] BBN ceiling m32 <= 400.0 GeV (tau 370 s); first fail: None
+B  A1.5      stau m=3070 Om=0.68  [conservative] BBN ceiling m32 <= 290.52 GeV (tau 189 s); first fail: mG=340.9 tau=263 dD/H=+0.067 dYp=+0.0000 ['D/H']
+B  A1.5      stau m=3070 Om=0.68  [stress_x10] BBN ceiling m32 <= 340.89 GeV (tau 263 s); first fail: mG=400.0 tau=370 dD/H=+0.077 dYp=-0.0001 ['D/H']
+B  A1.5      Ly-alpha: v0=1.39e-08 c, m_WDM,eq=1.98 keV, f_NTP=0.03 vs f_max=0.35 -> ok ; Ly-a ceiling m32 <= 426.9 GeV
+B  A1.5      window m32 in ['1.08', '400.00'] GeV (nominal), ['1.08', '290.52'] (conservative); natural m32=13.60 tau=0.399 s Om_NTP=0.0030 TR=9.43e+04 lambda_FS=0.08 Mpc f_NTP=0.03; TR range ['504', '2.76e+07']
+C  T_R check at (0.5,0) mG=58.7: doc 84 1.58e+06 GeV, one-loop here 1.52e+06 GeV
+C  r2_0.5_0      m_stau=2776 window m32 in [1.15, 246.0] GeV (cons., hadronic); natural 14.4 GeV tau=0.74 s Om_NTP=0.0047 T_R=9.29e+04; T_R window 503-1.15e+07 GeV
+C  r2_0.75_-0.2  m_stau=3806 window m32 in [1.16, 256.8] GeV (cons., Omega_NTP); natural 14.6 GeV tau=0.156 s Om_NTP=0.0068 T_R=9.12e+04; T_R window 503-6.24e+05 GeV
+C  b2_0.3_-0.6   m_stau=873 window m32 in [1.13, 35.5] GeV (cons., CBBN); natural 14.2 GeV tau=233 s Om_NTP=0.0005 T_R=9.65e+04; T_R window 505-6.25e+05 GeV
+C  b2_0.8_-0.6   m_stau=3354 window m32 in [1.08, 356.3] GeV (cons., Omega_NTP); natural 13.6 GeV tau=0.256 s Om_NTP=0.0046 T_R=9.3e+04; T_R window 503-1.42e+06 GeV
+C  b2_0_0        m_stau=1572 window m32 in [1.20, 96.8] GeV (cons., hadronic); natural 15.0 GeV tau=13.9 s Om_NTP=0.0014 T_R=9.57e+04; T_R window 505-4.17e+06 GeV

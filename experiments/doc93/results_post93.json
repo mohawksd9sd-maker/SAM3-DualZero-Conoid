@@ -1,0 +1,217 @@
+{
+ "B": {
+  "base": {
+   "nlsp": "bino",
+   "m_nlsp": 3511.06452,
+   "omega_fi_times_m32": 0.10141030546280841,
+   "m32_floor_freezein": 0.8450858788567368,
+   "m_gluino": 14593.4023,
+   "kkmt_tau01_m32": 9.518931583831101,
+   "kkmt_BhmY": 1.3651164924725663e-08,
+   "natural_m32": 13.10008208603726,
+   "natural_omega_ntp_plus_fi": 0.08323004872168652,
+   "natural_TR": 28232.28242209928,
+   "window_own": [
+    1.0424714094512089,
+    19.170851965691835
+   ],
+   "window_conservative": [
+    1.0424714094512089,
+    9.518931583831101
+   ],
+   "natural_in_own": true,
+   "natural_in_conservative": false,
+   "TP_formula_valid_at_natural": false
+  },
+  "dbqcd+15": {
+   "nlsp": "stau",
+   "m_nlsp": 3270.9031,
+   "omega_fi_times_m32": 0.10122969527081747,
+   "m32_floor_freezein": 0.843580793923479,
+   "m_gluino": 14579.8877,
+   "kkmt_tau01_m32": null,
+   "kkmt_BhmY": null,
+   "natural_m32": 13.086922409746544,
+   "natural_omega_ntp_plus_fi": 0.01250586622741767,
+   "natural_TR": 86368.66215557951,
+   "window_own": [
+    1.0414241956856307,
+    308.47017865407037
+   ],
+   "window_conservative": [
+    1.0414241956856307,
+    308.47017865407037
+   ],
+   "natural_in_own": true,
+   "natural_in_conservative": true,
+   "TP_formula_valid_at_natural": true
+  },
+  "dbqcd-15": {
+   "nlsp": "bino",
+   "m_nlsp": 3514.8742,
+   "omega_fi_times_m32": 0.10159600791355838,
+   "m32_floor_freezein": 0.8466333992796532,
+   "m_gluino": 14606.3574,
+   "kkmt_tau01_m32": 9.544780329517293,
+   "kkmt_BhmY": 2.809216965470944e-08,
+   "natural_m32": 13.112691613986987,
+   "natural_omega_ntp_plus_fi": 0.1630704513252193,
+   "natural_TR": null,
+   "window_own": [
+    1.043474843802836,
+    9.794319372895558
+   ],
+   "window_conservative": [
+    1.043474843802836,
+    9.544780329517293
+   ],
+   "natural_in_own": false,
+   "natural_in_conservative": false,
+   "TP_formula_valid_at_natural": false
+  },
+  "dtau0": {
+   "nlsp": "bino",
+   "m_nlsp": 3515.6344,
+   "omega_fi_times_m32": 0.1016300601256833,
+   "m32_floor_freezein": 0.8469171677140276,
+   "m_gluino": 14608.784,
+   "kkmt_tau01_m32": 9.549943333266837,
+   "kkmt_BhmY": 2.8688891453784794e-08,
+   "natural_m32": 13.115060797426436,
+   "natural_omega_ntp_plus_fi": 0.16636451231904095,
+   "natural_TR": null,
+   "window_own": [
+    1.043663377430576,
+    9.796185370266414
+   ],
+   "window_conservative": [
+    1.043663377430576,
+    9.549943333266837
+   ],
+   "natural_in_own": false,
+   "natural_in_conservative": false,
+   "TP_formula_valid_at_natural": false
+  },
+  "dtau2": {
+   "nlsp": "stau",
+   "m_nlsp": 3109.3869,
+   "omega_fi_times_m32": 0.10117453059895004,
+   "m32_floor_freezein": 0.8431210883245837,
+   "m_gluino": 14575.3687,
+   "kkmt_tau01_m32": null,
+   "kkmt_BhmY": null,
+   "natural_m32": 13.082511834004723,
+   "natural_omega_ntp_plus_fi": 0.011745857357146908,
+   "natural_TR": 87005.52890737027,
+   "window_own": [
+    1.0410732132200344,
+    322.42297946736426
+   ],
+   "window_conservative": [
+    1.0410732132200344,
+    290.51852147506395
+   ],
+   "natural_in_own": true,
+   "natural_in_conservative": true,
+   "TP_formula_valid_at_natural": true
+  },
+  "A0.5": {
+   "nlsp": "bino",
+   "m_nlsp": 3410.16567,
+   "omega_fi_times_m32": 0.09446105110145535,
+   "m32_floor_freezein": 0.7871754258454613,
+   "m_gluino": 14226.9467,
+   "kkmt_tau01_m32": 8.84956151647914,
+   "kkmt_BhmY": 2.3925540261638483e-08,
+   "natural_m32": 12.753359178886315,
+   "natural_omega_ntp_plus_fi": 0.1401094855181521,
+   "natural_TR": null,
+   "window_own": [
+    1.0148800771730762,
+    11.202561946080936
+   ],
+   "window_conservative": [
+    1.0148800771730762,
+    8.84956151647914
+   ],
+   "natural_in_own": false,
+   "natural_in_conservative": false,
+   "TP_formula_valid_at_natural": false
+  },
+  "A1.5": {
+   "nlsp": "stau",
+   "m_nlsp": 3070.20846,
+   "omega_fi_times_m32": 0.11201229793185251,
+   "m32_floor_freezein": 0.9334358160987709,
+   "m_gluino": 15112.2572,
+   "kkmt_tau01_m32": null,
+   "kkmt_BhmY": null,
+   "natural_m32": 13.595552372830639,
+   "natural_omega_ntp_plus_fi": 0.011249024422678016,
+   "natural_TR": 87421.9664195599,
+   "window_own": [
+    1.0818996821003715,
+    400.0
+   ],
+   "window_conservative": [
+    1.0818996821003715,
+    290.51852147506395
+   ],
+   "natural_in_own": true,
+   "natural_in_conservative": true,
+   "TP_formula_valid_at_natural": true
+  }
+ },
+ "C": {
+  "r2_0.5_0": {
+   "omega_fi_times_m32": 0.1343939561402241,
+   "m32_floor_freezein": 1.1199496345018676,
+   "window": [
+    1.1450795761692312,
+    245.98257414526353
+   ],
+   "natural": 14.389494337075883,
+   "natural_in": true
+  },
+  "r2_0.75_-0.2": {
+   "omega_fi_times_m32": 0.1393389535445785,
+   "m32_floor_freezein": 1.161157946204821,
+   "window": [
+    1.161157946204821,
+    256.80235166556685
+   ],
+   "natural": 14.5638590787369,
+   "natural_in": true
+  },
+  "b2_0.3_-0.6": {
+   "omega_fi_times_m32": 0.12798455842637863,
+   "m32_floor_freezein": 1.0665379868864886,
+   "window": [
+    1.1265789024783697,
+    35.47751535397776
+   ],
+   "natural": 14.157008014861193,
+   "natural_in": true
+  },
+  "b2_0.8_-0.6": {
+   "omega_fi_times_m32": 0.11338757567897008,
+   "m32_floor_freezein": 0.9448964639914174,
+   "window": [
+    1.0820090976776577,
+    356.2842077952419
+   ],
+   "natural": 13.596927329525801,
+   "natural_in": true
+  },
+  "b2_0_0": {
+   "omega_fi_times_m32": 0.1536543245707393,
+   "m32_floor_freezein": 1.280452704756161,
+   "window": [
+    1.280452704756161,
+    96.77531377334121
+   ],
+   "natural": 15.04644432333406,
+   "natural_in": true
+  }
+ }
+}

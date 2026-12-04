@@ -1,0 +1,12 @@
+D  base      bino m=3511  Omega_FI = 0.101 GeV/m32 -> m32 >= 0.85 GeV (if T_R >> m_sparticle); KKMT tau<0.1s -> m32 <= 9.52; window own ['1.04', '19.17'], conservative ['1.04', '9.52']; natural 13.10 in own=True cons=False, T_R(nat, incl. FI)=2.82e+04 (m_gluino 14593)
+D  dbqcd+15  stau m=3271  Omega_FI = 0.101 GeV/m32 -> m32 >= 0.84 GeV (if T_R >> m_sparticle); KKMT tau<0.1s -> m32 <= None; window own ['1.04', '308.47'], conservative ['1.04', '308.47']; natural 13.09 in own=True cons=True, T_R(nat, incl. FI)=8.64e+04 (m_gluino 14580)
+D  dbqcd-15  bino m=3515  Omega_FI = 0.102 GeV/m32 -> m32 >= 0.85 GeV (if T_R >> m_sparticle); KKMT tau<0.1s -> m32 <= 9.54; window own ['1.04', '9.79'], conservative ['1.04', '9.54']; natural 13.11 in own=False cons=False, T_R(nat, incl. FI)=None (m_gluino 14606)
+D  dtau0     bino m=3516  Omega_FI = 0.102 GeV/m32 -> m32 >= 0.85 GeV (if T_R >> m_sparticle); KKMT tau<0.1s -> m32 <= 9.55; window own ['1.04', '9.80'], conservative ['1.04', '9.55']; natural 13.12 in own=False cons=False, T_R(nat, incl. FI)=None (m_gluino 14609)
+D  dtau2     stau m=3109  Omega_FI = 0.101 GeV/m32 -> m32 >= 0.84 GeV (if T_R >> m_sparticle); KKMT tau<0.1s -> m32 <= None; window own ['1.04', '322.42'], conservative ['1.04', '290.52']; natural 13.08 in own=True cons=True, T_R(nat, incl. FI)=8.7e+04 (m_gluino 14575)
+D  A0.5      bino m=3410  Omega_FI = 0.094 GeV/m32 -> m32 >= 0.79 GeV (if T_R >> m_sparticle); KKMT tau<0.1s -> m32 <= 8.85; window own ['1.01', '11.20'], conservative ['1.01', '8.85']; natural 12.75 in own=False cons=False, T_R(nat, incl. FI)=None (m_gluino 14227)
+D  A1.5      stau m=3070  Omega_FI = 0.112 GeV/m32 -> m32 >= 0.93 GeV (if T_R >> m_sparticle); KKMT tau<0.1s -> m32 <= None; window own ['1.08', '400.00'], conservative ['1.08', '290.52']; natural 13.60 in own=True cons=True, T_R(nat, incl. FI)=8.74e+04 (m_gluino 15112)
+D  r2_0.5_0      Omega_FI ~ 0.134 GeV/m32 -> m32 >= 1.12; window [1.15, 246.0] GeV; natural 14.4 inside=True
+D  r2_0.75_-0.2  Omega_FI ~ 0.139 GeV/m32 -> m32 >= 1.16; window [1.16, 256.8] GeV; natural 14.6 inside=True
+D  b2_0.3_-0.6   Omega_FI ~ 0.128 GeV/m32 -> m32 >= 1.07; window [1.13, 35.5] GeV; natural 14.2 inside=True
+D  b2_0.8_-0.6   Omega_FI ~ 0.113 GeV/m32 -> m32 >= 0.94; window [1.08, 356.3] GeV; natural 13.6 inside=True
+D  b2_0_0        Omega_FI ~ 0.154 GeV/m32 -> m32 >= 1.28; window [1.28, 96.8] GeV; natural 15.0 inside=True
