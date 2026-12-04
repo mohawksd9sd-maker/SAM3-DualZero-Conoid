@@ -1,0 +1,21 @@
+A  per-generation anomalies (SM): {'SU3^3': '0', 'SU3^2 Y': '0', 'SU2^2 Y': '0', 'Y^3': '0', 'grav Y': '0', 'Witten SU2 doublets': '4'} -> all cancel within ONE generation; any N_gen allowed; doublets per generation = 4 (even) -> Witten anomaly absent for any N
+A  QCD asymptotic freedom: N_gen <= 8 ; SU(2) asymptotic freedom (1 Higgs): N_gen <= 5 ; CKM CP phases (N-1)(N-2)/2 = {1: 0, 2: 0, 3: 1, 4: 3, 5: 6} -> N >= 3 for CP violation
+A  measurement, not derivation: LEP Z width N_nu = 2.9963 +- 0.0074 [I: Janot-Jadach 2020]
+B  anomaly solution: Q_u = (N_c + 1)/(2*N_c), Q_d = (1 - N_c)/(2*N_c), Q_e = -1
+B  N_c = 3: Q_u=0.6667 Q_d=-0.3333 -> proton 1.0000, neutron 0.0000, electron -1.0000 (atoms neutral)
+B  N_c = 5: Q_u=0.6000 Q_d=-0.4000 -> proton 1.0000, neutron -0.0000, electron -1.0000 (atoms neutral)
+B  N_c = 7: Q_u=0.5714 Q_d=-0.4286 -> proton 1.0000, neutron 0.0000, electron -1.0000 (atoms neutral)
+C  3-3-1 anomaly-free (all five anomalies) for (N_gen: quark-triplet generations): {3: [1], 6: [2], 9: [3]}
+C  QCD AF with 3 quark flavours per generation (u, d, exotic): b3 = 11 - 2 N_gen > 0 -> N_gen <= 5 ; anomaly-free AND AF: N_gen in [3]
+C  SU(3)_L cubic anomaly for general N_c: N_gen (N_c - 1) = 2 N_c n_t -> allowed N_gen (<20): {3: [3, 6, 9, 12, 15, 18], 5: [5, 10, 15]}
+C  lepton triplet charges Q = T3 - sqrt3 T8 = [0.0, -1.0, 1.0] : (nu, e-, e+) = the +/-/0 triple
+C  sin^2 theta_W(mu) = 1/4 (Landau pole of g_X, minimal 3-3-1) at mu = 3.68 TeV (SM one-loop running) ; literature 3.6-3.9 TeV with 3-3-1 thresholds [R: Morisi-Ricciardi-Perdona PRD 2025], up to 8.5 TeV in a matched EFT [R: arXiv:2305.05066]
+C  data: bilepton m_Y > 1.3 TeV [R: PRD 109 (2024) 055030, ATLAS recast] -> mu_331 >~ 3.85 TeV: minimal model squeezed to 3.85-3.91 TeV (two-Higgs case), one-Higgs case excluded [R]
+D  holomorphic Euler characteristic chi(CP^n, O(m)) (checked against monomial counts: True); chi = 3 occurs for: CP^1 m=[2] (O(2) = T CP^1), CP^2 m=[-4, 1] (O(1)), CP^3 m=[]
+D  Dirac on twistor space CP^3 twisted by O(k): index = {-6: -35, -5: -20, -4: -10, -3: -4, -2: -1, -1: 0, 0: 0, 1: 0, 2: 1, 3: 4, 4: 10, 5: 20, 6: 35, 7: 56} -> never 3
+E  octonions: alternativity |(xx)y - x(xy)| = 1.5e-15 ; composition |xy|-|x||y| = 0.0e+00 ; non-associativity |(xy)z - x(yz)| = 10.14
+E  Jordan identity (A o B) o A^2 = A o (B o A^2) for Hermitian octonionic n x n: max violation n=2: 6.8e-15, n=3: 1.1e-13, n=4: 426.15 -> J_n(O) is Jordan only for n <= 3 (J_3(O): dim 27 = 3 + 3x8)
+E  Dynkin-diagram automorphism groups: {'A2': 2, 'A3': 2, 'D4': 6, 'D5': 2, 'D6': 2} -> only D4 = so(8) has S3 (order 6): triality permutes (8_v, 8_s, 8_c); the Z2 that swaps 8_s <-> 8_c (chirality +/-) fixes 8_v
+F  Brannen phase delta = 0.222239 rad vs 2/9 = 0.222222 (diff 1.7e-05); cos(delta + 2pi k/3) = [-0.678588, -0.296819, 0.975406] vs fitted [-0.678575, -0.296832, 0.975406]
+F  Koide Q = 0.6666645 +- 0.0000051 ; Q - 2/3 = -2.20e-06 (-0.43 sigma) ; Koide-predicted m_tau = 1776.969 MeV vs PDG 1776.93 +- 0.09 (-0.43 sigma)
+F  quark triples: {'(u,c,t) MSbar@M_Z': 0.8886, '(d,s,b) MSbar@M_Z': 0.7456} (Koide 2/3 fails)
