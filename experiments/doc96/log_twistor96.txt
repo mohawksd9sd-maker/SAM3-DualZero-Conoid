@@ -1,0 +1,17 @@
+T1 real x                : twistor norms on its CP^1 line in [-3.553e-15, +5.329e-15] ; fraction PT+ 0.00, PT- 0.00
+T1 Im x future timelike  : twistor norms on its CP^1 line in [-4.041e+01, -4.536e-02] ; fraction PT+ 0.00, PT- 1.00
+T1 Im x past timelike    : twistor norms on its CP^1 line in [+7.591e-02, +2.937e+01] ; fraction PT+ 1.00, PT- 0.00
+T1 Im x spacelike        : twistor norms on its CP^1 line in [-2.860e+01, +1.632e+01] ; fraction PT+ 0.42, PT- 0.58
+T1 identity Sigma(Z(x,pi)) = -2 Im(x).(pi-bar pi): 3.3840445741 vs 3.3840445741
+T1b Im x spacelike: the norm on the line is the Hermitian form -2 X(Im x), eigenvalues [-1.4142, 1.4142] (signature (1,1) since det = (Im x)^2/2 < 0) -> its zero set in CP^1 is one circle; sign changes per meridian [1, 2] (<= 2) -> PN cuts the Riemann sphere along a circle (the 'junction'), PT+ disc on one side, PT- disc on the other
+T2 det[Z1..Z4] for two points: null separated 8.08e-17 (lines meet = a shared light ray) ; timelike 0.475 (= (x-y)^2-proportional, here (x-y)^2=0.950)
+T3 Penrose transform: |box phi| = 2.40e-07 vs field scale 2.09e+00 (solves the massless wave equation) ; contrast |box phi^2| = 4.73e-02
+T3 homogeneity n <-> helicity h = -(n+2)/2: n = -4, -3, -2, -1, 0 -> h = [1.0, 0.5, 0.0, -0.5, -1.0]
+T4 MHV 6-gluon, scale lambda_1 by t: A -> t^2 A expected (helicity -1): ratio/t^(-2h) = 1.000000000000
+T4 MHV 6-gluon, scale lambda_2 by t: A -> t^2 A expected (helicity -1): ratio/t^(-2h) = 1.000000000000
+T4 MHV 6-gluon, scale lambda_3 by t: A -> t^-2 A expected (helicity +1): ratio/t^(-2h) = 1.000000000000
+T4 MHV 6-gluon, scale lambda_5 by t: A -> t^-2 A expected (helicity +1): ratio/t^(-2h) = 1.000000000000
+T5 two-twistor massive state: det p = m^2 = 0.8675764358 ; |I(Z1,Z2)|^2 = |<pi1 pi2>|^2 = 0.8675764358
+T5 infinity twistor: det I(Lambda) = (Lambda/6)^2 -> {0.0: 0.0, 1.0: 0.02777777777777778, -1.0: 0.02777777777777778, 3.0: 0.25} ; rank {0.0: 2, 1.0: 4, -1.0: 4} : non-degenerate iff Lambda != 0, sign of Lambda NOT fixed (det even in Lambda)
+T5 aligning pi2 -> pi1 drives m^2 = |<pi1 pi2>|^2 -> 9.44e-16 (the m^2 = 0 boundary: two twistors collapse to one null direction)
+T6 three-point spectral triple, d(+0,-0) = 2.5000 (sampled sup) vs 1/m1 + 1/m2 = 2.5000 : the distance adds through the junction
