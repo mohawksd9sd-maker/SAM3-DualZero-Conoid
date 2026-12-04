@@ -1,0 +1,26 @@
+1  local triality solved for all 28 generators: max residual 2.1e-14, unique (rank 56); homomorphism check |[B1,B2]-B([A1,A2])| = 6.2e-14
+1  Cartan weights: 8v [(-1.0, 0.0, 0.0, 0.0), (0.0, -1.0, 0.0, 0.0)] ; product of the four weights per state: v [0], s [-1], c [1] -> three inequivalent reps (8v, 8s, 8c)
+2  G2 = triality-fixed subalgebra: dim 14 (each element is a derivation: max defect 2.1e-15); su(3) = G2 fixing e7: dim 8; commutant of su(3) in so(8): dim 2; commutant inside G2: dim 0
+2  scan of all U(1)s commuting with colour: smallest mismatch of (singlet, triplet) charge sets between 8v, 8s, 8c = 0.328 (at theta=1.863): {'v': {'singlet': [-0.654441, 0.654441], 'triplet': [-0.436542, -0.436542, -0.436542, 0.436542, 0.436542, 0.436542]}, 's': {'singlet': [-0.327593, 0.327593], 'triplet': [-0.545492, -0.545492, -0.545492, 0.545492, 0.545492, 0.545492]}, 'c': {'singlet': [-0.982034, 0.982034], 'triplet': [-0.108949, -0.108949, -0.108949, 0.108949, 0.108949, 0.108949]}}
+2  relative mismatch (divided by the largest 8v charge): 0.501 -> no U(1) commuting with colour acts identically on 8v, 8s, 8c
+2  B-L of 8v (|lepton| = 1, |quark| = 1/3) acts on 8s and 8c with |charges| {'v': {'singlet': [1.0], 'triplet': [0.3333]}, 's': {'singlet': [1.0], 'triplet': [0.3333]}, 'c': {'singlet': [0.0], 'triplet': [0.6667]}} : the triality partners of a generation carry different B-L charges
+3  Der(J3(O)) = f4: dim 52 ; stabiliser of E11 (spin(9)): dim 36 ; preserving J3(C): dim 16 (su3+su3) ; both: dim 12, derived algebra dim 11, centre dim 1 -> su(3)+su(2)+u(1) (Dubois-Violette-Todorov reproduced)
+3  hypercharge-direction U(1) (centre) on x1 (2,3): charges (units of smallest) [-2.0, -2.0, -2.0, 0.0, 0.0, 2.0, 2.0, 2.0], leak out of block 2.5e-15
+3  hypercharge-direction U(1) (centre) on x2+x3: charges (units of smallest) [-3.0, -3.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 3.0, 3.0], leak out of block 2.2e-15
+3  hypercharge-direction U(1) (centre) on diag+x1: charges (units of smallest) [-2.0, -2.0, -2.0, 0.0, 0.0, 0.0, -0.0, 0.0, 2.0, 2.0, 2.0], leak out of block 2.5e-15
+4  Der(sedenions): dim 14 (= G2; the extra symmetry of the sedenions is the finite S3 [R: Brown 1967], used by Gresnigt for 3 generations of SU(3)c x U(1)em)
+5  S3-symmetric mass matrix eigenvalues [0.9, 0.9, 2.1] -> always a degenerate pair (a-b twice): exact triality/S3 symmetry gives equal masses
+5  Z3-circulant sqrt(M) eigenvalues [0.05967, 1.175488, 1.764842] = Brannen form a + 2|b| cos(delta + 2 pi k/3) [0.05967, 1.175488, 1.764842] ; Koide Q = 1/3 + 2|b|^2/(3a^2) = 0.500000 (formula 0.500000) -> Q = 2/3 iff |b|/a = 1/sqrt2: an extra condition, not forced
+6  Jordan cubic (Freudenthal det): Cayley-Hamilton residual max 7.1e-14 over 200 random X; max |Im root| = 0.0e+00 -> 3 real eigenvalues always (Dray-Manogue), and ANY real triple occurs (diagonal X): masses are free in J3(O)
+6  Singh-type matrix (diag 2/3, three imaginary unit octonions of norm^2 1/8): roots [0.054294, 0.666667, 1.279039] = q, q +- sqrt(sum|x|^2) = q +- sqrt(3/8): the spacing delta is set by the chosen norms
+6  sqrt(mu/me): Singh 2.0000 | data @M_Z 1.5957 +- 0.1362 (pull +3.0)
+6  sqrt(md/me): Singh 3.0000 | data @M_Z 2.3510 +- 0.0836 (pull +7.8)
+6  sqrt(ms/md): Singh 4.1596 | data @M_Z 4.4621 +- 0.2503 (pull -1.2)
+6  sqrt(mb/ms): Singh 6.7068 | data @M_Z 7.3079 +- 0.3186 (pull -1.9)
+6  sqrt(mtau/mmu): Singh 4.1596 | data @M_Z 4.1214 +- 0.0001 (pull +274.7) | pole 4.10094 (pull +565)
+6  sqrt(mmu/me): Singh 14.0975 | data @M_Z 14.5143 +- 0.0002 (pull -2349.6) | pole 14.37944 (pull -1801365)
+6  sqrt(mc/mu): Singh 23.5576 | data @M_Z 22.4514 +- 1.9411 (pull +0.6)
+6  sqrt(mt/mc): Singh 12.2788 | data @M_Z 16.4738 +- 0.2288 (pull -18.3)
+6  Singh alpha = exp[(1/3 - sqrt(3/8)) x 2/3] x 9/1024 = 1/137.04006 vs CODATA 2022 1/137.035999177: relative miss -3.0e-05 = 197580 x the experimental uncertainty (1.5e-10); inputs 2/3 and 9/1024 are chosen, not derived [A]
+6  look-elsewhere: of 2304 similar expressions exp[(p - sqrt(3/8)) r] s / 2^n, 1 land within 0.1% and 1 within 3.1e-5 of alpha; chance expectation for 3.1e-5 ~ 0.010 (log-uniform over 14 e-folds) -> one hit is a ~1% coincidence for this family alone, and the family itself was chosen after the fact [A]
+6  Koide of Singh's charged-lepton roots: 0.70833 vs 2/3 (and vs data 0.666665): fails
