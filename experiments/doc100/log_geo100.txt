@@ -1,0 +1,12 @@
+1  M_a(H)+M_2a(C): Hilbert dim per generation 2(2a)^2 = {1: 8, 2: 32, 3: 72, 4: 128} ; data (16 Weyl incl. nu_R, x2 for J) = 32 -> a = [2]: H+H+M4(C) (Pati-Salam), the order-one condition then reduces it to C+H+M3(C) [R: Chamseddine-Connes 2007-08]
+1  KO-dim of the finite space needed so that 4 + k = 2 mod 8: k = [6] (signs eps, eps', eps'' = (1, 1, -1)): chirality + no doubling + Majorana masses force KO-dim 6 [R/D]
+2  unimodularity det = 1 on H_F gives phi = -theta/3 ; hypercharges (normalised Y(L) = -1/2): {'Q_L': 1/6, 'u_R': 2/3, 'd_R': -1/3, 'L_L': -1/2, 'nu_R': 0, 'e_R': -1}
+2  anomalies of the derived charges: {'SU3^2Y': '0', 'SU2^2Y': '0', 'Y^3': '0', 'grav': '0'} (all zero: unimodularity = anomaly freedom here)
+2  Higgs = connection on the finite space, doublet with Y = 1/2; Q = T3 + Y on its vev = 0 -> U(1)em unbroken, photon massless [D]
+3  generator (e^{2 pi i s/3} 1_3, -1_2, e^{2 pi i Y}) acts trivially on every SM field for s = [1] -> gauge group (SU3xSU2xU1)/Z6 [D]; data cannot yet tell Z6 from smaller quotients (needs monopoles / line operators) [U]
+4  distance between the C-sheet and H-sheet states: 1st-generation masses 214.1 GeV^-1 (1/max m = 214.1); 3rd-generation quark masses 0.005795 GeV^-1 (1/m_t = 0.005795) -> d = 1/(largest Yukawa mass) [D]
+4  colour algebra: ||[D_F, a_colour]|| = 0.0e+00 -> no Lipschitz bound, colour pure states (CP^2) sit at infinite distance from the C/H sheets [D]
+5  minimal homogeneous space per factor: {'SU(3)': 4, 'SU(2)': 2, 'U(1)': 1} -> CP^2 x S^2 x S^1, total 7 extra dims -> D = 11 (Witten 1981 minimum) [D given subgroup table]
+5  CP^2 intersection form [[1]]: odd -> w2 != 0, CP^2 is NOT spin; fermions need a spin^c U(1) gauge field (a U(1) is forced, not chosen) [D]
+5  chiral zero modes on CP^2 x S^2 (spin^c twist q, monopole n): index = (q+1)(q+2)/2 x n = {'(0, 0)': 0, '(0, 1)': 1, '(0, 2)': 2, '(1, 0)': 0, '(1, 1)': 3, '(1, 2)': 6, '(2, 0)': 0, '(2, 1)': 6, '(2, 2)': 12} ; 3 at (q,n)=(1,1) but the 3 is an SU(3) triplet (colour-like), not 3 identical families [D/E]
+5  Witten (1983): smooth 11D compactifications cannot give chiral fermions [R]; modern fix = singular G2 / F-theory, where N_gen is a flux / intersection integer chosen per model [R]
