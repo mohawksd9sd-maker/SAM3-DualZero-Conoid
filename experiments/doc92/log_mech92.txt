@@ -1,0 +1,18 @@
+A exp f0=1.0000 f2=1.0000 f4=1.0000  a2 curvature/(f2) = 2.0005 (R/6=2)  mass/(f2) = -1.0006 (-1)
+A gauss f0=1.0000 f2=0.8862 f4=0.5000  a2 curvature/(f2) = 2.0006 (R/6=2)  mass/(f2) = -1.0006 (-1)
+A bump f0=1.0000 f2=0.2500 f4=0.0500  a2 curvature/(f2) = 2.0020 (R/6=2)  mass/(f2) = -1.0022 (-1)
+A signed_exp f0=1.0000 f2=0.3000 f4=0.4000  a2 curvature/(f2) = 2.0018 (R/6=2)  mass/(f2) = -1.0019 (-1)
+A flat_step f0=0.9997 f2=1.0000 f4=0.5257  a2 curvature/(f2) = 2.0005 (R/6=2)  mass/(f2) = -1.0006 (-1)
+B tr_F(Phi^2)/|A|^2 in [2.000, 2.000]: the f2 term -f2 L^2 tr Phi^2 is negative definite -> no internal cancellation
+C F^2 units (beta-function normalisation): complex scalar 0.3333 (1/3), Weyl 0.6667 (2/3), vector+ghosts -3.6667 (-11/3)
+C gravity units (real scalar = 1): Weyl 1.000, vector+ghosts -4.000 ; chiral multiplet 3.0, vector multiplet -3.0
+C S^4 check: scalar a2 = 2.0000 (R/6 = 2), Dirac a2 = -4.0000 (4(R/6-R/4) = -4)
+D Str M^2(phi), Tr Q = 0, exact SUSY: mean 1.10e-08, spread 2.02e-07 (expect 0)
+D Str M^2(phi), Tr Q = 0, soft terms: mean -1.16000 spread 2.1e-07 (expect 2 sum m2 - 2 Mg^2 = -1.16000, field independent)
+D Str M^2(phi), Tr Q = 2: spread 4.878 ; Str/(2 g D Tr Q) = 1.0000 +- 7.1e-08 (field DEPENDENT unless Tr Q = 0)
+D MSSM: N_chi = 49 (+3 nu^c = 52), N_V = 12, Tr Y = 0.0e+00 (grav-U(1) anomaly) ; gravity units 3(N_chi - N_V) = 120 > 0
+D F^2 coefficients of the full supertrace action  ~ b_i = (6.60, 1.00, -3.00): mixed signs -> one group has a ghost kinetic term
+D   chiral-multiplets-only supertrace: (6.60, 7.00, 6.00): positive but non-unified (vs g1=g2=g3 at Lambda)
+E f_F = e^-u: {'f0': 1.0, 'f2': 1.0, 'f4': 1.0} ; f_B = (2u - u^2/2) e^-u: {'f0': 0.0, 'f2': 1.0, 'f4': 1.0} ; positive f_B = u e^-u: {'f0': 0.0, 'f2': 1.0, 'f4': 2.0}
+F sum_n eps(n) = -0.7262400834 ; -w0 * Int_0^1 x^x dx = -0.7262400834 (sophomore's dream) -> nonzero
+F ladder with s_n = n^2: f2 = -0.257815, f0 = -0.726240; both gravity and scalar Lambda^2 terms scale with the same f2

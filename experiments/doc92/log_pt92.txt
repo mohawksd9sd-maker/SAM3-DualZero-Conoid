@@ -1,0 +1,13 @@
+base tb=59.40 M12=7438 stau1=3701 chi1=3511 gl=14593 st1=11222 mA=3260 h=127.57 lsp=chi1 Bsmm=3.9e-09 Om=20.23241
+mb+ tb=59.32 M12=7438 stau1=3722 chi1=3511 gl=14594 st1=11223 mA=3249 h=127.57 lsp=chi1 Bsmm=3.9e-09 Om=None
+mb- tb=59.49 M12=7438 stau1=3680 chi1=3511 gl=14593 st1=11221 mA=3272 h=127.57 lsp=chi1 Bsmm=3.89e-09 Om=None
+dbqcd+15 tb=61.00 M12=7430 stau1=3271 chi1=3507 gl=14580 st1=11205 mA=3500 h=127.55 lsp=stau1 Bsmm=3.85e-09 Om=None
+dbqcd-15 tb=57.69 M12=7445 stau1=4102 chi1=3515 gl=14606 st1=11238 mA=3041 h=127.57 lsp=chi1 Bsmm=3.93e-09 Om=None
+dtau0 tb=60.57 M12=7446 stau1=4188 chi1=3516 gl=14609 st1=11242 mA=2989 h=127.57 lsp=chi1 Bsmm=4.1e-09 Om=None
+dtau2 tb=58.02 M12=7428 stau1=3109 chi1=3505 gl=14575 st1=11199 mA=3594 h=127.54 lsp=stau1 Bsmm=3.72e-09 Om=None
+A0.5 tb=58.90 M12=7241 stau1=4028 chi1=3410 gl=14227 st1=11283 mA=2954 h=127.03 lsp=chi1 Bsmm=3.83e-09 Om=35.48385
+A1.5 tb=60.06 M12=7719 stau1=3070 chi1=3651 gl=15112 st1=11134 mA=3660 h=128.10 lsp=stau1 Bsmm=3.94e-09 Om=0.6797614
+A0 tb=58.54 M12=7111 stau1=4161 chi1=3341 gl=13980 st1=11325 mA=2712 h=126.57 lsp=chi1 Bsmm=3.77e-09 Om=None
+delta+0.05 tb=59.38 M12=7404 stau1=3803 chi1=3496 gl=14538 st1=11224 mA=3188 h=127.57 lsp=chi1 Bsmm=3.92e-09 Om=30.79186
+delta-0.05 tb=59.43 M12=7473 stau1=3597 chi1=3527 gl=14650 st1=11220 mA=3332 h=127.57 lsp=chi1 Bsmm=3.87e-09 Om=8.741917
+s+1 tb=58.32 M12=7013 stau1=3939 chi1=3282 gl=13780 st1=11366 mA=2350 h=125.85 lsp=chi1 Bsmm=3.42e-09 Om=None
