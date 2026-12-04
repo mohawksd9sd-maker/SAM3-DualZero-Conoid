@@ -1,0 +1,109 @@
+{
+ "1": {
+  "CP3": {
+   "b2Y": 1,
+   "b2M": 0,
+   "euler": 4,
+   "classical_limits": 1
+  },
+  "SU3/T2": {
+   "b2Y": 2,
+   "b2M": 1,
+   "euler": 6,
+   "classical_limits": 3
+  },
+  "S3xS3": {
+   "b2Y": 0,
+   "b2M": 0,
+   "euler": 0,
+   "classical_limits": 3
+  }
+ },
+ "2": {
+  "sumw": 1.7772239894833365e-16,
+  "tau_ok": true,
+  "branches": 3,
+  "masses": [
+   "0",
+   "v*Abs(lambda)"
+  ]
+ },
+ "3": {
+  "cp3": [
+   3,
+   -3
+  ],
+  "ring3": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "4": {
+  "trQ": 0.0,
+  "trQ3": 0.0,
+  "s2": 0.375,
+  "doublets": [
+   {
+    "R_index": 0,
+    "charges": [
+     0.0,
+     1.0
+    ],
+    "Y": 0.5
+   },
+   {
+    "R_index": 1,
+    "charges": [
+     -1.0,
+     0.0
+    ],
+    "Y": -0.5
+   },
+   {
+    "R_index": 2,
+    "charges": [
+     -1.0,
+     0.0
+    ],
+    "Y": -0.5
+   }
+  ],
+  "branches": {
+   "V = v 1 (full)": {
+    "unbroken_dim": 9,
+    "massive_pairs": 9,
+    "massless_pairs": 0
+   },
+   "V = diag(0,0,v) (rank 1)": {
+    "unbroken_dim": 9,
+    "massive_pairs": 3,
+    "massless_pairs": 6
+   },
+   "V = diag(0,v,v) (rank 2)": {
+    "unbroken_dim": 6,
+    "massive_pairs": 6,
+    "massless_pairs": 3
+   }
+  }
+ },
+ "5": {
+  "orbit_sizes": [
+   3,
+   6
+  ],
+  "b": {
+   "1": 6,
+   "2": 3,
+   "3": 0,
+   "4": -3,
+   "5": -6
+  }
+ },
+ "6": {
+  "MU": 2.0085361944149216e+16,
+  "aU_inv": 24.32860314,
+  "as_pred": 0.11682349578446498,
+  "s2_pred": 0.23090872490161865
+ }
+}
