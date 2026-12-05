@@ -194,3 +194,59 @@ def c3_check(fl, X, tau, nsamp=30):
         pred = A7.emb(4, False) @ (0.5 * FL.W24(be[None], be[None])[0]) + A7.emb(3, True) @ (t ** 3 * H[0, s])
         errs.append(np.abs(psi - pred).max() / np.abs(psi).max())
     return float(max(errs))
+
+
+def series_log(fl, M, x1, order=7, J=2, lvals=(-2.0, -1.0, 0.0, 1.0, 2.0)):
+    """Formal series X = sum_k delta^k sum_j (log delta)^j X[k][j]; resonant kernel parts set to zero (min-norm).
+    Equations: (k - DF) X[k][j] + (j+1) X[k][j+1] = N[k][j]."""
+    n = fl.n; X = [np.zeros((J + 1, n)) for _ in range(order + 1)]
+    X[0][0] = star(fl); X[1][0] = x1
+    V = np.vander(np.array(lvals), J + 1, increasing=True)
+    rec = {}
+    for k in range(2, order + 1):
+        Ns_ = []
+        for l in lvals:
+            Xs = [sum(X[m][j] * l ** j for j in range(J + 1)) for m in range(k)] + [np.zeros(n)]
+            Ns_.append(fl.F_series(np.array(Xs))[k])
+        Ns_ = np.array(Ns_)
+        coef, *_ = np.linalg.lstsq(V, Ns_, rcond=None)
+        fit = float(np.linalg.norm(V @ coef - Ns_) / max(np.linalg.norm(Ns_), 1e-300))
+        A = np.zeros(((J + 1) * n, (J + 1) * n)); rhs = coef.reshape(-1)
+        for j in range(J + 1):
+            A[j * n:(j + 1) * n, j * n:(j + 1) * n] = k * np.eye(n) - M
+            if j < J: A[j * n:(j + 1) * n, (j + 1) * n:(j + 2) * n] = (j + 1) * np.eye(n)
+        sol, *_ = np.linalg.lstsq(A, rhs, rcond=None)
+        res = float(np.linalg.norm(A @ sol - rhs) / max(np.linalg.norm(rhs), 1e-300))
+        X[k] = sol.reshape(J + 1, n)
+        rec[f"order{k}"] = dict(residual=res, poly_fit=fit, source_norm=float(np.linalg.norm(coef[0])),
+                                log_coefficient_norms=[float(np.linalg.norm(X[k][j])) for j in range(1, J + 1)],
+                                source_log_norms=[float(np.linalg.norm(coef[j])) for j in range(1, J + 1)])
+    def val(dl):
+        l = math.log(abs(dl)); sg = np.sign(dl)
+        Xv = sum((dl ** k) * sum(X[k][j] * l ** j for j in range(J + 1)) for k in range(order + 1))
+        dX = sum((dl ** k) * sum(X[k][j] * (k * l ** j + (j * l ** (j - 1) if j else 0)) for j in range(J + 1)) for k in range(1, order + 1))
+        return Xv, dX
+    dfx = {}
+    for dl in (0.01, 0.02, 0.04):
+        Xv, dX = val(dl); dfx[str(dl)] = float(np.linalg.norm(fl.F(0, Xv) - dX))
+    rec["series_defect"] = dfx
+    rec["defect_ratio_002_001"] = dfx["0.02"] / dfx["0.01"]
+    return X, rec, val
+
+
+def shoot_from(fl, X0, tau0, method, rtol, tau_max, ndiag=50):
+    """like shoot() but from a given initial state"""
+    class _S: pass
+    def ev_lam(tau, X):
+        a = fl.split(X)[0]; av = fl.B.eval(3, a)
+        _, lam, _ = FL.hat_series(av[None]); v = -lam[0].max() - 1e-8
+        return v if np.isfinite(v) else -1.0
+    ev_lam.terminal = True
+    def ev_big(tau, X): return 1e6 - np.linalg.norm(X)
+    ev_big.terminal = True
+    ts = np.linspace(tau0, tau_max, ndiag); t_start = time.time()
+    sol = solve_ivp(fl.F, (tau0, tau_max), X0, method=method, rtol=rtol, atol=1e-12, t_eval=ts, events=[ev_lam, ev_big], dense_output=True)
+    diags = [diag_full(fl, sol.y[:, k], sol.t[k]) for k in range(len(sol.t))]
+    end = dict(status=int(sol.status), tau_end=float(sol.t[-1]), t_end=float(math.exp(sol.t[-1])),
+               events=[[float(x) for x in e] for e in sol.t_events], message=sol.message, nfev=int(sol.nfev), secs=round(time.time() - t_start, 1))
+    return sol, diags, end
