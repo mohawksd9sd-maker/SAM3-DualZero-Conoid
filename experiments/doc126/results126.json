@@ -1,0 +1,186 @@
+{
+ "K0": {
+  "transverse_exact": 0.00874758349836546,
+  "transverse_linearised": 0.00872664625997165,
+  "rel": 0.0023992307892491916,
+  "MC_norms": [
+   41.90526380564967,
+   408.4032674903963,
+   3418.8801184025633,
+   27489.07279626886
+  ],
+  "analytic_norms": [
+   48.8402652378566,
+   434.6499098811019,
+   3570.4873987831857,
+   28753.016248351367
+  ],
+  "growth_exponent": 3.0072625044348906,
+  "MC_over_analytic": [
+   0.858006474812681,
+   0.9396142923441871,
+   0.9575387717564022,
+   0.9560413613248322
+  ],
+  "pass_": true,
+  "disclosed_systematic": "MC/analytic levels off near 0.95-0.96: the analytic sum ignores tube overlap and the c-exclusion around the other branes; the growth exponent (the point of the test) is unaffected",
+  "reading": "L2 norm grows like R^3 (brane volume): r is non-normalizable, i.e. boundary data of the local model"
+ },
+ "K1": {
+  "rows": [
+   {
+    "a": 0.0,
+    "rel_residual": 7.826463616526085e-11,
+    "dF": 1.0842021724855044e-12,
+    "prim": 0.0
+   },
+   {
+    "a": 0.3,
+    "rel_residual": 3.651776131575822e-11,
+    "dF": 1.8735041296125132e-11,
+    "prim": 0.0
+   },
+   {
+    "a": 1.0,
+    "rel_residual": 5.79080930209653e-11,
+    "dF": 1.0581840959034139e-11,
+    "prim": 0.0
+   }
+  ],
+  "analytic": "the monopole equations are linear; each displaced single-brane field solves them exactly, so the superposition does for every a",
+  "pass_": true,
+  "reading": "torsion-squared potential vanishes at O(eps) for every r"
+ },
+ "K2": {
+  "MC": -31.9486326155009,
+  "MC_err": 1.7134978185369327,
+  "analytic": -33.561997742482504,
+  "z": 0.941562404998666,
+  "shell_numeric": 10.28347995275059,
+  "shell_exact": 10.28347995275059,
+  "pass_": true,
+  "reading": "the only a-dependence of the O(eps^2) volume is an additive single-brane cutoff artefact (zero for a co-moving regulator); no brane-brane interaction term"
+ },
+ "K3": {
+  "rows": [
+   {
+    "a": 0.0,
+    "flux": -6.283185307321545
+   },
+   {
+    "a": 0.5,
+    "flux": -6.283185300346191
+   },
+   {
+    "a": 2.0,
+    "flux": -6.283185288564088
+   }
+  ],
+  "analytic": -6.283185307179586,
+  "pass_": true,
+  "reading": "charge (and hence the BPS mass density) per brane is independent of a"
+ },
+ "K4": {
+  "rows": [
+   {
+    "a": 2.204656768499049,
+    "area_over_a2": 5.196152422706631,
+    "side_over_a": [
+     3.464101615137755,
+     3.4641016151377544,
+     3.4641016151377544
+    ],
+    "calib": 0.0,
+    "rank": 2,
+    "on": 9.910863298454615e-16
+   },
+   {
+    "a": 1.100362624599995,
+    "area_over_a2": 5.19615242270663,
+    "side_over_a": [
+     3.4641016151377544,
+     3.4641016151377544,
+     3.4641016151377535
+    ],
+    "calib": 1.4117138440240627e-16,
+    "rank": 2,
+    "on": 3.580434908697915e-16
+   },
+   {
+    "a": 1.220389061840445,
+    "area_over_a2": 5.196152422706633,
+    "side_over_a": [
+     3.4641016151377553,
+     3.4641016151377544,
+     3.4641016151377544
+    ],
+    "calib": 1.1476824002613492e-16,
+    "rank": 2,
+    "on": 3.076903360373835e-16
+   },
+   {
+    "a": 1.188136319523812,
+    "area_over_a2": 5.196152422706632,
+    "side_over_a": [
+     3.4641016151377553,
+     3.464101615137754,
+     3.4641016151377544
+    ],
+    "calib": 1.210837300330428e-16,
+    "rank": 2,
+    "on": 2.7172345761596775e-16
+   },
+   {
+    "a": 1.2826353064762155,
+    "area_over_a2": 5.196152422706631,
+    "side_over_a": [
+     3.464101615137755,
+     3.464101615137754,
+     3.464101615137755
+    ],
+    "calib": 2.077982805745632e-16,
+    "rank": 2,
+    "on": 9.178547993244665e-16
+   },
+   {
+    "a": 0.9275055060054027,
+    "area_over_a2": 5.19615242270663,
+    "side_over_a": [
+     3.464101615137755,
+     3.464101615137754,
+     3.4641016151377544
+    ],
+    "calib": 0.0,
+    "rank": 2,
+    "on": 2.43750460726605e-16
+   }
+  ],
+  "analytic_area_over_a2": 5.196152422706632,
+  "analytic_side_over_a": 3.4641016151377544,
+  "associative_volume": "Vol(S^3) = 2 pi eps Area = 6 sqrt3 pi eps |a|^2 (calibration: g = h^{1/2} g6 + eps^2 h^{-1} theta^2, h cancels)",
+  "pass_": true
+ },
+ "K5": {
+  "V_min_at_a": 0.0,
+  "V_num_vs_analytic_rel": 5.916879042242536e-13,
+  "critical_points_analytic": [
+   0.0
+  ],
+  "yukawa_not_moduli": "the triangle disc has its corners at the chiral intersections, so it generates the Yukawa coupling Y ~ exp(-Area/2 pi alpha') Phi1 Phi2 Phi3 (Cremades-Ibanez-Marchesano, hep-th/0302105), not a pure moduli term; with zero matter vevs it does not lift a",
+  "conditional_door": {
+   "W": "N Phi + A exp(-b Phi)",
+   "Phi_star_numeric": 1.1512925464970378,
+   "Phi_star_analytic": 1.151292546497023,
+   "requires": "a different rigid associative (or gaugino condensate) with the same period and no extra zero modes; fixes eps|a|^2 in Planck units, not r alone; not found here"
+  },
+  "pass_": true
+ },
+ "K6": {
+  "method": "single: calibrated special Lagrangians/associatives are volume-minimizing in their homology class (Harvey-Lawson 1982); no numeric second check",
+  "pass_": null
+ },
+ "outcome": "ENDPOINT_ONLY",
+ "interior_value_found": false,
+ "doc125_fourth_point": "stays parked (no interior r* found by these methods)",
+ "significant": false
+}
