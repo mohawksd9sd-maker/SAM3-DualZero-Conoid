@@ -1,0 +1,29 @@
+{
+  "doc": 127,
+  "title": "Toy compact embedding: is there an interior minimum for the +1 ratio |a|/eps from flux on the triangle S^3 plus a non-perturbative effect on a different 3-cycle?",
+  "originator": "Shawn Dykes (t1409u; 'don't close doors prematurely')",
+  "committed_before_any_doc127_code": true,
+  "rules": "Criteria before code; every result two ways where possible; negatives worded 'not found by method X'; all assumptions labelled.",
+  "toy": {
+    "A1": "[A] Compact space: IIA on T6 = (T2)^3 with hexagonal (Eisenstein) lattices, three D6 stacks u, R60 u, R120 u with u = ((1,1),(1,0),(1,0)) as in doc 119, lifted to M-theory on a circle of size eps. No tadpole or orientifold consistency is imposed: this is a toy, not a model.",
+    "A2": "[A] The displacement a lies in the first T2 (normal to L0); locally the three stacks bound the doc 126 triangle.",
+    "A3": "[A] A hidden stack H, parallel to L0 in the first T2 at normal distance D, and coincident with L0 in the other two T2s. The strip between L0 and H lifts to a 3-cycle S1 x S2 whose boundaries are each on one stack, so no chiral matter is inserted (not tied to the chiral matter).",
+    "A4": "[A] Holomorphic periods: triangle Phi_T = c S a^2 (c from the triangle area, S the complexified circle size, Re S = eps), strip Phi_S = l S (a - D) (l = length of L0's 1-cycle).",
+    "A5": "[A] Superpotential W = N Phi_T + A exp(-beta Phi_S): flux N dual to the triangle S^3 (Gukov), plus a non-perturbative term on the strip cycle (membrane instanton, or a hidden gaugino condensate whose coupling depends on Phi_S). Whether such a term really contributes (rigidity, zero modes) is NOT shown; it is assumed.",
+    "A6": "[A] Global SUSY (decoupling limit) with constant Kahler metric for the main result; a toy SUGRA Kahler potential is used only as a robustness check."
+  },
+  "tests": {
+    "C0": "Compactness makes the ratio a genuine modulus: kinetic metric = brane volume, finite. Two ways: lattice-vector lengths vs Eisenstein norms.",
+    "C1": "Periods: the triangle area in the first T2 vs 3 sqrt3 |a|^2 (geometry vs formula); strip area = l |a - D|.",
+    "C2": "eps fixed: critical points of W in a. Analytic (Lambert W) vs numerical minimization of V = |dW/da|^2.",
+    "C3": "eps dynamical: SUSY critical points in (a, S). Analytic (a* = 2D and eps* = ln(A beta/(4 N c D))/(beta l D) when A beta > 4 N c D) vs 2D numerical root finding plus a Hessian check.",
+    "C4": "SUGRA robustness: solve D_i W = 0 with K = -3 log(S + Sbar - k |a|^2) and report the shift of a*/D.",
+    "C5": "Fourth point: if an interior minimum exists, compute the cross-ratio of the points (0, inf; D, a*) on the displacement line and its j, test whether it is special, and test its origin (vary the degree of the triangle period: a* = p D/(p - 1))."
+  },
+  "outcomes": {
+    "INTERIOR_FOUND_CONDITIONAL": "An interior minimum exists under A1-A6, checked two ways; doc 125 is revisited",
+    "NOT_FOUND": "No interior minimum by these methods"
+  },
+  "prediction": "INTERIOR_FOUND_CONDITIONAL. With eps fixed, a* depends continuously on N, A, beta, D. With eps dynamical, a* = 2D, so CR(0, inf; D, a*) = 1/2 (harmonic, j = 1728), but this is set by the degrees (2 for the area, 1 for the strip) and by the input D; r* = a*/eps* is parameter-dependent. Not significant unless the special value survives the assumption changes.",
+  "significance_rule": "Significant only if an interior value is pinned to a parameter-free number that survives C4 and the degree test, with every assumption stated."
+}
