@@ -8,6 +8,8 @@ Honesty rule: unproven statements are labelled as such. Null results stay null.
 
 SAM-3 / Dual-Zero framework originated by Shawn Dykes. Please cite this repository (see [`CITATION.cff`](CITATION.cff)) when using or building on this work.
 
+**Complete summary of all tests and findings (updated 5 December 2026):** [`docs/FINDINGS_SUMMARY.md`](docs/FINDINGS_SUMMARY.md) — plain-language overview, every result with its registered verdict, the integrity rules, and the open doors.
+
 **Start here:** [`BOTTOM_LINE.md`](BOTTOM_LINE.md) — what is proven, what the unification experiments showed, and the missing principle.
 
 **GUT / TOE targets:** [`ROADMAP_TOE_GUT.md`](ROADMAP_TOE_GUT.md) — what has been established, and what must still be found for an authentic GUT and an authentic TOE, with falsifiable tests.  Research targets, not claims.
