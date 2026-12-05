@@ -1,0 +1,62 @@
+{
+  "doc": "140",
+  "title": "Door four: Shawn's light-first (twistor) picture and an infinitesimal (hyperreal) reading, tested against the new cone results (docs 136-137e)",
+  "originator": "Shawn Dykes",
+  "registration_note": "Registered and pushed before ANY doc-140 code, scratch included. Doc 140 is the slot the status page queued for 'a metric or the doc 96 twistor norm on the three zeros'. Inputs are read from committed docs 96, 105, 136-137e and the doc 137e stage data (eta1..eta4, level-4 source coefficients, Hom_H bases, exact Theta derivatives) copied read-only from the doc 137e work directory. No new physics input.",
+  "conventions": {
+    "cone": "Atiyah-Witten G2 cone C(CP3), CP3 = Sp(2)/U(1)Sp(1) with the nearly-Kahler (normal) metric, doc 137b/137c frames (cone orthonormal frame R e0 + m at r = 1).",
+    "circle": "GEN = diag(i, i, -i, -i) (doc 137b), the Atiyah-Witten circle; U(2) = its centraliser; w = exp(pi/2 OMS) the brane swap.",
+    "twistor_fibration": "CP3 -> S4 = HP1 = Sp(2)/Sp(1)Sp(1): a point [Z] maps to the quaternionic line spanned by Z and jZ, where j(Z) = Omega conj(Z) and Omega is the Sp(2)-invariant symplectic form (found numerically from the doc 136 basis). V = vertical (fiber) directions in m, H = horizontal.",
+    "twistor_norm": "Sigma(Z) = Z^dagger (-i GEN) Z / |Z|^2, a Hermitian form of signature (2,2): the doc 96 twistor norm with PT+ = {Sigma > 0} (+0), PT- = {Sigma < 0} (-0), PN = {Sigma = 0} (the junction 0~inf). Extra assumption [A-Sigma]: identifying doc 96's twistor norm with this particular (2,2) form, i.e. with the moment map of the Atiyah-Witten circle. Doc 96 used the Lorentzian twistor space of Minkowski space; here the twistor space is the Riemannian one of S4. This identification is a choice, listed as an assumption."
+  },
+  "questions": {
+    "A_structure": {
+      "ask": "Does the light-first (twistor fibration) structure of CP3 -> S4 make the three zeros geometrically distinguished on the cone, and does it single out the rate-1 squashing mode?",
+      "A1_three_zeros_claims": [
+        "A1.1 Sigma is U(2)-invariant, and odd under the brane swap w and under the twistor real structure j.",
+        "A1.2 The two GEN-fixed CP1's (the two brane links) are exactly {Sigma = +1} and {Sigma = -1}.",
+        "A1.3 The brane links are horizontal (tangent to H), are not twistor fibers, and project onto the same great 2-sphere S2_b in S4; on every fiber over S2_b they are antipodal (j-related), and PN cuts that fiber in its equator.",
+        "A1.4 On the fiber over a general point x of S4, Sigma takes values in [-s(x), s(x)]; record s(x) in R5 coordinates of S4; fibers over the circle where s = 0 lie entirely inside PN."
+      ],
+      "A1_two_ways": "way 1: algebraic (eigenspaces, closed forms); way 2: random sampling of >= 200 points of CP3 and of fibers, numerical check to 1e-10.",
+      "A2_mode_geometry": {
+        "what": "For eta1 (doc 137b/137c rate-1 (2,0) mode) and for comparison modes, the symmetric 2-tensor h with eta = i_phi(h) (+ the pi_1, pi_7 parts, reported) in the cone frame R e0 + V + H. L2(CP3)-averaged fraction of |h|^2 in the blocks rr, rV, rH, VV-trace, VV-traceless, VH, HH-trace, HH-traceless.",
+        "Q": "squash content Q = fraction in the trace blocks (rr + VV-trace + HH-trace): the part that is 'fibers scaled relative to base' (with position-dependent amplitude). Also the sign relation of the VV-trace and HH-trace amplitudes (opposite = squash, same = conformal-like).",
+        "profile": "the VV-trace amplitude as a function on CP3: is it fiber-constant, and equal to c * F with F the U(2)-invariant function in the 14 (degree-2 harmonic on S4)? Record its values on the brane-fiber locus, on the PN-fiber circle, and its zero set in terms of s(x).",
+        "symmetry_forcing_test": "dimension of U(2)-invariant 14-valued functions on CP3 (Frobenius: dim Hom_H(14, C) times dim 14^{U(2)}). If it equals 1, the profile is forced by the U(2) symmetry alone, NOT by the light-first structure, and must be reported that way.",
+        "comparison_modes": "the other genuine U(2)-invariant swap-even modes with rates <= 4 per docs 137b/143/137e: rate 2.17891 ((2,2) in doc-137b labels) and rate 4 ((4,0) in doc-137b labels); pure-gauge 14 modes at rates 0.6235 and 1.6235.",
+        "two_ways": "way 1: h by solving the linear map h -> i_phi(h) (least squares, 7x7 symmetric) and L2 averages by Schur orthogonality (Hilbert-Schmidt norms of H-equivariant block projections). way 2: h from the derivative of the Bryant metric formula g(phi_C + s eta) (doc 137c g2alg.metric, central differences with Richardson, independent code path), and L2 averages by Monte Carlo over >= 400 random group elements. Agreement: pointwise h to 1e-6 relative; block fractions within 3 Monte Carlo standard errors.",
+        "controls": [
+          "positive: Sp(2)-invariant traceless h = diag(a on r, b on V, c on H) mapped to eta = i_phi(h) must give Q = 1 to 1e-10 and recover (a, b, c) (validates the V/H split and the inversion)",
+          "negative: random H-equivariant elements of Hom_H(14, Lambda^3_27): the Q distribution (mean, spread) is the baseline",
+          "the comparison modes above"
+        ],
+        "decision": "SINGLES_OUT if Q(eta1) >= 0.9 AND Q(eta1) exceeds Q of each comparison genuine mode by >= 0.2. PARTIAL if Q(eta1) is the largest among the genuine modes but either threshold fails. NOT_FOUND_WITHIN_FRAMEWORK otherwise. Separately, 'three zeros distinguished by the mode' is reported as YES only if the profile takes distinct values on the brane-fiber locus, on generic points and on the PN-fiber circle; if the symmetry_forcing_test gives 1, it is reported as 'distinguished, but forced by the U(2) circle symmetry, not by light-first'."
+      }
+    },
+    "B_numbers": {
+      "ask": "Does the twistor norm on +0, -0, 0~inf fix any number left free elsewhere: the free rate-1 coefficient (its size or sign), or the doc 125 fourth-point ratio (displacement over circle size)?",
+      "B1_size": "Test whether a symmetry preserves phi_C and all of the Sigma structure while rescaling the rate-1 coefficient t -> c t. Candidate: cone dilation r -> c r with phi -> c^-3 (dilation)^* phi. way 1: homogeneity argument (rate-k terms scale as c^k; the level-4 log term r^4 log r produces log(c) r^4 B, a shift of the free rate-4 coefficient A along a kernel element). way 2: numerical: with the doc 137e level-4 (0,4) sector matrices, verify M(4) x_B = 0 and that x_A + log(c) x_B solves the level-4 system for several c (residual < 1e-10). If both hold, the size of t is NOT fixable by any condition built from Sigma and the cone alone (stated as: not found within the local cone framework; a scale such as the circle size is needed).",
+      "B2_sign": "Test whether any symmetry preserving phi_C (up to the orientation sign) and Sigma (up to sign) flips eta1 -> -eta1: elements of the normaliser of U(2) in Sp(2) (U(2) and w U(2)), the real structure j, and their products. way 1: action on the 14 invariant vector (representation matrices); way 2: action on sampled values of eta1 (pullback at sampled points). If none flips eta1, the sign of t is geometrically meaningful; record which sign enlarges the fibers over the brane locus relative to the PN fibers. Sigma alone gives no equation picking a sign; any principle that would (e.g. 'PN fibers must not shrink') is an EXTRA assumption, reported, not adopted.",
+      "B3_fourth_point": "The doc 125 ratio involves the circle size, a scale that the cone and Sigma do not contain. Report the one dimensionless number the Sigma structure plus the rate-1 profile does produce: the zero set of the profile, as a value s0 of the fiber spread s(x), and the six cross-ratio values of (Sigma = +1, -1, 0, s0). Compare with the doc 125/127 candidates {-1, 1/2, 2, e^{+-i pi/3}}. A match counts only if exact to 1e-9; even then it is reported as a coincidence to be explained, not as significant. Two ways: analytic from A2 profile; numeric from sampled zero set.",
+      "decision": "FIXES_A_NUMBER only if a Sigma-derived condition (with every extra assumption listed) determines the size of t, the sign of t, or the doc 125 ratio, checked two ways. Otherwise NOT_FOUND_WITHIN_FRAMEWORK (door parked, not closed)."
+    },
+    "C_hyperreal": {
+      "ask": "Model the tip, the r^4 log r resonance and the 0~inf center with infinitesimals (Robinson nonstandard analysis). Is there a clean nonstandard statement that predicts something checkable (a coefficient, a sign), or is it a restatement?",
+      "C1_detuning": "Resonance as infinitesimal detuning: rate 4 + epsilon with epsilon infinitesimal, source and operator both at rate 4 + epsilon (consistent detuning). Claims to check: (i) the detuned solution is x_eps = x_{-1}/eps + x_0 + O(eps) with x_{-1} in ker M(4) (the infinite part is pure free kernel: 'zero meets infinity' lands in the free coefficient); (ii) st(eps x_eps), in its gauge-invariant genuine component, equals the doc 137e log coefficient B; (iii) the finite part x_0 solves the log-ansatz equation together with x_{-1}. way 1: doc 137e log-ansatz system r^4 (A + log r B) re-solved from the stored source (genuine component beta of B). way 2: real detuned solves at eps = +-1e-2 ... 1e-5 with Richardson extrapolation of eps x_eps, plus the residue formula beta = <l, rhs> / <l, M' kappa> (l = left-null vector paired with the genuine kernel direction kappa). Agreement 1e-6 relative. If the detuned system is not solvable (residual > 1e-8) for small eps, way 2 uses the residue formula only and this is disclosed.",
+      "C2_tip": "At an infinitesimal radius delta, the rate-4 content is r^4 (A + log delta B): its direction has standard part along -B (log delta is negative infinite), independent of the free A. Check numerically as delta -> 0 that the normalised rate-4 content converges to -B/|B| for random A.",
+      "C3_transfer": "Nonstandard analysis is conservative over standard analysis (transfer principle; Nelson's IST is a conservative extension of ZFC). So no standard number can be predicted by the infinitesimal reading that the standard limit does not already give. Pre-registered expected verdict: RESTATEMENT. The test is whether the statement is clean and matches the standard numbers (C1, C2), not whether it adds predictions.",
+      "decision": "PREDICTS only if C produces a checkable value or sign not obtained by the standard computation (expected impossible by C3). CLEAN_RESTATEMENT if C1 and C2 hold two ways. UNDETERMINED if the two ways disagree."
+    }
+  },
+  "extra_assumptions_by_question": {
+    "A": ["[A-Sigma] doc 96 twistor norm = the (2,2) form -i GEN (moment map of the Atiyah-Witten circle)", "[A] Riemannian twistor space of S4 stands in for doc 96's Lorentzian twistor space", "[A] 'squashing the fibers relative to the base' measured by the trace blocks of h, with position-dependent amplitude allowed", "[D] doc 137b-137e machinery and modes"],
+    "B": ["[A-Sigma]", "[A] local cone framework only (no circle size, no global solution)", "[A] only symmetries listed in B2 are searched"],
+    "C": ["[A] Robinson-style hyperreals (or IST); 0~inf modelled as epsilon and 1/epsilon", "[A] consistent detuning of source and operator rate", "[D] doc 137e level-4 data and log ansatz"]
+  },
+  "thresholds": {"exact_checks": "1e-10 unless stated", "two_way_agreement": "1e-6 relative unless stated (Monte Carlo: 3 standard errors)"},
+  "prediction": "none numerical. Expectations stated in advance: A2 profile likely symmetry-forced; C expected RESTATEMENT by transfer.",
+  "outcomes_overall": "Each question gets its own verdict label as defined above. Negatives are worded 'not found within the tested framework'; every door stays parked, never closed.",
+  "wording_rule": "No claim of significance unless a question returns SINGLES_OUT, FIXES_A_NUMBER or PREDICTS, two ways, with controls passing; even then, significance is judged and stated separately.",
+  "compute": "free, local; long runs as detached processes checkpointing to /workspace/sam3-light-progress.txt; no paid compute"
+}
