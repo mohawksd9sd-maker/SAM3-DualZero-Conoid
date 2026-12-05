@@ -1,0 +1,128 @@
+{
+ "0": {
+  "Q_k4": 0.6666666666666666,
+  "Q_k1": 0.3333333333333333,
+  "b_over_a_k4": -6
+ },
+ "1": {
+  "rate": -4,
+  "b3": 0,
+  "compact_assoc": 0
+ },
+ "2": {
+  "n_pair": 1,
+  "n_self": 1,
+  "Q": 0.3333333333333333
+ },
+ "3": {
+  "schemes": {
+   "one_per_family (k=3)": {
+    "n_rules": 3,
+    "fixed": 1,
+    "orbits2": 1,
+    "ratios": [
+     0.0,
+     1.0
+    ],
+    "max_bond": [
+     1,
+     1
+    ],
+    "max_ratio": 1.0,
+    "hits4": 0
+   },
+   "chi(S^2)=2 per family (k=6)": {
+    "n_rules": 9,
+    "fixed": 2,
+    "orbits2": 2,
+    "ratios": [
+     0.0,
+     0.25,
+     1.0
+    ],
+    "max_bond": [
+     2,
+     2
+    ],
+    "max_ratio": 1.0,
+    "hits4": 0
+   },
+   "chi(CP^2)=3 per family, Weyl-labelled (k=9)": {
+    "n_rules": 81,
+    "fixed": 1,
+    "orbits2": 4,
+    "ratios": [
+     0.0,
+     0.142857,
+     0.4,
+     1.0,
+     4.0
+    ],
+    "max_bond": [
+     1,
+     4
+    ],
+    "max_ratio": 4.0,
+    "hits4": 16
+   }
+  },
+  "hits": 16,
+  "total": 93
+ },
+ "4": {
+  "k_hom": [
+   1.4715177646857693,
+   0.19914827347145578,
+   0.00018159971904993942
+  ]
+ },
+ "5": {
+  "local BS (0/0)": {
+   "k": null
+  },
+  "AW arcs": {
+   "k": 1.0,
+   "b_over_a": -3.0,
+   "Q": 0.3333333333333333,
+   "mtau": NaN,
+   "sigma": null
+  },
+  "ends k=3 max": {
+   "k": 1.0,
+   "b_over_a": -3.0,
+   "Q": 0.3333333333333333,
+   "mtau": NaN,
+   "sigma": null
+  },
+  "ends k=6 max": {
+   "k": 1.0,
+   "b_over_a": -3.0,
+   "Q": 0.3333333333333333,
+   "mtau": NaN,
+   "sigma": null
+  },
+  "ends k=9 max (toy)": {
+   "k": 4.0,
+   "b_over_a": -6.0,
+   "Q": 0.6666666666666666,
+   "mtau": 1776.969027083013,
+   "sigma": 0.4336342557002758
+  }
+ },
+ "6": {
+  "m1": 0.00036420612486028384,
+  "sum": 0.05915749922731094,
+  "mbeta": 0.008851768937415037,
+  "mbb": [
+   0.0012519906330622898,
+   0.003965697094551058
+  ]
+ },
+ "7": {
+  "count_forced": false,
+  "volumes_forced": false,
+  "phase_forced": false,
+  "significant": false,
+  "parked": true
+ }
+}
