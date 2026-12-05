@@ -1,0 +1,27 @@
+{
+  "doc": 121,
+  "title": "Pre-registered criteria for the analytic ALC (finite-circle) count of the displaced three-brane lift",
+  "originator": "Shawn Dykes (t1408u: 'And we're working on the finite circle count now, is that correct?')",
+  "fixed_before_computation": true,
+  "disclosure": "These criteria were written and committed before any doc 121 script was written or run. While planning, the leading-order expectation (an excess of +1 in both counts, i.e. one free ratio |a|/l, and a heuristic finite-circle rate lambda = 2) was sketched by hand; it is recorded below as a prediction so that it can fail.",
+  "setting": {
+    "IIA_local_model": "flat C^3 = R^3 (x) C with three special Lagrangian planes L_k = e^{i theta_k} R^3, theta_k = 0, pi/3, 2pi/3 (the symmetric triple point of the hexagonal (3,3,-3) toy of doc 119); residual SO(3) acting on the R^3 factor, Z3, and the M-theory circle U(1)",
+    "ALC": "M-theory circle of finite length l at infinity (string coupling finite); D6 branes along the planes; count done at leading order in the adiabatic (collapsed) regime l << |a|, where a is the brane displacement",
+    "CS_points": "the three pairwise intersection points of the displaced planes, each modelled on C(CP^3) (doc 119)",
+    "literature": ["Foscolo-Haskins-Nordstrom arXiv 1709.04904 (Duke 2021): ALC G2 from principal circle bundles over AC Calabi-Yau 3-folds", "Foscolo-Haskins-Nordstrom arXiv 2604.14704 (2026): ALC moduli theory (Theorem D, rates (-3,-1)), collapsed moduli (Theorem E), CS ALC spaces (Section 10)", "Karigiannis-Lotay arXiv 1212.6457: CS/AC deformation theory, Theorem 6.13"]
+  },
+  "tests": {
+    "P1_count": "excess = (geometric deformation parameters at fixed l: ALC-end modes in the FHN rate window (-3,-1) + topological term T0, with CS framings cancelling as in doc 120 and KL's n-1 CS obstructions ineffective) - (parameters any solution carries automatically: global translations of the base and the SO(3)/SO(2) rotations broken by the displacement). PASS iff excess >= +1 in both the U(1) and the SO(2)xU(1) counts.",
+    "P2_identification": "the excess parameters are the brane displacement: the relative displacement space is a real 3-dimensional spin-1 representation of SO(3) (as doc 120's rate -7 sector), and for a != 0 the three pairwise intersection points are distinct with no triple point, each pair having Kahler angles (pi/3, pi/3, pi/3) and equal special Lagrangian phase (the C(CP^3) pair of doc 119). PASS iff all hold.",
+    "P3_local_compatibility": "(a) C(CP^3) is a good singularity (no gamma-modes for lambda in (-3,0]); (b) on both C(SU(3)/T^2) and C(CP^3) there is at least one homogeneous closed and coclosed 3-form of positive order invariant under the configuration symmetry (the centralizer of the M-circle in the cone's isometry group), i.e. a linear seed for switching on a finite circle. PASS iff (a) and (b). The lowest such rate is compared with the IIA heuristic lambda = 2 (mu = 30) for information only."
+  },
+  "outcomes": {
+    "POSITIVE_CONDITIONAL": "P1, P2 and P3 all pass, every input is proven, computed, or an explicitly named extension of FHN/KL, and no identified term can flip the sign of P1 unless one of those named extensions fails outright.",
+    "NEGATIVE": "P1 excess <= 0 at leading order, or P2 fails (the displacement is not a free modulus).",
+    "INCONCLUSIVE": "anything else (for example P3 fails, or the sign hinges on a quantity that is not computed)."
+  },
+  "strict_doc120_reading": "Also reported for comparability: POSITIVE only if every input is proven. Because no theorem covers ALC ends whose circle fibres collapse along branes reaching infinity, this reading can be at best INCONCLUSIVE.",
+  "cost_estimate_rule": "Produce a fresh cost estimate for the paid next step only if the outcome is POSITIVE_CONDITIONAL, labelled conditional.",
+  "significance_rule": "Call the result significant only if it proves existence, or contradicts what the IIA brane picture and known theory lead one to expect. A conditional leading-order count that agrees with the brane picture is not significant.",
+  "predictions": {"excess_U1": 1, "excess_SO2U1": 1, "finite_circle_rate_IIA_heuristic": 2}
+}
