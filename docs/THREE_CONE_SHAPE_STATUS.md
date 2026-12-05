@@ -970,3 +970,19 @@ Questions, controls and rules were committed before any code.
 2. A real finite-circle (ALC) metric computation.
 3. Other singularity models (the CP³ cones).
 4. The global compact background.
+
+## Update, doc 155: do the branes interact in the volume at the next two orders? (December 2026)
+
+**What was asked.** Doc 126 found nothing that fixes the +1 knob. Its volume test was flat through order ε², and order ε³ was left uncomputed. Questions, controls and rules were committed before any code.
+
+**What came out.**
+- **Order ε², checked again:** flat. A new direction, a new seed and two regulator sizes give only the single-brane cutoff term, with no brane–brane term. Checked two ways.
+- **Order ε³, the bending part:** the planes bend because of each other (doc 122), but that reaches the volume only through the regulator. With a regulator that moves with the branes it is exactly zero. Checked two ways.
+- **Order ε³, the h₂ part:** **parked.** The second-order equations with brane sources have not been written down by anyone we can use (FHN defer them to a future paper). Deriving them is new work, not a light test.
+
+**Verdict.** No knob-fixing interaction found through ε², nor in the bending part of ε³; h₂ parked. **Not significant.**
+
+**Open doors after doc 155:**
+1. Derive and compute h₂ (with a co-moving regulator).
+2. Compact embedding and matter vevs (doc 126 doors).
+3. The doc 125 fourth point stays **parked, not closed**.
