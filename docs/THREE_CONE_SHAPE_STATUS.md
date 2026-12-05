@@ -37,6 +37,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 125 | Search for a fourth special point: natural ones exist (−1 and e^{iπ/3}), but every one is automatic or just repeats the 60° angle; the +1 ratio is not pinned. | computed; not significant |
 | 126 | What fixes the +1 ratio? In the local model, nothing: it is boundary data. Torsion, volume and charge are flat; the one handle is a triangle 3-sphere of volume 6√3πε\|a\|². Flux on it would pin only the endpoint a = 0. | computed two ways; no interior value found |
 | 127 | Toy compact embedding: the ratio becomes a real modulus, and flux plus an assumed instanton give an interior minimum. A harmonic ½ appears in the simplest treatment but not in a supergravity check; the ratio is not pinned. | computed two ways; conditional; not significant |
+| 128 | Consistent orientifold toy (hexagonal Z3 orientifold, tadpole cancelled, real Kähler potential with the brane-position modulus). The tadpole allows exactly our brane plus one hidden brane. The strip instanton gives no superpotential, no hidden group condenses, and supergravity runs away. The halfway point (½) and the other special cross-ratios were not found. | computed two ways; NOT_FOUND by these methods; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -209,3 +210,27 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 5. A consistent compact model: tadpoles and the real Kähler potential, which the doc 127 toy skipped.
 6. Matter vevs acting through the triangle Yukawa coupling.
 7. A richer three-zero structure (metric or twistor norm; doc 123).
+
+## Update, doc 128: a consistent version of the toy (December 2026)
+
+**What was asked.** Make the doc 127 toy consistent. Embed the crossing in a real orientifold with tadpoles cancelled, and derive the actual supergravity Kähler potential, including the brane-position coupling. Then re-test the halfway point and any other special cross-ratio. In parallel, check whether the strip instanton can contribute at all, with a hidden gaugino condensate as the backup.
+
+**What came out** (each result checked two ways):
+- **The crossing fits naturally into a known orientifold:** the hexagonal T⁶/(Z3×ΩR) model of Blumenhagen–Görlich–Körs (hep-th/9912204). The three branes are one brane plus its two Z3 images. The orientifold reflection is exactly doc 123's mirror.
+- **Tadpole cancellation leaves room for exactly two dynamical branes:** ours and one hidden brane. The hidden brane of doc 127 is required, and there is no room for anything more.
+- **Kähler potential derived.** Its closed-string weight matches M-theory (7), and the brane-position metric has the expected DBI scaling.
+- **The strip instanton does not contribute to the superpotential.** Not found by zero-mode counting: it has an extra one-form zero mode, and it comes in a 2-dimensional family, so it is not rigid.
+- **Backup:** no hidden gauge group is asymptotically free (beta coefficients −12 or 0), so no gaugino condensate was found.
+- **Supergravity retest:** there is no supersymmetric vacuum (an algebraic contradiction, confirmed by a numerical root search). The potential is positive and runs away to weak coupling. No critical point was found, and none of the special cross-ratios ½, −1 or 2 appears.
+
+**Verdict.** NOT_FOUND by these methods, as pre-registered. Not significant. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 128; nothing is closed)
+1. The fully backreacted crossing (doc 124, E1).
+2. The far-region assumption (doc 121).
+3. **The fourth point via dynamics, now through fluxes:** IIA flux stabilization (DeWolfe–Giryavets–Kachru–Taylor, hep-th/0505160; checked; same Z3 orientifold family). Fluxes give W a dependence on S and T, which removes the doc 128 runaway, and they change the brane count allowed by the tadpole. Add the open brane modulus and re-test the cross-ratios. **This is the best next free step.**
+4. Orbifolds with N=2 sectors, where one-loop corrections depend on brane positions.
+5. A hidden brane in a different minimal-volume class (not parallel to ours), so that the strip becomes a rigid disk.
+6. Higher orders in the circle size (ε², ε³) and the interactions they bring.
+7. Matter vevs acting through the triangle Yukawa coupling.
+8. A richer three-zero structure (metric or twistor norm; doc 123).
