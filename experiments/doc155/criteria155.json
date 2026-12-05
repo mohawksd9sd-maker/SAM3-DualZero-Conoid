@@ -1,0 +1,31 @@
+{
+ "doc": "155",
+ "title": "Doc 126 open door 2: brane-brane interactions in the volume at O(eps^2) and O(eps^3)",
+ "originator": "Shawn Dykes",
+ "source": "doc 126 open door 2 ('Interactions at O(eps^3) in the volume and energy, through h2 and the doc 122/124 bending. Not computed [U]') and the leftover-tests list item 'doc 126: interactions at O(eps^2) and O(eps^3)'",
+ "order_bookkeeping": "vol7 = eps h vol6 ^ theta with h = 1 + eps h1 + eps^2 h2 (+ bending of the source planes by eps * grad psi_k, doc 122). O(eps^2) = integral of h1 over the regulated region (doc 126 K2). O(eps^3) = integral of h2 plus the O(eps) shift of h1 caused by the bending. Area-element changes of the bent planes are O(eps^2) in psi, so enter at O(eps^4).",
+ "questions": {
+  "Q0": "O(eps^2) re-check: does doc 126 K2 still reproduce (no brane-brane term, additive single-brane cutoff artefact) at a second displacement direction and a second regulator radius?",
+  "Q1": "O(eps^3), bending part: does the doc 122 bending psi_k produce any a-dependent volume term that is independent of the regulator (a genuine interaction), or only a regulator term?",
+  "Q2": "O(eps^3), h2 part: can h2 (the second-order adiabatic correction with the three planar brane sources) be computed within this light pass?"
+ },
+ "methods_two_ways": {
+  "Q0": "way 1 Newton shell formula -(2 pi/3) q sum_k |n_k|^2 Vol3(L_k cap B_R); way 2 Monte Carlo of int_{B_R}(h1(a) - h1(0)) (doc 126 code, new direction, new seed, R = 3 and 4)",
+  "Q1": "way 1 analytic: the per-slice Newton formula applied to the bent source n_k + eps grad psi_k(t), linear term -(4 pi/3) q eps int n_k . grad psi_k dt over the slices inside B_R, plus the eps^2 |grad psi|^2 term (reported, O(eps^4) in the volume); way 2 Monte Carlo of int_{B_R}(h1_bent - h1_flat) in the per-slice model with the doc 122 closed-form psi_k, same points for both (antithetic). Regulator dependence: evaluate at R = 3 and 4 and for a co-moving regulator (transverse ball centred on the bent brane, analytically zero).",
+  "Q2": "decide only: is there a written, checked set of second-order equations with planar Dirac sources to use? (FHN17 arXiv:1709.04904 states the brane-source case 'will be treated in a future paper'.) If not, PARK with a note; do not invent the equations."
+ },
+ "controls": {
+  "C1": "a = 0: every interaction term (Q0 and the a-dependent part of Q1) must vanish within Monte Carlo error",
+  "C2": "psi = 0 (bending switched off): the Q1 Monte Carlo difference must be 0 exactly (same points)",
+  "C3": "the doc 126 K2 number (MC -31.9 +- 1.7 vs analytic -33.6) reproduced by re-running doc 126 unchanged"
+ },
+ "pass_rules": {
+  "P1": "controls pass",
+  "P2": "Monte Carlo agrees with the analytic value within 4 standard errors in every Q0/Q1 case",
+  "P3": "Q1 counts as REGULATOR_ONLY if the analytic term is zero for the co-moving regulator and changes with R; as INTERACTION_FOUND only if an a-dependent piece survives in the co-moving regulator"
+ },
+ "verdict_labels": ["Q0: FLAT_THROUGH_EPS2 (reproduced) / CHECK", "Q1: REGULATOR_ONLY / INTERACTION_FOUND / UNDETERMINED", "Q2: COMPUTED / PARKED"],
+ "assumptions": ["[D] doc 122 closed-form bending psi_k and coefficients I_jk", "[A] per-slice (transverse) Newton model for the bent source, as in doc 126 K2; the exact statement uses the 6D Newton theorem (source inside the ball contributes const - c|y|^2)", "[U] h2"],
+ "wording_rule": "negatives are 'not found within F'; nothing closed; not significant unless it is",
+ "compute": "free, local, 2 BLAS threads, a few minutes"
+}
