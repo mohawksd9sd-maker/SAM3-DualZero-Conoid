@@ -1,0 +1,24 @@
+{
+  "doc": 132,
+  "title": "Strong dynamics of the leftover asymptotically free SU(2) at a = 0 (holomorphy and Seiberg-Witten-type exact superpotential)",
+  "originator": "Shawn Dykes",
+  "registered_before_code": true,
+  "question": "Doc 131 left one issue: at a = 0 the light SU(2)xSU(2) (N=4-like, 3 adjoints each) has one adjoint (the knob a) massed by the triangle flux; the leftover SU(2) with 2 adjoints is asymptotically free (b = +2). Can its strong dynamics generate a superpotential that shifts or lifts the a = 0 vacuum?",
+  "setup": "Rigid N=1 SU(2) gauge theory per factor: W = sqrt2 g Tr Phi3[Phi1,Phi2] + (m/2) Tr Phi3^2, Phi3 = knob adjoint (Tr Phi3^2 = 2 a^2 on its Cartan), Phi1, Phi2 = the other two brane moduli. Both SU(2) factors of SO(4) treated the same.",
+  "checks": {
+    "S1_matching": "b0 = 0 (3 adjoints) and 2 (2 adjoints); anomaly-free R charge of the leftover adjoints = 1/2; the induced quartic W ~ Tr[Phi1,Phi2]^2 has R = 2 and is marginal (dimension 3 at R = 1/2); for SU(2) d^abc = 0 so the quartic is the unique Leigh-Strassler operator and equals c (uv - w^2), u = Tr Phi1^2, v = Tr Phi2^2, w = Tr Phi1 Phi2. Two ways: anomaly algebra and numeric tensor computation.",
+    "S2_classical_vacua": "All zero-energy configurations have Phi3 = 0 and [Phi1,Phi2] = 0; vacuum manifold has complex dimension 2 (mod gauge). Two ways: analytic F-term/chiral-ring algebra and numeric minimisation of V = |F|^2 + D^2 from random starts with tangent-space rank.",
+    "S3_no_dynamical_W": "No nonperturbative superpotential can be generated on the leftover Coulomb branch. Two ways: (a) symmetry/holomorphy - count holomorphic SU(2)_F x Weyl invariant functions of R-charge 2 (expect 0 on the Coulomb branch; det M exists but vanishes there); (b) Dorey's exact elliptic superpotential for mass-deformed N=4 SU(2) on R3 x S1, W = m1 m2 m3 P(X) (hep-th/9906011, verified), at (0,0,m) is identically 0; validated by reproducing the 3 massive vacua (Donagi-Witten count sum of divisors of 2 = 3) at the half periods when all masses are on.",
+    "S4_a_stays_zero": "Exact quantum statement: <Tr Phi3^2> = 2 dW_eff/dm = 0 and <Tr Phi3 Phi_i> = 0 on the whole leftover branch. Two ways: holomorphy (W_eff identically 0) and Dorey condensate dW/dm3 = m1 m2 P(X) = 0.",
+    "S5_both_factors": "so(4) = su(2)+su(2); the flux mass term Tr Phi3^2 masses the knob adjoint in both factors; each factor gives the same SU(2) theory. Two ways: numeric Killing-form block decomposition and dimension/beta count.",
+    "S6_three_zero": "Our own test: the Weyl reflection X -> -X is the mirror x <-> 1/x; record which of x = +1, -1 is selected. Expectation: with one mass nothing on the leftover branch is selected (W = 0); record (not claim) where the N=1* (all masses) vacua sit."
+  },
+  "outcomes": {
+    "A0_SURVIVES_FULLY": "S2-S5 pass: no superpotential can shift Phi3, a = 0 holds exactly (holomorphy), leftover moduli Phi1, Phi2 stay flat",
+    "A0_LIFTED_OR_SHIFTED": "a dynamical W or condensate gives <Tr Phi3^2> != 0",
+    "INCONCLUSIVE": "checks disagree"
+  },
+  "prediction": "A0_SURVIVES_FULLY, with the other two brane moduli left flat (a = 0 is kept, not newly selected among Phi1, Phi2). The origin is expected to be the interacting Leigh-Strassler fixed point (hep-th/9503121, verified sec. VII), not a gapped or runaway vacuum.",
+  "assumptions": ["[A] rigid-limit gauge theory (gravity-suppressed corrections ignored)", "[A] U(1)_R and SU(2)_F rotating Phi1, Phi2 are symmetries of the holomorphic data (Kahler-level breaking allowed)", "[A] only the knob adjoint gets a flux mass, as in doc 131", "[D] the N=4-like cubic from 7d SYM on the flat T3"],
+  "compute": "free, local, seconds"
+}
