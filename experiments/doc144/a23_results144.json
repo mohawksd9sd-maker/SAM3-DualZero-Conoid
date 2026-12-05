@@ -1,0 +1,246 @@
+{
+ "A2_symbolic": {
+  "full_period": {
+   "compensation_dN": "L**2*(b1 + I*v1)/4 + L*(2*I*u + 2*w)/4",
+   "Im_dN_matches_required": true,
+   "Delta_W_DGKT": "-I*L*p*(-I*L*b1 + L*v1 + 2*u - 2*I*w)/2",
+   "Delta_W_DGKT_zero_only_if_p0": true,
+   "Delta_W_Mtheory": "I*L*(N0 + 4*ND)*(-I*L*b1 + L*v1 + 2*u - 2*I*w)/4",
+   "Mtheory_tuned_ND_eq_minus_k_N0_gives_zero": true,
+   "Mtheory_generic_nonzero": true
+  },
+  "half_period_mirror": {
+   "compensation_dN": "L**2*(b1 + I*v1)/4 - L*(2*I*u + 2*w)/4",
+   "Im_dN_matches_required": true,
+   "Delta_W_DGKT": "I*L*p*(I*L*b1 - L*v1 + 2*u - 2*I*w)/2",
+   "Delta_W_DGKT_zero_only_if_p0": true,
+   "Delta_W_Mtheory": "-I*L*(N0 + 4*ND)*(I*L*b1 - L*v1 + 2*u - 2*I*w)/4",
+   "Mtheory_tuned_ND_eq_minus_k_N0_gives_zero": true,
+   "Mtheory_generic_nonzero": true
+  },
+  "uniqueness": "Im dN is fixed by K-invariance; a holomorphic function with given imaginary part is unique up to a real constant, which cannot cancel the Phi-dependent part of Delta W"
+ },
+ "A2_positivity": {
+  "doc129_metric_min": 0.10000002959031919,
+  "doc129_int_Kuu_over_period": 0.23845217835465737,
+  "analytic_int": 0.23851391759997753,
+  "periodic_candidates": 200,
+  "periodic_with_negative_metric_somewhere": 200,
+  "pass_": true
+ },
+ "A2_reduced_slope": {
+  "susy": {
+   "tracked_to": 1.3,
+   "v1_at_vacuum": 2.2360679775928887,
+   "u_half_L1": {
+    "u": 1.12,
+    "dVdu": -0.00011958395440321568,
+    "dVdu_over_V": -0.03565304680851003
+   },
+   "u_half_L1/2": {
+    "u": 0.56,
+    "dVdu": -6.193698662593228e-05,
+    "dVdu_over_V": -0.018466041655610634
+   },
+   "slope_nonzero_at_half_periods": true
+  },
+  "non_susy": {
+   "tracked_to": 1.3,
+   "v1_at_vacuum": 2.2360679775733288,
+   "u_half_L1": {
+    "u": 1.12,
+    "dVdu": 0.0005282864106816304,
+    "dVdu_over_V": 0.15750457678313304
+   },
+   "u_half_L1/2": {
+    "u": 0.56,
+    "dVdu": 0.00029967748784957837,
+    "dVdu_over_V": 0.08934656455440336
+   },
+   "slope_nonzero_at_half_periods": true
+  },
+  "pass_": true
+ },
+ "A3": {
+  "even": [
+   {
+    "n": 4,
+    "max_abs_Phi": 2.2854625100787435e-22
+   },
+   {
+    "n": 4,
+    "max_abs_Phi": 1.3587975608899478e-18
+   },
+   {
+    "n": 4,
+    "max_abs_Phi": 3.336199929633874e-19
+   },
+   {
+    "n": 4,
+    "max_abs_Phi": 3.3299289661847867e-18
+   },
+   {
+    "n": 4,
+    "max_abs_Phi": 3.0157587257564576e-17
+   },
+   {
+    "n": 4,
+    "max_abs_Phi": 2.33748685752728e-18
+   },
+   {
+    "n": 4,
+    "max_abs_Phi": 1.3220248488853562e-21
+   },
+   {
+    "n": 4,
+    "max_abs_Phi": 8.383532051569146e-29
+   },
+   {
+    "n": 4,
+    "max_abs_Phi": 1.6354204984861006e-24
+   },
+   {
+    "n": 4,
+    "max_abs_Phi": 1.2946034266028178e-28
+   }
+  ],
+  "odd": [
+   {
+    "n": 0,
+    "min_abs_u": null
+   },
+   {
+    "n": 0,
+    "min_abs_u": null
+   },
+   {
+    "n": 0,
+    "min_abs_u": null
+   },
+   {
+    "n": 0,
+    "min_abs_u": null
+   },
+   {
+    "n": 0,
+    "min_abs_u": null
+   },
+   {
+    "n": 0,
+    "min_abs_u": null
+   },
+   {
+    "n": 0,
+    "min_abs_u": null
+   },
+   {
+    "n": 0,
+    "min_abs_u": null
+   },
+   {
+    "n": 0,
+    "min_abs_u": null
+   },
+   {
+    "n": 0,
+    "min_abs_u": null
+   }
+  ],
+  "FPhi_at_Phi0_even": 0.0,
+  "FPhi_at_Phi0_odd": 0.3,
+  "even_must_pass": true,
+  "odd_must_fail_literal": true,
+  "odd_must_fail_nonvacuous": false,
+  "supplementary_odd_real_a1": [
+   {
+    "a1": -0.1928093282251643,
+    "n": 4,
+    "min_abs_u": 0.42980530406200285
+   },
+   {
+    "a1": 0.19368122700149368,
+    "n": 4,
+    "min_abs_u": 0.4317368679816883
+   },
+   {
+    "a1": -0.31477710402684184,
+    "n": 4,
+    "min_abs_u": 0.6981221752928486
+   },
+   {
+    "a1": 0.21414771961011886,
+    "n": 4,
+    "min_abs_u": 0.47702931141249155
+   },
+   {
+    "a1": -0.22785306103899788,
+    "n": 4,
+    "min_abs_u": 0.5073048478873842
+   },
+   {
+    "a1": -0.6308914503506194,
+    "n": 4,
+    "min_abs_u": 1.366130967972581
+   },
+   {
+    "a1": 0.18076134411298456,
+    "n": 4,
+    "min_abs_u": 0.40309855093687413
+   },
+   {
+    "a1": -0.42975713754486655,
+    "n": 4,
+    "min_abs_u": 0.9465089297469067
+   },
+   {
+    "a1": 0.06805881629529162,
+    "n": 4,
+    "min_abs_u": 0.15212543058553402
+   },
+   {
+    "a1": 0.2165582370397318,
+    "n": 4,
+    "min_abs_u": 0.4823574962216926
+   }
+  ],
+  "supplementary_odd_complex_a1_critical_points": [
+   {
+    "a1": [
+     0.11984082607695297,
+     0.054056908543125504
+    ],
+    "converged": false,
+    "u": null
+   },
+   {
+    "a1": [
+     -0.12804944303108465,
+     -0.03339395619442244
+    ],
+    "converged": false,
+    "u": null
+   },
+   {
+    "a1": [
+     0.13983848947473532,
+     -0.016581063481415425
+    ],
+    "converged": false,
+    "u": null
+   },
+   {
+    "a1": [
+     0.093736624221455,
+     -0.13263580263281124
+    ],
+    "converged": false,
+    "u": null
+   }
+  ],
+  "supplementary_ok": true,
+  "pass_literal": true,
+  "pass_": true
+ },
+ "A2_pass": true,
+ "A3_pass": true
+}

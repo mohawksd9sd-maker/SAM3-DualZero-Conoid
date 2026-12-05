@@ -1,0 +1,62 @@
+{
+ "auto0": {
+  "fw": "FD_xi_gluino",
+  "n_jobs": 6,
+  "n_converged": 6,
+  "max_dkappa": 3.138516441996284e-12,
+  "min_dkappa": 5.649030016112764e-13,
+  "linear_response_agrees": true,
+  "verdict": "CONTROL_PASS",
+  "max_Phi_after": 8.554112419790934e-13
+ },
+ "auto1": {
+  "fw": "FB_gluino",
+  "n_jobs": 4,
+  "n_converged": 4,
+  "max_dkappa": 9.224942330559494e-09,
+  "min_dkappa": 9.166950894224843e-09,
+  "linear_response_agrees": true,
+  "verdict": "CONTROL_PASS",
+  "max_Phi_after": 1.1999830741289704e-10
+ },
+ "auto2": {
+  "fw": "FD_xi_race",
+  "n_jobs": 10,
+  "n_converged": 10,
+  "max_dkappa": 3.4400474209112e-11,
+  "min_dkappa": 4.1023307007404805e-12,
+  "linear_response_agrees": true,
+  "verdict": "CONTROL_PASS",
+  "max_Phi_after": 2.233288376200564e-11
+ },
+ "off0": {
+  "fw": "FE_uplift_gluino",
+  "n_jobs": 6,
+  "n_converged": 6,
+  "max_dkappa": 0.0014142117916876764,
+  "min_dkappa": 9.168462658581232e-06,
+  "linear_response_agrees": true,
+  "verdict": "DRIFTS",
+  "max_Phi_after": 1.9446269313828215
+ },
+ "off1": {
+  "fw": "FD_xi_gluino",
+  "n_jobs": 6,
+  "n_converged": 6,
+  "max_dkappa": 0.004709690898655406,
+  "min_dkappa": 0.0009652736513138029,
+  "linear_response_agrees": true,
+  "verdict": "DRIFTS",
+  "max_Phi_after": 1.7749679075299891
+ },
+ "summary": {
+  "off_verdicts": [
+   "DRIFTS",
+   "DRIFTS"
+  ],
+  "control_pass": true,
+  "linear_agree": true,
+  "pass_": true,
+  "pinned_found": false
+ }
+}
