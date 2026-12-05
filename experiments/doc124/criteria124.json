@@ -1,0 +1,20 @@
+{
+  "doc": 124,
+  "title": "The two-brane core at finite circle size: reduction, far-field matching, existence",
+  "originator": "Shawn Dykes (standing instruction t1409u)",
+  "committed_before_any_doc124_code": true,
+  "budget_rule": "Free compute on the box only (16 GB). Usage budget is tight: if the existence solve needs a long iterative nonlinear hunt, stop and report INCONCLUSIVE rather than search.",
+  "setup": "[A] Two special Lagrangian planes L0 = R^3 and L1 = e^{2 pi i/3} R^3 in C^3 (Kahler angles pi/3, the hexagonal pair of docs 119-122), carrying D6 charge q = 1/2 each, lifted to M-theory on a circle of size epsilon. The core is the region within ~epsilon of the crossing point, where the doc 122 adiabatic expansion breaks down; doc 121 assumes its tangent cone is C(CP3).",
+  "tests": {
+    "R1_reduction": "Compute the symmetry and cohomogeneity of the core problem: generic orbit dimension of SO(3)_diag x U(1)_circle on the 7-manifold, and the IIA base C^3/SO(3). PASS = dimension count done; an ODE reduction exists only if cohomogeneity is 1.",
+    "F1_far_field": "On L0, solve the SO(3)-invariant order-epsilon brane equation Delta psi = -s with s from the partner's monopole field. Show the general invariant solution is psi = -c|t| + A + B/|t| with c = q|I|/sqrt3 = 3/16 (in units of epsilon) fixed by the far field alone. PASS = c = 3/16 to 1e-12 and the core can change only A, B.",
+    "E1_existence": "Existence of the nonlinear core (CS-ALC G2 metric with a C(CP3) point, asymptotic to the ALC two-brane end). PASS = solution constructed or obstruction proven within budget."
+  },
+  "outcomes": {
+    "EXISTS": "E1 passes with a construction; upgrades doc 122",
+    "OBSTRUCTED": "E1 finds a proven obstruction; downgrades doc 122",
+    "INCONCLUSIVE": "R1 and F1 done, E1 not decided within budget"
+  },
+  "prediction": "INCONCLUSIVE: the far-field kink is fixed by matching (so reproducing 3/16 is automatic and not an existence test), and the core is a nonlinear cohomogeneity-3 problem with no ODE reduction.",
+  "significance_rule": "Significant only for EXISTS or OBSTRUCTED with a proof."
+}
