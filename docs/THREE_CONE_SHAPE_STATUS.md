@@ -45,6 +45,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 133 | All three adjoint masses (N=1*). Fluxes can give all three masses within the doc 130/131 framework: the same triangle in every torus, no tadpole. Dorey's exact Higgs vacuum at x = −1 lives on the gauge-coupling torus (spacetime-circle holonomy, set by T0), not on our brane circle (set by T1). On the brane circle the vacua sit at or near x = +1 within the valid regime. With three masses a = 0 no longer holds in every vacuum, and vacua with W_eff ≠ 0 run away once the moduli are dynamical. The mirror x ↔ 1/x is the SU(2) Weyl reflection on both tori. | masses allowed; x = −1 not on the brane circle within the framework; doc 125 stays parked |
 | 134 | Dorey's additive constant fixed in the compact model. With the gauge coupling τ = T0 and S-duality acting on T0 (assumed), modularity forces C = 0. Then W = 0 only at isolated j = 1728 couplings, where the gluino condensate keeps the T0 F-term nonzero. No supersymmetric W = 0 vacuum at finite volumes, so the all-three-masses vacua run away back to the doc 132 situation. | W = 0 vacuum excluded within the framework (S-duality assumed); doc 125 stays parked |
 | 135 | The tuned-coincidence slice. The gauge-coupling torus (T0) and the brane torus (T1) have the same shape on a codimension-1 slice. There, the brane-circle half period lands on Dorey's Higgs point (x = −1) for only 2 of the 6 ways to identify the tori; the other 4 land on the two confining vacua. No orbifold symmetry exchanges the T0 and T1 cycles, and the volumes run through the slice. | shape coincidence only; not a physical selection; doc 125 stays parked |
+| 136 | Doc 124 E1, the fully backreacted two-brane crossing. It is exactly known in the conical regime: Atiyah–Witten's G2 cone on CP³ reduces to two D6-branes crossing at the 60° supersymmetric angles, and its Bryant–Salamon smoothing gives the recombined S²×R brane. The doc 124 probe branches match these: C = 0 is the crossing (the cone), C < 0 is the recombination (the smoothing). The finite-circle (ALC) interpolation is still not built. | conical limit exact; E1 proper open; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -407,3 +408,23 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 5. U-dualities that could exchange the T0 and T1 cycles; moduli stabilisation that lands on the slice.
 6. The S-duality assumption behind C = 0 (doc 134); non-supersymmetric minima near the W = 0 points.
 7. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
+
+## Update, doc 136: the fully backreacted two-brane crossing (December 2026)
+
+**What was asked.** The open item from doc 124: the exact geometry where two branes cross, including their full gravitational backreaction.
+
+**What came out** (each result checked two ways):
+- **In the conical regime it is known exactly.** Atiyah and Witten showed that a known G2 cone (the cone on CP³) reduces to exactly two branes crossing at the supersymmetric 60° angles our docs use. Its smooth version gives the recombined brane, shaped like a sphere times a line.
+- **Our doc 124 probe matches both.** Its "through the crossing" branch is the cone, and its "recombined" branch has the same S²×R shape as the smoothing. The symmetry also matches (U(1)×Sp(1)).
+- **Bonus:** Atiyah and Witten's next example (the cone on SU(3)/U(1)²) is exactly the three-brane case, with the triangle superpotential Φ₁Φ₂Φ₃ we found in docs 129–131.
+- **Still open:** the version with a finite circle at infinity. That is E1 proper, a hard 3-dimensional problem.
+
+**Verdict.** The conical limit is exact and matches the probe; E1 proper stays open. Not significant as new physics. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 136; nothing is closed)
+1. **A dynamically fixed fourth point** that survives a supergravity check (doc 137, next).
+2. **A smooth, resolved compact G2 version** (Joyce resolution or twisted connected sum). Queued.
+3. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞. Queued.
+4. **E1 proper:** the finite-circle (ALC) interpolation of the crossing; the three-brane analogue (cone on SU(3)/U(1)²) at finite circle.
+5. U-dualities exchanging the T0 and T1 cycles; the S-duality assumption behind C = 0 (doc 134); non-supersymmetric minima.
+6. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
