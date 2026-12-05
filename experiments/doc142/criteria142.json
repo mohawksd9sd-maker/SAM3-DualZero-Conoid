@@ -1,0 +1,46 @@
+{
+  "doc": "142",
+  "title": "The cohomogeneity-one 'symmetric cousin': is the rate-1 squashing mode of the Atiyah-Witten cone inside an invariant (ODE) sector, and if so where does the ODE flow lead?",
+  "originator": "Shawn Dykes",
+  "registration_note": "Registered and pushed before ANY code for doc 142, scratch included. Only committed doc 137b/137c/137d results and code were read. No prediction is registered.",
+  "question": {
+    "Q1": "Does the rate-1 squashing mode eta1 (doc 137b: irrep labelled (2,0), the 14, U(2)-invariant and swap-even vector v0) lie in the Sp(2)-invariant cohomogeneity-one sector of G2 structures on R+ x CP3 (Bryant-Salamon / Cvetic-Gibbons-Lu-Pope ODE)?",
+    "Q2": "If not: what is the largest group G of automorphisms of the cone phi_C fixing eta1 (so that a G-invariant ansatz contains the mode), and what is the cohomogeneity of G on the cone? Is there ANY cohomogeneity-one ansatz (Sp(2), Sp(2)xU(1), SU(3), or other) containing both phi_C and eta1?",
+    "Q3": "Only if Q1/Q2 give a cohomogeneity-one ansatz containing eta1: integrate the ODE family leaving the cone along eta1 and classify the endpoints (complete smooth / singular / ALC), and compare with known solutions."
+  },
+  "definitions": {
+    "contains": "A G-invariant ansatz contains the mode iff phi_C and eta1 are both G-invariant, with G acting by diffeomorphisms of R+ x CP3 that preserve phi_C (so G is inside Aut(phi_C)). Infinitesimally: the Lie algebra of G is inside stab(v0) in sp(2).",
+    "cohomogeneity": "codimension of a generic G-orbit on the 7-dimensional cone (= 1 + codimension of a generic orbit on CP3 when G fixes the vertex).",
+    "Aut(phi_C)": "[D] continuous automorphisms of the AW cone fixing the vertex = automorphisms of the nearly-Kahler CP3 = Sp(2)/Z2 (identity component). Assumption [A-sym]: any symmetry of the deformed family that persists continuously to t = 0 limits to an element of Aut(phi_C)."
+  },
+  "checks": {
+    "S1_sector_two_ways": {
+      "way_1": "Representation theory: compute the Casimir of the Sp(2) irrep carrying v0 (doc 137b/137c code path R.irrep(0,2)) and the norm of the Sp(2)-invariant (trivial-irrep) component of v0, i.e. the dimension of stab(v0) in sp(2) via the null space of {rho(X) v0 : X in sp(2)}. In-sector iff stab(v0) = sp(2) (dimension 10) iff Casimir = 0.",
+      "way_2": "Rate spectrum of the Sp(2)-invariant sector computed two ways and compared with rate 1: (a) linearise the Sp(2)-invariant ODE (derived in repo normalisation and checked against the literature BS ODE) at the cone A = B = t; (b) doc 137b analyse() on the trivial irrep (0,0): coclosed-2-form eigenvalues mu and rates lam_from_mu. Rate 1 (mu = 20) present in (a) or (b) would contradict way 1 (then UNDETERMINED).",
+      "positive_control": "phi_C itself (rate 0 scaling, trivial irrep) must register as invariant: stab = sp(2) (dim 10).",
+      "must_fail_control": "a generic random vector of the 14 must have stab(v) of dimension 0 (it must NOT register as invariant, nor as U(2)-invariant)."
+    },
+    "S2_largest_ansatz_two_ways": {
+      "way_1": "stab(v0) Lie algebra: dimension and identification (compare with the U(2) centraliser of GEN from doc 137b: equal subalgebras iff span ranks agree).",
+      "way_2": "independent model: the 14 = traceless symmetric 5x5 matrices on R^5 = Lambda^2_0 C^4; compute the eigenvalue multiplicities of the image of v0 as a 5x5 matrix; stabiliser in so(5) of a traceless symmetric matrix with multiplicities (m1, m2, ...) is so(m1)+so(m2)+...; dimension must match way 1.",
+      "cohomogeneity_way_1": "numerical: rank of the infinitesimal orbit map of stab(v0) at 50 random points of CP3 = P(C^4) (tangent space C^4 / C z), generic rank = max.",
+      "cohomogeneity_way_2": "analytic via the twistor fibration CP3 -> S4 (orbit counting on S4 = unit sphere in R^5 and on the twistor fibre).",
+      "cohomogeneity_one_check": "Cohomogeneity one on the cone with the vertex fixed requires G transitive on CP3. Check numerically that the only connected subgroups of Aut(phi_C) that are transitive on CP3 have Lie algebra sp(2): test the maximal proper subgroups so(4) = sp(1)+sp(1) and so(2)+so(3) (orbit rank < 6), and note SU(3), Sp(2)xU(1) are not subgroups of Aut(phi_C) (dimension/containment check in sp(2))."
+    },
+    "C_controls_ODE": {
+      "BS_exact": "Integrate the Sp(2)-invariant torsion-free ODE (repo normalisation A = fibre scale, B = base scale, cone A = B = t) from the S4 bolt and reproduce the closed-form Bryant-Salamon solution B = r, A = r sqrt(1 - r^-4), dt = dr / sqrt(1 - r^-4): max relative error < 1e-9 with two integrators (DOP853 rtol 1e-12 and Radau rtol 1e-11) on t in [0.05, 20].",
+      "torsion_free_direct": "Independent check: assemble phi(t) on R x CP3 from the repo's nearly-Kahler forms (nk_structure), compute psi = Theta(phi) with the repo's pointwise Hitchin map (g2alg.Theta), and verify d phi = 0 and d psi = 0 along the BS solution (link d = repo d0 on invariant forms, t-derivative by 4th-order central differences): residual < 1e-6 relative.",
+      "must_fail": "the same direct torsion check applied to a wrong ODE (A' = 2 - A^2/(2 B^2), B' = A/B) integrated from the same data must give residual > 1e-3."
+    }
+  },
+  "outcomes": {
+    "IN_INVARIANT_SECTOR": "stab(v0) = sp(2) both ways; then run Q3 with these thresholds: complete smooth = reaches a smooth bolt (S2 or S4 collapsing with the smoothness conditions met to 1e-8) or extends to t -> infinity with curvature bounded; ALC = one scale tends to a finite nonzero limit with the others growing linearly; singular = a scale blows up or a non-bolt collapse at finite t.",
+    "NOT_IN_INVARIANT_SECTOR": "stab(v0) is a proper subalgebra both ways. Report the largest symmetric ansatz (group, cohomogeneity) and say plainly whether any cohomogeneity-one ansatz contains the mode. Q3 is then not run on eta1; the Sp(2)-sector ODE map (BS family) is reported only as a control and for comparison.",
+    "UNDETERMINED": "the two ways disagree, a control fails, or a numerical rank is ambiguous (singular-value gap < 1e3)."
+  },
+  "tolerances": {"null_space_rank": "singular values < 1e-8 (relative) count as zero; require a gap of >= 1e3 between zero and nonzero", "ODE": "see C_controls_ODE"},
+  "prediction": "none registered",
+  "wording_rule": "Negatives only as 'not found within this framework', never 'ruled out'.",
+  "assumptions": ["[D] doc 137b machinery (nearly-Kahler CP3 = Sp(2)/U(1)Sp(1), mode list, v0)", "[D] torsion-free G2 as d phi = 0 = d Theta(phi)", "[A-sym] symmetries of the deformed family limit to automorphisms of phi_C", "[A] the Sp(2)-invariant ODE with the standard SU(3)-structure ansatz (no relative phase rotation), as in Bryant-Salamon / CGLP"],
+  "compute": "free, local"
+}
