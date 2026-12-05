@@ -56,6 +56,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 138b | Door two, both halves. (U) Duality search on the 7-dimensional untwisted period space of T⁷/S3 with the exact Hitchin volume. The continuous automorphisms form a 10-dimensional algebra (gl(3)+gl(1), two ways), and all of them keep the T0 line fixed. 96 of 645,120 signed permutations preserve the volume (numeric and exact Q(√3)), and 0 send T0 to T1. Doc 135's 48 normaliser maps (24 tori-2/3 swaps, the control) are all among them. A direction-degree invariant (T0: 12, T1: 3, two ways) separates T0 from T1 under every linear volume automorphism. (V) Dedicated census: 280 parameter sets and 1,400 starts with a scale-invariant search. It found 34 vacua (mpmath-verified), so it is powered. 0 lie within 0.05 of the slice by both distance measures (nearest 0.076); identification hits 0; 32 of 34 sit at the Φ = 0 mirror point. The doc 138 AdS control is re-found. | selection mechanism not found within untwisted linear dualities and the FB–FE census; doors open |
 | 143 | Low-resolution U(2)-invariant (cohomogeneity-3) trial continuation of the rate-1 squashing mode from the cone (Hitchin flow, Casimir ≤ 60 and ≤ 110, order-7 log-aware series as inner data). Up to t ≈ 0.5 the two resolutions agree to ≤ 1% and the solution equals the formal series; beyond that, compatibility drift and resolution-dependent breakdown (end radii 132% / 57% apart). Bryant–Salamon control fails at C ≤ 110 with Radau; must-fail controls pass. Correction: doc 137b's rate-2.6235 and rate-3 modes are not torsion-free. Evidence only, not proof | UNDETERMINED (pre-registered) and RESOLUTION_LIMITED; settling, ALC end or singularity not found within this framework; paid boundary-value solve ($20–150) needs approval |
 | 137e | Fourth-order (level 4) check of the rate-1 squashing mode at the crossing, at the pre-identified rate-4 resonance (genuine (4,0) mode). A homogeneous rate-4 correction exists in 8 of the 9 sectors the quartic source reaches (≤ 5e-13, two ways). In the resonant (4,0) sector the pure power r⁴ is obstructed (cokernel share 0.57, also 0.573 in mpmath), but r⁴(A + log r·B) solves it (1.1e-14; mpmath 5.9e-14). Outcome **SURVIVES_WITH_LOG_4**, with one disclosed deviation: the literal validation against doc 137c's recorded numbers misses 1e-10 (5e-9) because doc 137c used a finite-difference Hessian. Rerunning doc 137c with exact derivatives matches to 2e-14. By the literal rule: UNDETERMINED. Level 5 is not run; it needs a new pre-registration with log-carrying sources. Not significant on its own. | not constructed, not disproven |
+| 144 | The doc 125 fourth point re-opened by symmetric criticality: which positions of our brane on its circle are critical for every potential the model's symmetries allow? The full affine normaliser of the DGKT orientifold (order-54 group from DGKT's generators; 1,458 normalising maps, index 27, two ways) acts on the knob only as t → ±t, so there are no fractional-shift points (no e^{iπ/3} or e^{2πi/3}). The half-period (x = −1) is not symmetric for untuned flux: going once around the circle changes W by −2pk(2ΦL + t₁L²), nonzero because the tadpole forces p ≠ 0 (sympy, plus a positivity argument that no periodic Kähler potential exists); the doc 131 tuning is reproduced as the only exception. The two off-mirror doc 138b vacua drift (Δκ up to 1.4e-3 and 4.7e-3 for 1% changes; linear response agrees). Not significant. | NOT_FOUND_WITHIN_FRAMEWORK (F144); x = +1 is the only symmetry-pinned point; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -660,6 +661,26 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 1. Door one (E1): level 5 and beyond with a log-carrying (polyhomogeneous) ansatz (new pre-registration needed; free compute). Also several tip modes together, and the global ALC solve (paid, $20–150 per attempt, not run).
 2. Door two, still untested: twisted-sector (blow-up) moduli and their dualities, non-linear or non-perturbative U-dualities, IIA and heterotic dual frames, non-geometric fluxes, landscape measures, and a larger census in the frameworks where doc 138b found zero vacua.
 3. A boundary-value (not marching) global solve at higher resolution, as doc 143 recommends (paid, only with approval). Docs 139 and 140.
+4. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 144: the fourth point, checked by symmetry (December 2026)
+
+**What was asked.** Shawn asked to re-open the parked fourth point. Every vacuum so far put our brane at x = +1. Instead of trying one more potential, doc 144 asked which positions on the brane's circle *any* potential with the model's exact symmetries must treat as special (critical). This covers all such potentials at once.
+
+**What came out.**
+- **No new special position from symmetry.** Every symmetry of the DGKT model moves the brane by whole periods or reflects it, so no third-of-a-period or sixth-of-a-period point (e^{2πi/3}, e^{iπ/3}) appears. Checked two ways (an exhaustive exact search and an independent torus-by-torus solve; the same 1,458 maps).
+- **x = −1 is not special unless the fluxes are tuned.** Taking the brane once around its circle shifts the superpotential in proportion to the H-flux, which the model needs to be nonzero. Checked two ways (symbolic algebra and a positivity argument). This reproduces doc 131's tuned exception.
+- **The two census vacua away from x = +1 are not pinned.** Their positions move when the model's constants change by 1%, while the automatic x = +1 vacua do not move at all.
+- **Disclosures.** One registered control (odd deformation with complex coefficient) found no solutions, so it was vacuous; a supplementary real-coefficient control, labelled as not pre-registered, moves the vacuum as expected. Two comparison bugs were fixed before the recorded run. DGKT's generators give a group of order 54, not the 18 a code check had assumed.
+
+**Verdict.** Within this framework, x = +1 is the only position that symmetry pins, which explains why docs 129–138b all landed there. A different pinned value would need a mechanism that is not a symmetry. **Not found within F144. Not significant.**
+
+**Open doors after doc 144:**
+1. A non-symmetric pinning (doc 127's degree-ratio type) in a consistent model with justified instanton terms.
+2. U-dualities and non-geometric symmetries; the T⁷/S3 normaliser acting on its resolution moduli.
+3. Door one (E1) and the paid global solve are unchanged (approval needed). Docs 139 and 140 are still reserved.
 4. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
