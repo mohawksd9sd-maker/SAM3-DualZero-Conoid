@@ -1,0 +1,28 @@
+{
+  "doc": 126,
+  "title": "What fixes the free +1 knob r = |a|/eps (brane displacement over circle size)?",
+  "originator": "Shawn Dykes (t1409u; 'I don't want to close off any doors prematurely')",
+  "committed_before_any_doc126_code": true,
+  "rules": {
+    "two_ways": "Every PASS/FAIL is checked two independent ways (analytic and numerical) where possible; otherwise it is labelled single-method.",
+    "negative_wording": "A negative is reported as 'not found by method X', never 'impossible', unless proven.",
+    "fourth_point_link": "A preferred interior value r* in (0, inf) would reopen doc 125 (a physically selected fourth point)."
+  },
+  "setup": "[A] The doc 121/122 family: three hexagonal special Lagrangian planes, displaced relatively by a (n_k = +-N_k a), lifted on a circle of size eps; FHN17 order-eps structure phi = eps theta^omega + h^{3/4} ReOmega, h = 1 + eps h1, h1 = sum q/rho_k, q = 1/2; metric g = h^{1/2} g6 + eps^2 h^{-1} theta^2, vol7 = eps h vol6 ^ theta.",
+  "tests": {
+    "K0_normalizability": "Is r a dynamical modulus of the local model? Compute the L2 norm of the displacement deformation over the ball B_R (excluding the eps-cores): analytic coefficient vs Monte Carlo, growth exponent in R. Non-L2 means r is boundary data of the local model, so no local potential can fix it.",
+    "K1_torsion_potential": "Torsion-squared potential along the family at O(eps): monopole-equation residual for displaced configurations at several a (numerical) vs exact superposition (analytic).",
+    "K2_volume_functional": "a-dependence of the renormalized volume through O(eps^2): analytic -(2 pi/3) q |n|^2 Vol(L cap B_R) per brane (a pure cutoff artefact, additive, zero for a co-moving regulator) vs Monte Carlo.",
+    "K3_ALC_charge_mass": "Far-field charge per brane (Gauss flux 4 pi q) for several a: analytic vs quadrature.",
+    "K4_associative_triangle": "The holomorphic triangle with corners at the three crossings lifts to an associative S^3 with Vol = 2 pi eps Area. Check that the triangle plane is a complex line, that Area = 3 sqrt3 |a|^2 (side 2 sqrt3 |a|), that it is isotropic in a, and that calibration holds (omega0 integral = Euclidean area).",
+    "K5_flux_superpotential": "[A] Gukov W = (1/4) int (C + i phi) ^ G with flux N dual to the triangle S^3: W = N c a_C^2. Find the critical points of the global-SUSY potential V = |dW/da|^2/K analytically and numerically. Also: the triangle membrane instanton has corners at the chiral intersections, so it generates a Yukawa coupling, not a moduli term.",
+    "K6_stability": "Calibrated, so volume-minimizing in homology [R: Harvey-Lawson]. Single-method unless checked numerically."
+  },
+  "outcomes": {
+    "INTERIOR_VALUE_FOUND": "Some mechanism selects r* in (0, inf), checked two ways: reopens doc 125",
+    "ENDPOINT_ONLY": "Mechanisms found select only r = 0 or r = inf, or are conditional",
+    "NOT_FOUND": "No r-dependence found by the methods tested (flat)"
+  },
+  "prediction": "ENDPOINT_ONLY / NOT_FOUND: r is non-normalizable (boundary data) locally; torsion potential, volume through O(eps^2) and charges are flat in r; the only r-dependence is the triangle S^3 volume proportional to eps|a|^2; flux on it (if allowed) gives a mass term pinning a = 0 (the triple point); the triangle instanton is a Yukawa. No interior value found; doc 125 stays parked.",
+  "significance_rule": "Significant only for INTERIOR_VALUE_FOUND checked two ways with the assumptions stated."
+}
