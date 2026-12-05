@@ -954,3 +954,19 @@ Questions, controls and rules were committed before any code.
 4. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
+
+## Update, doc 154: does breaking the symmetry, or a finite circle, unblock the cone bending? (December 2026)
+
+**What was asked.** Docs 115–116 found that the cones' cross-sections cannot bend at second order. That was checked inside a symmetric framework with ordinary cone gluing. The wording audit kept two untested frameworks open: bending that breaks the symmetry, and a finite circle (ALC) instead of plain cones. Questions, controls and rules were committed before any code.
+
+**What came out.**
+- **Breaking the symmetry does not help.** Every possible bending of a cone's cross-section is blocked by the same amount, in every direction. Bending the three cones differently does not help either: each cone is blocked on its own. Checked two ways.
+- **A finite circle does not offer a way around, within our test.** For the block to be cancelled on a finite circle, two bending modes would need speeds that add to zero and shapes that fit together. We listed every mode up to speed 11 (the list is complete there) and found no such pair. A control pair we planted was found, so the search works.
+
+**Verdict.** Symmetry-breaking bends: **blocked in every case tested**. Finite-circle cancellation: **not found within the selection rule up to speed 11**. This is a necessary-condition test, not a full finite-circle computation. **Not significant.**
+
+**Open doors after doc 154:**
+1. Modes above speed 11.
+2. A real finite-circle (ALC) metric computation.
+3. Other singularity models (the CP³ cones).
+4. The global compact background.
