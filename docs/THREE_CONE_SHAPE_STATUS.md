@@ -41,6 +41,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 129 | DGKT type IIA fluxes added to the Z3 orientifold. The flux tadpole allows at most one mobile brane (ours), so the hidden brane is excluded. A stable vacuum exists (DGKT spectrum reproduced) and pins our brane on the orientifold plane, a = 0: the symmetric endpoint, not an interior value. No special cross-ratio (½, 2, e^{iπ/3}) found within the BGK/DGKT framework. | computed two ways; ENDPOINT_ONLY within BGK/DGKT; doc 125 stays parked |
 | 130 | The brane-position test done directly in M-theory (G2/ALC: no orientifold, no smearing). Flux through the triangle 3-sphere fixes a = 0 (supersymmetric, flat space). The doc 129 AdS mechanism does not carry over, because it needs the Romans mass. a = 0 is always a symmetric critical point. The periodic form allows one other symmetric position, the half-period point, but only with tuned flux. | computed two ways; a = 0 selected wherever a vacuum was found; doc 125 stays parked |
 | 131 | The triple placed in an explicit compact G2 orbifold, T⁷/S3 (the M-theory lift of the doc 128 orientifold). Its real periods reproduce the doc 130 model exactly on the diagonal slice. Membrane instantons do not move the vacuum off a = 0. At a = 0 a light SU(2)×SU(2) appears; with the flux mass the leftover SU(2) is asymptotically free, and its strong dynamics is not computed. Tuning for x = −1 makes the brane position flat, so x = −1 is not selected. | computed two ways; a = 0 survives at the level of W; open issue at a = 0; doc 125 stays parked |
+| 132 | Strong dynamics of the leftover SU(2) at a = 0. Exact R and flavour symmetries rule out any generated superpotential (checked two ways: symmetry/holomorphy and Dorey's exact elliptic superpotential, which vanishes with one mass). So ⟨Tr Φ₃²⟩ = 0 exactly: the knob stays at a = 0 in the full quantum theory. The origin is the conformal Leigh–Strassler point, not a runaway. The other two brane moduli stay flat. | a = 0 survives fully (rigid N=1 framework); doc 125 stays parked |
 
 ## What was ruled out
 
@@ -310,6 +311,30 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 2. A smooth, resolved holonomy-G2 version (Joyce-type resolution of the singular loci and the 6 S3 points, or a twisted connected sum).
 3. The 3 mixed untwisted periods and the twisted periods off the diagonal slice.
 4. Membrane-instanton rigidity and zero modes, and other associative cycles.
+5. Frameworks without N=1 supersymmetry; the fully backreacted crossing (doc 124, E1); the far-region assumption (doc 121).
+6. Position lifting by worldsheet instantons or backreaction; matter vevs through the triangle Yukawa coupling.
+7. Higher orders in the circle size (ε², ε³).
+8. A richer three-zero structure (metric or twistor norm; doc 123).
+
+## Update, doc 132: strong dynamics at a = 0 (December 2026)
+
+**What was asked.** Doc 131 left one issue: at a = 0 the leftover SU(2) is asymptotically free. Could its strong dynamics move or lift a = 0?
+
+**What came out** (each result checked two ways):
+- **No superpotential can be generated.** The leftover theory has an exact R-symmetry and an exact flavour symmetry, and no allowed function has the right charges.
+- **The exact (Seiberg–Witten-type) superpotential agrees.** Dorey's exact superpotential for mass-deformed N=4 also vanishes when only one adjoint is massive. As a validation, the code reproduces Dorey's 3 known vacua when all masses are on.
+- **So the knob stays exactly at a = 0** in the full quantum theory: ⟨Tr Φ₃²⟩ = 0.
+- **The strong coupling at a = 0 is harmless:** it is a conformal fixed point (Leigh–Strassler), not a runaway or a gap.
+- The other two brane moduli remain flat; nothing new is selected among them.
+- **Three-zero test:** with one mass, neither x = +1 nor x = −1 is newly selected on the leftover branch. Recorded, not claimed: if all three adjoints were massive, Dorey's Higgs vacuum sits exactly at the half period, x = −1. It is not yet known whether our fluxes can do that, or whether that torus is our brane circle.
+
+**Verdict.** a = 0 survives fully within rigid N=1 gauge theory. Not significant as new physics. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 132; nothing is closed)
+1. **N=1* door:** can fluxes mass all three adjoints? If so, does Dorey's Higgs vacuum at x = −1 map onto our brane circle?
+2. Stabilising the leftover flat brane moduli Φ₁, Φ₂.
+3. Gravity-suppressed and symmetry-breaking corrections in the compact model.
+4. A smooth, resolved holonomy-G2 version (Joyce resolution or twisted connected sum); periods off the diagonal slice; instanton zero modes.
 5. Frameworks without N=1 supersymmetry; the fully backreacted crossing (doc 124, E1); the far-region assumption (doc 121).
 6. Position lifting by worldsheet instantons or backreaction; matter vevs through the triangle Yukawa coupling.
 7. Higher orders in the circle size (ε², ε³).
