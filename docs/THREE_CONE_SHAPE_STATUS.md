@@ -57,6 +57,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 143 | Low-resolution U(2)-invariant (cohomogeneity-3) trial continuation of the rate-1 squashing mode from the cone (Hitchin flow, Casimir ≤ 60 and ≤ 110, order-7 log-aware series as inner data). Up to t ≈ 0.5 the two resolutions agree to ≤ 1% and the solution equals the formal series; beyond that, compatibility drift and resolution-dependent breakdown (end radii 132% / 57% apart). Bryant–Salamon control fails at C ≤ 110 with Radau; must-fail controls pass. Correction: doc 137b's rate-2.6235 and rate-3 modes are not torsion-free. Evidence only, not proof | UNDETERMINED (pre-registered) and RESOLUTION_LIMITED; settling, ALC end or singularity not found within this framework; paid boundary-value solve ($20–150) needs approval |
 | 137e | Fourth-order (level 4) check of the rate-1 squashing mode at the crossing, at the pre-identified rate-4 resonance (genuine (4,0) mode). A homogeneous rate-4 correction exists in 8 of the 9 sectors the quartic source reaches (≤ 5e-13, two ways). In the resonant (4,0) sector the pure power r⁴ is obstructed (cokernel share 0.57, also 0.573 in mpmath), but r⁴(A + log r·B) solves it (1.1e-14; mpmath 5.9e-14). Outcome **SURVIVES_WITH_LOG_4**, with one disclosed deviation: the literal validation against doc 137c's recorded numbers misses 1e-10 (5e-9) because doc 137c used a finite-difference Hessian. Rerunning doc 137c with exact derivatives matches to 2e-14. By the literal rule: UNDETERMINED. Level 5 is not run; it needs a new pre-registration with log-carrying sources. Not significant on its own. | not constructed, not disproven |
 | 144 | The doc 125 fourth point re-opened by symmetric criticality: which positions of our brane on its circle are critical for every potential the model's symmetries allow? The full affine normaliser of the DGKT orientifold (order-54 group from DGKT's generators; 1,458 normalising maps, index 27, two ways) acts on the knob only as t → ±t, so there are no fractional-shift points (no e^{iπ/3} or e^{2πi/3}). The half-period (x = −1) is not symmetric for untuned flux: going once around the circle changes W by −2pk(2ΦL + t₁L²), nonzero because the tadpole forces p ≠ 0 (sympy, plus a positivity argument that no periodic Kähler potential exists); the doc 131 tuning is reproduced as the only exception. The two off-mirror doc 138b vacua drift (Δκ up to 1.4e-3 and 4.7e-3 for 1% changes; linear response agrees). Not significant. | NOT_FOUND_WITHIN_FRAMEWORK (F144); x = +1 is the only symmetry-pinned point; doc 125 stays parked |
+| 140 | Door four: Shawn's light-first (twistor) picture and an infinitesimal (hyperreal) reading, tested on the new cone results. Exact: the twistor norm Σ = −i·GEN (the Atiyah–Witten circle) puts the two brane links at Σ = ±1, antipodal on the light-ray spheres over one great S², with the junction Σ = 0 as each sphere's equator; spheres over the s = 0 circle lie entirely in the junction (two ways, ≤ 2e-14). But the rate-1 mode is only 2/7 a fiber-vs-base squash (rest: tilt 10/21, base reshaping 5/21; the rate-4 mode squashes more, 0.336), and its +2/−3/zero-at-s² = 3/5 profile is forced by the circle symmetry. Σ cannot fix the size of t (zooming), does not fix its sign (the sign is meaningful), and gives no fourth-point match. The hyperreal reading reproduces the forced log coefficient exactly (three ways, ≤ 1.3e-15) but, by transfer, predicts nothing new. | light-first: not found within framework (a, b); hyperreal: clean restatement (c); door four parked; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -682,5 +683,41 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 2. U-dualities and non-geometric symmetries; the T⁷/S3 normaliser acting on its resolution moduli.
 3. Door one (E1) and the paid global solve are unchanged (approval needed). Docs 139 and 140 are still reserved.
 4. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 140: door four, light-first and "infinitely small numbers" on the new cone (December 2026)
+
+**What was asked.** This morning's door four: does Shawn's light-first picture (light rays come first; the three zeros +0, −0 and the central 0∼∞) do any work now that the crossing is known to be the Atiyah–Witten cone on CP³, which is the twistor space of S⁴? Docs 96 and 105 had tested light-first only on its own. Also: does reading the tip, the r⁴ log r term and "zero meets infinity" with infinitely small numbers predict anything?
+
+**What came out.**
+- **The three zeros really are on the cone, exactly.**
+  - Using the circle's twistor norm Σ, the two branes sit at Σ = +1 and Σ = −1. On each light-ray sphere over them they are opposite poles, and the junction Σ = 0 is the sphere's equator.
+  - The spheres over one special circle lie entirely inside the junction.
+  - Checked two ways, to 2e-14. Identifying doc 96's norm with this one is a listed assumption.
+- **But it doesn't single out the rate-1 squashing mode.**
+  - Only 2/7 of that mode is "squash the light-ray spheres against the base". Most of it tilts the spheres or reshapes the base.
+  - The rate-4 mode squashes more (0.336).
+  - The mode does tell the three zeros apart (+2 on the brane spheres, −3 on the junction spheres, zero in between), but any mode with the same circle symmetry would do the same.
+- **No free number gets fixed.**
+  - The size of the rate-1 coefficient can't be fixed this way, because zooming the cone keeps everything light-first.
+  - Its sign is real (the two signs are different shapes), but nothing light-first picks one.
+  - The fourth point gets no match.
+- **The infinitely-small reading is exact but adds nothing.**
+  - At the resonance, the infinitely large piece is exactly the free part, and the finite leftover is exactly the forced log coefficient (three ways, agreement to 1e-15).
+  - A theorem (transfer) guarantees that infinitesimals can never predict an ordinary number that standard math doesn't already give.
+- **Disclosures.**
+  - In one comparison mode's random-sampling check, one block landed 3.17 standard errors off. A larger independent rerun is reported.
+  - A detuned version of the resonance is consistent only to first order, so the registered fallback (the residue formula) was used.
+
+**Verdict.** Light-first, (a) and (b): not found within the tested framework. Hyperreal, (c): a clean restatement. Not significant. Door four is **parked, not closed**.
+
+**Open doors after doc 140:**
+1. Door four reopens if a light-first rule that brings in a real scale or a sign rule (for example, through the finite circle of E1 proper) is stated and tested.
+2. The sign of the rate-1 coefficient is geometrically meaningful. A global solution might prefer one sign; that is the paid global solve, only with approval.
+3. The rate-4 mode (the partner of the log term) has the largest squash share found (0.336). Noted, not interpreted.
+4. "Richer three-zero structure (metric or twistor norm)" is now tested in its twistor-norm form (doc 140). A metric-only version on the three points alone was not separately tested.
+5. Carried over from doc 144: a non-symmetric pinning (doc 127's degree-ratio type) in a consistent model with justified instanton terms; U-dualities and non-geometric symmetries; door one (E1) and the paid global solve (approval needed). Doc 139 is still reserved; doc 137f (level 5) and doc 145 (the three-brane analogue) are pre-registered as separate docs.
+6. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
