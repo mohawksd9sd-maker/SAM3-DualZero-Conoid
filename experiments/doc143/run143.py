@@ -247,6 +247,7 @@ def shoot_from(fl, X0, tau0, method, rtol, tau_max, ndiag=50):
     ts = np.linspace(tau0, tau_max, ndiag); t_start = time.time()
     sol = solve_ivp(fl.F, (tau0, tau_max), X0, method=method, rtol=rtol, atol=1e-12, t_eval=ts, events=[ev_lam, ev_big], dense_output=True)
     diags = [diag_full(fl, sol.y[:, k], sol.t[k]) for k in range(len(sol.t))]
-    end = dict(status=int(sol.status), tau_end=float(sol.t[-1]), t_end=float(math.exp(sol.t[-1])),
+    tmax = float(sol.sol.t_max) if sol.sol is not None else float(sol.t[-1])
+    end = dict(status=int(sol.status), tau_end=tmax, t_end=float(math.exp(tmax)), tau_last_grid=float(sol.t[-1]),
                events=[[float(x) for x in e] for e in sol.t_events], message=sol.message, nfev=int(sol.nfev), secs=round(time.time() - t_start, 1))
     return sol, diags, end

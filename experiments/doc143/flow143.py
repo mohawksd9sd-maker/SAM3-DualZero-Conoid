@@ -210,7 +210,12 @@ class Flow2:
         Fs = hc @ B.D[3].T - 4 * s
         return np.concatenate([Fa, Fs], axis=-1)
 
-    def F(self, tau, Y): return self.F_series(Y[None])[0]
+    def F(self, tau, Y):
+        try:
+            out = self.F_series(Y[None])[0]
+        except np.linalg.LinAlgError:
+            out = np.full(self.n, np.nan)            # degenerate omega (Lefschetz map singular): let the integrator reject the step
+        return out
 
     def DF(self, Y0=None):
         Y0 = self.Ystar if Y0 is None else Y0
