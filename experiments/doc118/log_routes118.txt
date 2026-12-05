@@ -1,0 +1,41 @@
+== A. homogeneous nearly-Kahler links ==
+SU(3)/T^2  NK checks {scale 1.000000, |dImO+2om^2| 8.9e-16, |ReO|^2 4.000000}  b2=2 b3=0  gamma(mu=12)=8  gamma(0<mu<12)=0
+     rates in (-3,0] (rep, mu, lam, dim, gamma-dim): [('trivial', 12.0, 0.0, 1, 0), ('(1,1)', 10.456, -0.228, 16, 0), ('(1,1)', 12.0, 0.0, 8, 8)]
+     irreps scanned with Hom_K(V, Lambda^2) != 0 (rep, Casimir): [('trivial', 0.0), ('(1,1)', 12.0), ('(3,0)', 24.0), ('(2,2)', 32.0)]
+CP^3       NK checks {scale 1.000000, |dImO+2om^2| 2.5e-14, |ReO|^2 4.000000}  b2=1 b3=0  gamma(mu=12)=0  gamma(0<mu<12)=0
+     rates in (-3,0] (rep, mu, lam, dim, gamma-dim): [('trivial', 12.0, 0.0, 1, 0), ('(0,1)', 7.4502, -0.7251, 5, 0), ('(2,0)', 10.456, -0.228, 10, 0)]
+     irreps scanned with Hom_K(V, Lambda^2) != 0 (rep, Casimir): [('trivial', 0.0), ('(0,1)', 8.0), ('(2,0)', 12.0), ('(0,2)', 20.0), ('(2,1)', 24.0), ('(4,0)', 32.0)]
+S^3xS^3    NK checks {scale 0.816497, |dImO+2om^2| 8.9e-16, |ReO|^2 4.000000}  b2=0 b3=2  gamma(mu=12)=0  gamma(0<mu<12)=0
+     rates in (-3,0] (rep, mu, lam, dim, gamma-dim): [('trivial', 12.0, 0.0, 1, 0), ('(1, 1, 0)', 8.1898, -0.5949, 4, 0), ('(1, 0, 1)', 8.1898, -0.5949, 4, 0), ('(0, 1, 1)', 8.1898, -0.5949, 4, 0)]
+     irreps scanned with Hom_K(V, Lambda^2) != 0 (rep, Casimir): [('trivial', 0.0), ('(1, 0, 1)', 9.0), ('(0, 1, 1)', 9.0), ('(1, 1, 0)', 9.0), ('(2, 0, 0)', 12.0), ('(0, 2, 0)', 12.0), ('(0, 0, 2)', 12.0), ('(1, 2, 1)', 21.0), ('(2, 1, 1)', 21.0), ('(1, 1, 2)', 21.0), ('(2, 0, 2)', 24.0), ('(0, 2, 2)', 24.0), ('(2, 2, 0)', 24.0), ('(3, 1, 0)', 27.0)]
+== B. route 1: finite quotients of the flag ==
+eigenvalues of n_c t (t in T) are always {1, w, w^2}: spread 0.0
+   min over F3 of d(x, gamma x) for gamma = R_c                         : 3.000e+00  -> FREE
+   min over F3 of d(x, gamma x) for gamma = L_h1 R_c                    : 2.000e+00  -> FREE
+   min over F3 of d(x, gamma x) for gamma = L_T3 R_c                    : -2.665e-15  -> has fixed points
+   min over F3 of d(x, gamma x) for gamma = L_T3 (Heisenberg elt)       : -1.554e-15  -> has fixed points
+   min over F3 of d(x, gamma x) for gamma = L_Pc (Heisenberg elt)       : -3.109e-15  -> has fixed points
+   min over F3 of d(x, gamma x) for gamma = R_s sigma                   : -2.220e-15  -> has fixed points
+   min over F3 of d(x, gamma x) for gamma = L_h R_s sigma (h hbar=1)    : -8.882e-16  -> has fixed points
+   on F3/Gamma0 = <R_c>: surviving NK obstructions 8/8, gauge 0/16, H^2 flux modes 0/2, b2 = 0
+   on F3/Gamma1 = <L_h1 R_c>: surviving NK obstructions 4/8, gauge 4/16, H^2 flux modes 0/2, b2 = 0
+== C. S3 action on the flux lattices ==
+S^3xS^3: character of the factor-permutation S3 on H^3 (e, transposition, 3-cycle): {'e': 2.0, '(01)': -7.771561172376096e-16, '(012)': -0.9999999999999996} (standard rep = 2, 0, -1)
+== D. route 3: toy IIA intersecting-D6 configuration on T^2 x T^2 x T^2 ==
+stacks a, b, c (wrapping (n,m) on T^2_1, T^2_2, T^2_3): [[(1, 0), (0, 1), (0, -1)], [(1, 3), (1, -1), (1, 0)], [(2, 3), (1, 0), (1, -1)]]  tori aspect ratios chi = (chi1, 3 chi1, 1.5 chi1)
+SUSY: max |theta_1 + theta_2 + theta_3| over stacks and chi1 in (0.3, 1, 2.7) = 0.0e+00;  I_ab, I_bc, I_ca = [-3, 3, 3];  triple points = 3
+every pairwise intersection is a triple point (|I| = 3 = triple count 3); Z3 translation (1/3,0) of T^2_1 preserves all three stacks and cycles the 3 triple points: True
+Acharya-Witten (hep-th/0109152): a triple point of three D6 stacks <-> cone on SU(3)/U(1)^2 with three chiral multiplets; a pairwise point <-> cone on CP^3.  rank check: b2(F3)=2 = 3 stacks - 1, b2(CP^3)=1 = 2 stacks - 1: True
+tuning: stack c must pass through the a-b intersection in each torus -> codimension 3 in its translation moduli; generic positions give 9 pairwise points (9 cones on CP^3) carrying the same 9 chiral multiplets
+== E. route 6 (Joyce-Karigiannis with zeros of lambda) and compute estimates ==
+closed 3-manifold: chi = 0, so nondegenerate zeros of lambda (each -> a cone on CP^3, JK Sec. 8(vi)) come in +/- pairs: number of CP^3 cones is even; three alone is impossible, six (three pairs, Z3-symmetric) is allowed
+   cohomogeneity-two (2D PDE, N=512^2, ~35 fields): {'unknowns': 9175040, 'mem_GB': 4.4, 'where': 'this box'}
+   cohomogeneity-three (3D PDE, N=128^3, ~35 fields): {'unknowns': 73400320, 'mem_GB': 35.2, 'where': 'cloud: 1 A100-80GB or 256 GB CPU node, ~20-60 GPU-h (~$40-200)'}
+   full 7D grid (N=32^7): {'unknowns': 1202590842880, 'mem_GB': 9621.0, 'where': 'infeasible'}
+   neural 3-form ansatz (1e6-1e7 params, 1e7 collocation pts): {'unknowns': 10000000, 'mem_GB': 40, 'where': 'cloud: 100-1000 A100-h (~$250-3000)'}
+== triangle: (chiral b2>0, good cone, three-type flux pattern) ==
+   SU(3)/T^2  {'chiral_b2': 2, 'good': False, 'three_type': True}
+   CP^3       {'chiral_b2': 1, 'good': True, 'three_type': False}
+   S^3xS^3    {'chiral_b2': 0, 'good': True, 'three_type': True}
+   F3/Z3      {'chiral_b2': 0, 'good': False, 'three_type': False}
+verdict: {'no_link_has_all_three': True, 'free_heisenberg_quotient': False, 'min_NK_on_free_quotient': 4, 'significant': False}
