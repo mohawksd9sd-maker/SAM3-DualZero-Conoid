@@ -1,0 +1,35 @@
+{
+  "doc": 123,
+  "title": "Does the three-zero picture FORCE the brane triple-point structure?",
+  "originator": "Shawn Dykes (three-zero picture: +0, -0 and the central 0~inf junction; docs 95, 96, 100, 101, 106)",
+  "committed_before_any_doc123_code": true,
+  "definitions": {
+    "T_three_zero_datum": "[A] The minimal literal reading of the picture, as in docs 95/96/101: the Riemann sphere CP1 with its real line RP1, three marked real points p+ = 0, p- = inf, j = 1 (the junction), and the involution sigma: x -> 1/x, which swaps p+ and p- and fixes j. Data are conformal (Mobius), with no metric or length scale. Doc 95 already excluded reading it as the spectral cutoff.",
+    "S_standard_setup": "[A] Standard geometry, no three-zero input: three special Lagrangian planes through a point of C3, each a product of real lines in the three C factors (doc 119 toy), lifted to M-theory on a circle (docs 120-122).",
+    "map": "[A] Real lines through 0 in one C factor at angle theta form RP1. The concrete map is w = exp(2 i theta) on the unit circle, followed by the Mobius map M(w) = k (w - omega)/(w - omega^2), k = (1 - omega^2)/(1 - omega), omega = exp(2 pi i/3), which sends the hexagonal lines (theta = 0, 60, 120 deg) to (1, 0, inf) = (j, p+, p-).",
+    "FORCED": "The property follows from T plus S, AND some configuration satisfying S alone violates it, so T does real work.",
+    "COMPATIBLE": "Some configuration satisfies S, T and the property, but either T is also satisfied by configurations violating it, or the property already follows from S alone.",
+    "FAILS": "The natural reading of T for that item is contradicted by a computed invariant, or T contains no structure of the required type."
+  },
+  "items": {
+    "a": "three-fold S3/Z3 symmetry of the brane triple point",
+    "b": "equal-phase special Lagrangian angles pi/3",
+    "c": "finite circle size, or its ratio to the displacement (the +1 modulus)",
+    "d": "intersection numbers (3, 3, -3)"
+  },
+  "tests": {
+    "M1": "M maps the unit circle to RP1, sends (1, omega, omega^2) to (1, 0, inf), and conjugates w -> conj(w) to x -> 1/x on RP1 (to 1e-12).",
+    "M2": "Mobius 3-transitivity: every ordered triple of distinct lines (theta0, theta1, theta2) maps to (1, 0, inf) by some circle-preserving Mobius or anti-Mobius map. Count the conformal classes of triples.",
+    "A": "The stabilizer of T (labelled) in the circle-preserving Mobius group is Z2, and Z3 is not contained in it. Exhibit a T-symmetric triple with no metric Z3.",
+    "B": "The sigma-symmetric family (0, +beta, -beta). Find which beta satisfy the special Lagrangian condition with the same rotation in all three factors (S alone), and whether T selects beta.",
+    "C": "T has no length scale (dilations preserve 0 and inf). Compare the endpoint invariants of the +1 modulus (one C(F3) cone at r -> 0; three C(CP3) cones at r -> inf): link Euler characteristic and isometry dimension. A t <-> 1/t involution needs isomorphic ends.",
+    "D": "Recompute I from Eisenstein lattice coordinates. Show alternative Z3 configurations with I = (1, 1, -1) and (9, 9, -9) that satisfy S and T equally well. Trace the sign pattern to R60^3 = -1."
+  },
+  "predictions": {
+    "a": "COMPATIBLE, not forced (Z3 comes from S plus the equal-angle choice)",
+    "b": "COMPATIBLE, not forced (pi/3 forced by S plus a diagonal rotation, not by T)",
+    "c": "FAILS (no scale; the ends are non-isomorphic)",
+    "d": "COMPATIBLE as a choice only"
+  },
+  "significance_rule": "Significant only if at least one item is FORCED in the defined sense. Otherwise: not significant, and the three-zero picture stays motivational, as in doc 106."
+}
