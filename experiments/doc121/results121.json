@@ -1,0 +1,758 @@
+{
+ "A": {
+  "SL_phase_Omega_on_oriented_planes": [
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    -0.0
+   ],
+   [
+    1.0,
+    -0.0
+   ]
+  ],
+  "Lagrangian_max_omega": 2.5762814944582925e-17,
+  "pairwise_principal_angles_over_pi": {
+   "01": [
+    0.3333333333,
+    0.3333333333,
+    0.3333333333
+   ],
+   "12": [
+    0.3333333333,
+    0.3333333333,
+    0.3333333333
+   ],
+   "20": [
+    0.3333333333,
+    0.3333333333,
+    0.3333333333
+   ]
+  },
+  "pairwise_transverse": true,
+  "brane_translations": 9,
+  "global_translation_rank": 6,
+  "relative_displacement_dim": 3,
+  "displacement_SO3_invariant_subspace": true,
+  "displacement_casimir_eigenvalues": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "displacement_is_a_k_equal": true,
+  "Z3_permutation_of_planes": [
+   2,
+   0,
+   1
+  ],
+  "Z3_on_displacement": [
+   [
+    1.0,
+    -0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "displaced_points": {
+   "a=e3": {
+    "side_lengths": [
+     1.1547005384,
+     1.1547005384,
+     1.1547005384
+    ],
+    "equilateral": true,
+    "points_lie_in_a_tensor_C": true,
+    "triple_point_residual": 0.5773502691896255
+   },
+   "a=generic": {
+    "side_lengths": [
+     1.1486804023,
+     1.1486804023,
+     1.1486804023
+    ],
+    "equilateral": true,
+    "points_lie_in_a_tensor_C": true,
+    "triple_point_residual": 0.5743402011583957
+   }
+  },
+  "SO2_invariant_brane_translations": 3,
+  "SO2_invariant_global_translations": 2,
+  "SO2_invariant_relative_displacement": 1
+ },
+ "B": {
+  "harmonic_poly_dims": {
+   "0": {
+    "dim": 1,
+    "SO2_dim": 1
+   },
+   "1": {
+    "dim": 3,
+    "SO2_dim": 1
+   },
+   "2": {
+    "dim": 5,
+    "SO2_dim": 1
+   },
+   "3": {
+    "dim": 7,
+    "SO2_dim": 1
+   },
+   "4": {
+    "dim": 9,
+    "SO2_dim": 1
+   }
+  },
+  "rows": [
+   {
+    "sector": "bulk harmonic h on R^6 minus planes, bounded",
+    "rate": 0,
+    "U1": 1,
+    "SO2U1": 1,
+    "meaning": "circle length l (asymptotic constant of h)"
+   },
+   {
+    "sector": "brane SL modes, psi harmonic of degree 1 on each plane",
+    "rate": -2,
+    "U1": 9,
+    "SO2U1": 3,
+    "meaning": "translations"
+   },
+   {
+    "sector": "brane SL modes, psi harmonic of degree 2 on each plane",
+    "rate": -1,
+    "U1": 15,
+    "SO2U1": 3,
+    "meaning": "rotations within the SL Grassmannian SU(3)/SO(3) (change the asymptotic planes)"
+   },
+   {
+    "sector": "brane SL modes, psi harmonic of degree 3 on each plane",
+    "rate": 0,
+    "U1": 21,
+    "SO2U1": 3,
+    "meaning": "growing deformations"
+   },
+   {
+    "sector": "brane SL modes, psi harmonic of degree 4 on each plane",
+    "rate": 1,
+    "U1": 27,
+    "SO2U1": 3,
+    "meaning": "growing deformations"
+   },
+   {
+    "sector": "decaying harmonic h with no new sources",
+    "rate": "<0",
+    "U1": 0,
+    "SO2U1": 0,
+    "meaning": "none (Liouville; bounded harmonic functions extend across codim-3 sets)"
+   },
+   {
+    "sector": "decaying Ricci-flat deformations of the flat base C^3",
+    "rate": "<0",
+    "U1": 0,
+    "SO2U1": 0,
+    "meaning": "none (Bishop-Gromov rigidity)"
+   },
+   {
+    "sector": "flat connections on C^3 minus the planes",
+    "rate": 0,
+    "U1": 0,
+    "SO2U1": 0,
+    "meaning": "none (complement of codim-3 planes is simply connected)"
+   }
+  ],
+  "FHN_window": [
+   -3,
+   -1
+  ],
+  "in_window": [
+   {
+    "sector": "brane SL modes, psi harmonic of degree 1 on each plane",
+    "rate": -2,
+    "U1": 9,
+    "SO2U1": 3,
+    "meaning": "translations"
+   }
+  ],
+  "window_U1": 9,
+  "window_SO2U1": 3,
+  "decay_rate_fit": {
+   "translation": -2.0,
+   "rotation": -1.0
+  },
+  "SL_Grassmannian_dim": 5
+ },
+ "C": {
+  "F3": {
+   "centralizer_dim": 4,
+   "rows": [
+    {
+     "rep": "trivial",
+     "dimV": 1,
+     "mu": 0.0,
+     "mult": 2,
+     "gamma_mult": 2,
+     "lam_plus": -3.0,
+     "U1_dim": 2,
+     "sym_dim": 2
+    },
+    {
+     "rep": "trivial",
+     "dimV": 1,
+     "mu": 12.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 0.0,
+     "U1_dim": 1,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(1,1)",
+     "dimV": 8,
+     "mu": 10.455996,
+     "mult": 2,
+     "gamma_mult": 0,
+     "lam_plus": -0.227998,
+     "U1_dim": 8,
+     "sym_dim": 2
+    },
+    {
+     "rep": "(1,1)",
+     "dimV": 8,
+     "mu": 12.0,
+     "mult": 1,
+     "gamma_mult": 1,
+     "lam_plus": 0.0,
+     "U1_dim": 4,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(1,1)",
+     "dimV": 8,
+     "mu": 18.0,
+     "mult": 2,
+     "gamma_mult": 0,
+     "lam_plus": 0.772002,
+     "U1_dim": 8,
+     "sym_dim": 2
+    },
+    {
+     "rep": "(1,1)",
+     "dimV": 8,
+     "mu": 20.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 1.0,
+     "U1_dim": 4,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(1,1)",
+     "dimV": 8,
+     "mu": 27.544004,
+     "mult": 2,
+     "gamma_mult": 0,
+     "lam_plus": 1.772002,
+     "U1_dim": 8,
+     "sym_dim": 2
+    },
+    {
+     "rep": "(3,0)",
+     "dimV": 10,
+     "mu": 20.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 1.0,
+     "U1_dim": 3,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(3,0)",
+     "dimV": 10,
+     "mu": 22.708497,
+     "mult": 2,
+     "gamma_mult": 0,
+     "lam_plus": 1.291503,
+     "U1_dim": 6,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(3,0)",
+     "dimV": 10,
+     "mu": 30.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 2.0,
+     "U1_dim": 3,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(3,0)",
+     "dimV": 10,
+     "mu": 33.291503,
+     "mult": 2,
+     "gamma_mult": 0,
+     "lam_plus": 2.291503,
+     "U1_dim": 6,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(2,2)",
+     "dimV": 27,
+     "mu": 26.630683,
+     "mult": 3,
+     "gamma_mult": 0,
+     "lam_plus": 1.684658,
+     "U1_dim": 27,
+     "sym_dim": 3
+    },
+    {
+     "rep": "(2,2)",
+     "dimV": 27,
+     "mu": 30.0,
+     "mult": 3,
+     "gamma_mult": 0,
+     "lam_plus": 2.0,
+     "U1_dim": 27,
+     "sym_dim": 3
+    },
+    {
+     "rep": "(2,2)",
+     "dimV": 27,
+     "mu": 32.0,
+     "mult": 3,
+     "gamma_mult": 3,
+     "lam_plus": 2.178908,
+     "U1_dim": 27,
+     "sym_dim": 3
+    }
+   ],
+   "lowest_positive_sym": {
+    "rep": "(1,1)",
+    "dimV": 8,
+    "mu": 18.0,
+    "mult": 2,
+    "gamma_mult": 0,
+    "lam_plus": 0.772002,
+    "U1_dim": 8,
+    "sym_dim": 2
+   },
+   "lowest_positive_U1": {
+    "rep": "(1,1)",
+    "dimV": 8,
+    "mu": 18.0,
+    "mult": 2,
+    "gamma_mult": 0,
+    "lam_plus": 0.772002,
+    "U1_dim": 8,
+    "sym_dim": 2
+   },
+   "has_mu30_sym": true,
+   "good": false,
+   "reps_scanned": [
+    "trivial",
+    "(1,0)",
+    "(1,1)",
+    "(2,0)",
+    "(3,0)",
+    "(2,1)",
+    "(2,2)",
+    "(4,1)"
+   ]
+  },
+  "CP3": {
+   "centralizer_dim": 4,
+   "rows": [
+    {
+     "rep": "trivial",
+     "dimV": 1,
+     "mu": 0.0,
+     "mult": 1,
+     "gamma_mult": 1,
+     "lam_plus": -3.0,
+     "U1_dim": 1,
+     "sym_dim": 1
+    },
+    {
+     "rep": "trivial",
+     "dimV": 1,
+     "mu": 12.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 0.0,
+     "U1_dim": 1,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(0,1)",
+     "dimV": 5,
+     "mu": 7.450166,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": -0.725083,
+     "U1_dim": 3,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(0,1)",
+     "dimV": 5,
+     "mu": 14.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 0.274917,
+     "U1_dim": 3,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(0,1)",
+     "dimV": 5,
+     "mu": 22.549834,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 1.274917,
+     "U1_dim": 3,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(2,0)",
+     "dimV": 10,
+     "mu": 10.455996,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": -0.227998,
+     "U1_dim": 4,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(2,0)",
+     "dimV": 10,
+     "mu": 18.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 0.772002,
+     "U1_dim": 4,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(2,0)",
+     "dimV": 10,
+     "mu": 20.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 1.0,
+     "U1_dim": 4,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(2,0)",
+     "dimV": 10,
+     "mu": 27.544004,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 1.772002,
+     "U1_dim": 4,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(0,2)",
+     "dimV": 14,
+     "mu": 16.753049,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 0.623475,
+     "U1_dim": 6,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(0,2)",
+     "dimV": 14,
+     "mu": 20.0,
+     "mult": 1,
+     "gamma_mult": 1,
+     "lam_plus": 1.0,
+     "U1_dim": 6,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(0,2)",
+     "dimV": 14,
+     "mu": 26.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 1.623475,
+     "U1_dim": 6,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(2,1)",
+     "dimV": 35,
+     "mu": 20.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 1.0,
+     "U1_dim": 11,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(2,1)",
+     "dimV": 35,
+     "mu": 22.708497,
+     "mult": 2,
+     "gamma_mult": 0,
+     "lam_plus": 1.291503,
+     "U1_dim": 22,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(2,1)",
+     "dimV": 35,
+     "mu": 30.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 2.0,
+     "U1_dim": 11,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(2,1)",
+     "dimV": 35,
+     "mu": 33.291503,
+     "mult": 2,
+     "gamma_mult": 0,
+     "lam_plus": 2.291503,
+     "U1_dim": 22,
+     "sym_dim": 0
+    },
+    {
+     "rep": "(4,0)",
+     "dimV": 35,
+     "mu": 26.630683,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 1.684658,
+     "U1_dim": 9,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(4,0)",
+     "dimV": 35,
+     "mu": 30.0,
+     "mult": 1,
+     "gamma_mult": 0,
+     "lam_plus": 2.0,
+     "U1_dim": 9,
+     "sym_dim": 1
+    },
+    {
+     "rep": "(4,0)",
+     "dimV": 35,
+     "mu": 32.0,
+     "mult": 1,
+     "gamma_mult": 1,
+     "lam_plus": 2.178908,
+     "U1_dim": 9,
+     "sym_dim": 1
+    }
+   ],
+   "lowest_positive_sym": {
+    "rep": "(0,2)",
+    "dimV": 14,
+    "mu": 16.753049,
+    "mult": 1,
+    "gamma_mult": 0,
+    "lam_plus": 0.623475,
+    "U1_dim": 6,
+    "sym_dim": 1
+   },
+   "lowest_positive_U1": {
+    "rep": "(0,1)",
+    "dimV": 5,
+    "mu": 14.0,
+    "mult": 1,
+    "gamma_mult": 0,
+    "lam_plus": 0.274917,
+    "U1_dim": 3,
+    "sym_dim": 0
+   },
+   "has_mu30_sym": true,
+   "good": true,
+   "reps_scanned": [
+    "trivial",
+    "(1,0)",
+    "(0,1)",
+    "(2,0)",
+    "(1,1)",
+    "(0,2)",
+    "(3,0)",
+    "(2,1)",
+    "(1,2)",
+    "(4,0)"
+   ]
+  }
+ },
+ "topology_doc120": {
+  "intersection_signs": {
+   "ab": -1,
+   "bc": -1,
+   "ca": -1
+  },
+  "e_cup_matrix": [
+   [
+    -1,
+    -1,
+    0
+   ],
+   [
+    0,
+    -1,
+    -1
+   ],
+   [
+    -1,
+    0,
+    -1
+   ]
+  ],
+  "e_cup_rank": 3,
+  "det_e_cup": -2,
+  "det_formula": -2,
+  "b_Y": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0,
+   "4": 3,
+   "5": 0,
+   "6": 0
+  },
+  "b_A": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 0,
+   "4": 0,
+   "5": 3,
+   "6": 0
+  },
+  "b2_M": 2,
+  "b3_M": 0,
+  "b4_M_upper": 3,
+  "T0_upper": 2,
+  "T0_expected": 0,
+  "CP3_local_check": {
+   "b3_A": 1,
+   "b4_A": 0
+  },
+  "euler_M_from_fixed_set": 9
+ },
+ "D": {
+  "required": {
+   "U1": 8,
+   "SO2U1": 2
+  },
+  "framings": "cancel (appear in the virtual dimension and are automatic for any solution)",
+  "KL_CS_obstructions": "n-1 = 2, ineffective (KL Thm 6.13 argument; extension to CS-ALC assumed)",
+  "table": {
+   "U1": [
+    {
+     "T0": 0,
+     "ALC_window_modes": 9,
+     "required": 8,
+     "excess": 1,
+     "excess_with_l_and_dilation": 1
+    },
+    {
+     "T0": 2,
+     "ALC_window_modes": 9,
+     "required": 8,
+     "excess": 3,
+     "excess_with_l_and_dilation": 3
+    }
+   ],
+   "SO2U1": [
+    {
+     "T0": 0,
+     "ALC_window_modes": 3,
+     "required": 2,
+     "excess": 1,
+     "excess_with_l_and_dilation": 1
+    },
+    {
+     "T0": 2,
+     "ALC_window_modes": 3,
+     "required": 2,
+     "excess": 3,
+     "excess_with_l_and_dilation": 3
+    }
+   ]
+  },
+  "min_excess": {
+   "U1": 1,
+   "SO2U1": 1
+  }
+ },
+ "verdict": {
+  "P1": true,
+  "P2": true,
+  "P3": true,
+  "outcome": "POSITIVE_CONDITIONAL",
+  "strict_doc120_reading": "INCONCLUSIVE (no theorem covers ALC ends with circle fibres collapsing along branes that reach infinity)",
+  "significant": false,
+  "why_not_significant": "a conditional, leading-order count that agrees with the IIA brane picture (BPS D6 branes have position moduli); no existence proof",
+  "criteria_file": "Pre-registered criteria for the analytic ALC (finite-circle) count of the displaced three-brane lift"
+ },
+ "cost": {
+  "label": "CONDITIONAL estimate (order of magnitude, factor ~3 uncertainty)",
+  "prices_usd_per_H100_hour": [
+   3.57,
+   4.69
+  ],
+  "price_source": "gpueconomy.com H100 SXM median $3.57 and Lambda $4.69, RunPod Secure $4.39, read 2026-12-05",
+  "stages": [
+   {
+    "N": 32,
+    "grid_points": 11184810,
+    "memory_GB": 125,
+    "H100s": 8,
+    "wall_hours": [
+     10,
+     30
+    ],
+    "usd": [
+     290.0,
+     1130.0
+    ]
+   },
+   {
+    "N": 48,
+    "grid_points": 84934656,
+    "memory_GB": 951,
+    "H100s": 16,
+    "wall_hours": [
+     48,
+     96
+    ],
+    "usd": [
+     2740.0,
+     7200.0
+    ]
+   }
+  ],
+  "total_usd": [
+   3030.0,
+   8330.0
+  ],
+  "free_step_first": "the first adiabatic correction (order l/|a|) is a linear elliptic problem on the flat base with explicit sources; solving it on the box tests for an obstruction at that order before any money is spent"
+ }
+}
