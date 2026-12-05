@@ -1,0 +1,25 @@
+{
+  "doc": "137d",
+  "title": "Third-order survival of the rate-1 squashing mode of the Atiyah-Witten cone (the rate-3 resonance with the genuine (2,2) mode)",
+  "originator": "Shawn Dykes",
+  "registration_note": "Registered and pushed before ANY code for this doc, including scratch exploration. Doc 137c code was read, not run, before this file.",
+  "question": "With phi = phi_C + t eta1 + t^2 eta2 + t^3 eta3 (eta1 = doc 137b/137c rate-1 mode in (2,0), eta2 = the doc 137c homogeneous rate-2 solution), does a rate-3 eta3 exist with d eta3 = 0 and d(Theta'(eta3) + Theta''(eta1, eta2) + (1/6) Theta'''(eta1, eta1, eta1)) = 0? Rate 3 is resonant: doc 137b found a genuine U(2)-invariant, swap-even mode at rate 3 in (2,2), so the (2,2) source must avoid the cokernel for a homogeneous eta3; otherwise test the log ansatz r^3 (A + log r B).",
+  "method": "Same frame and machinery as doc 137c (cone orthonormal frame; Theta, Theta', Theta'' constant H-equivariant tensors; KL Lemma 4.38 cone d). New: Theta''' restricted to the span of eta1's values, by finite differences of directional third derivatives with polarization and Richardson extrapolation. Source sections: for each irrep U of Sym^2 V carrying eta2, decompose U (x) V into irreps W; express every copy of W in one reference basis via an explicit intertwiner (product hom * vector is basis independent), sum all contributions per irrep type W including the cubic term, and test solvability at rate 3 per invariant direction of W.",
+  "checks": {
+    "D0_inputs": "Reproduce doc 137c: eta1 first-order checks and the second-order solvability, and rebuild eta2 explicitly as a hom per U.",
+    "D1_Theta_third": "Theta''' check two ways: (a) homogeneity, Theta(s phi) = s^{4/3} Theta(phi), so Theta'''(phi_C, phi_C, phi_C) = -(8/27) Theta(phi_C) (tolerance 1e-5); (b) two finite-difference step sizes agree to 1e-5.",
+    "D2_gauge_independence": "eta2 is defined up to the kernel of the rate-2 operator (pure gauge by doc 137b). Repeat the third-order test with eta2 + (random kernel element); the solvability verdict must not change.",
+    "D3_controls": "Run the full third-order test on a pure-gauge first-order mode (doc 137c gauge controls); it must be solvable (diffeomorphisms are exact symmetries). Random sources in the resonant (2,2) sector must fail (teeth). Report the rate-3 kernel and cokernel dimensions per sector (expect nonzero in (2,2)).",
+    "D4_third_order": "Per irrep type W and per invariant direction: least-squares relative residual < 1e-8 AND left-null-space projection < 1e-8 means solvable (two ways). If not solvable homogeneously, test the log ansatz the same two ways."
+  },
+  "outcomes": {
+    "SURVIVES_THIRD_ORDER": "homogeneous eta3 exists in all sectors",
+    "SURVIVES_WITH_LOG": "only an r^3 log r corrected eta3 exists (changes tip asymptotics; not an obstruction)",
+    "OBSTRUCTED_THIRD_ORDER": "no eta3 even with logs, within this local formal framework",
+    "UNDETERMINED": "controls fail, D1/D2 fail, or the two ways disagree"
+  },
+  "prediction": "none registered (genuinely unknown); the resonance makes a log term plausible",
+  "wording_rule": "Any negative is worded 'obstruction found within the local formal-expansion framework at the tip'; global (ALC) cokernel questions remain open either way.",
+  "assumptions": ["[D] doc 137b/137c machinery and mode list", "[D] torsion-free G2 as d phi = 0 = d Theta(phi) (Hitchin/Bryant)", "[A] local formal expansion at the tip; only the rate-1 mode is switched on (other allowed modes at 2.18, 2.62, 3 set to zero)", "[AN] finite differences for Theta', Theta'', Theta'''"],
+  "compute": "free, local; minutes. If it needed paid compute: estimate and stop."
+}
