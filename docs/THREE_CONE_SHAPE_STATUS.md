@@ -47,6 +47,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 135 | The tuned-coincidence slice. The gauge-coupling torus (T0) and the brane torus (T1) have the same shape on a codimension-1 slice. There, the brane-circle half period lands on Dorey's Higgs point (x = −1) for only 2 of the 6 ways to identify the tori; the other 4 land on the two confining vacua. No orbifold symmetry exchanges the T0 and T1 cycles, and the volumes run through the slice. | shape coincidence only; not a physical selection; doc 125 stays parked |
 | 136 | Doc 124 E1, the fully backreacted two-brane crossing. It is exactly known in the conical regime: Atiyah–Witten's G2 cone on CP³ reduces to two D6-branes crossing at the 60° supersymmetric angles, and its Bryant–Salamon smoothing gives the recombined S²×R brane. The doc 124 probe branches match these: C = 0 is the crossing (the cone), C < 0 is the recombination (the smoothing). The finite-circle (ALC) interpolation is still not built. | conical limit exact; E1 proper open; doc 125 stays parked |
 | 137 | E1 proper, the crossing with a finite circle at infinity. No ODE reduction: the most symmetry possible, U(1)×Sp(1), leaves a 3-variable PDE. As stated, E1 is outside the FHN ALC class, because the branes (where the circle collapses) run to infinity. The 1/R expansion about the Atiyah–Witten cone is set up: the finite circle is a rate-2 mode. Matching needs a U(1)×Sp(1)-invariant rate-2 G2 deformation of C(CP³); that is not decided here, and it is a free next step. Paid compute is not needed yet; only the final full solve is costed (about $20–150 per attempt), and nothing was started. | structure mapped, not decided; doc 125 stays parked |
+| 137b | The rate-2 deformation test for door one. On the Atiyah–Witten cone C(CP³), every rate-2 G2 deformation is pure gauge in every symmetry sector (checked two ways; the scan is provably complete). So doc 137's rate-2 matching condition, as stated, fails, but this does not rule E1 out. The allowed tip modes (invariant under U(2) and even under the brane swap) sit at rates 1, 2.18, 2.62 and 3 (complete below 3.40). That gives the tip boundary condition for any later solve: one free coefficient at rate 1. | no genuine rate 2; doc 137 corrected; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -449,4 +450,24 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 3. **A smooth, resolved compact G2 version** (Joyce resolution or twisted connected sum). Queued (doc 139).
 4. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞ (doc 140), with an optional hyperreal reading kept separate.
 5. The three-brane analogue (cone on SU(3)/U(1)²) at finite circle; U-dualities exchanging the T0 and T1 cycles; the S-duality assumption behind C = 0 (doc 134); non-supersymmetric minima.
+6. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
+
+## Update, doc 137b: the rate-2 test at the crossing (December 2026)
+
+**What was asked.** Doc 137 said the finite circle must show up near the crossing as a "rate-2" deformation of the Atiyah–Witten cone, with the circle's symmetry. Does such a deformation exist?
+
+**What came out** (each result checked two ways):
+- **No.** Every rate-2 deformation of the cone is just a change of coordinates (pure gauge), in every symmetry sector. A proven bound shows the search was complete.
+- **So doc 137's rate-2 condition was too strong.** It came from a 4-dimensional analogy that doesn't carry over to the G2 cone. This does not rule out the finite-circle crossing.
+- **What is actually allowed near the crossing:** deformations at rates 1, 2.18, 2.62 and 3 that respect the circle symmetry and the swap of the two branes. Each has one free coefficient, and the lowest is at rate 1.
+- **Why it helps:** it gives the exact boundary condition at the crossing for any future full solve. It is free, and no paid compute is needed for it.
+
+**Verdict.** No genuine rate-2 mode; doc 137 corrected; the tip boundary condition is set up. Not significant as new physics. Exploratory runs preceded the criteria file, and this is disclosed. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 137b; nothing is closed)
+1. **E1 proper:** the global finite-circle solve with the doc 137b tip condition (one free coefficient at rate 1); whether the allowed modes are obstructed at second order; extending ALC theory to branes reaching infinity. The full solve is costed in doc 137; ask before any paid run.
+2. **A dynamically fixed fourth point** that survives a supergravity check (doc 138, next).
+3. **A smooth, resolved compact G2 version** (Joyce resolution or twisted connected sum). Queued (doc 139).
+4. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞ (doc 140), with an optional hyperreal reading kept separate.
+5. The three-brane analogue (cone on SU(3)/U(1)²) with the doc 137b method; U-dualities exchanging the T0 and T1 cycles; the S-duality assumption behind C = 0 (doc 134); non-supersymmetric minima.
 6. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
