@@ -90,6 +90,7 @@ Later docs 72–79, and the Yang–Mills check:
 - [`78`](docs/hardening/78_BH_Log_Coefficient_From_DualZero_Alone.md): Dual-Zero alone does **not** give Sen's black-hole log coefficient. The coefficient is regulator-independent: it is fixed by the light field content and the black hole's symmetries, not by Dual-Zero.
 - [`79`](docs/hardening/79_Hilbert_Polya_Spectral_Statistics_Test.md): Hilbert–Pólya test of the conoid Dirac spectrum against 5000 zeta zeros. Negative: the spectrum is clustered and time-reversal invariant, not GUE. A match would not have been a proof.
 - Shawn Dykes's Yang–Mills mass-gap idea (Dual-Zero might force a gap that survives \(a\to 0\)) was tested on SU(2): [`experiments/doc77/ym/RESULTS.md`](experiments/doc77/ym/RESULTS.md). **No Dual-Zero-only gap is shown to survive the continuum limit.** That is the expected result, and it is not a Clay proof. No further lattice jobs.
+- Three-cone G₂ shape (docs 113–120), plain-language status: [`docs/THREE_CONE_SHAPE_STATUS.md`](docs/THREE_CONE_SHAPE_STATUS.md). Not constructed and not disproven; no paid compute justified yet.
 
 The older script `code/reproduce_status_locked.py` mostly asserts hardcoded constants against themselves; do not treat it as evidence.
 
