@@ -1,0 +1,8 @@
+doc 126 results (originator: Shawn Dykes)
+K0 normalizability: transverse exact 0.008748 vs linear 0.008727; MC/analytic [0.858, 0.94, 0.958, 0.956]; growth R^3.007: True
+K1 torsion at O(eps): rel residuals ['7.8e-11', '3.7e-11', '5.8e-11'] for a = 0, 0.3, 1: True
+K2 volume: MC -31.949 +- 1.713 vs analytic -33.562 (z=0.94); shell theorem 10.2834799528 vs 10.2834799528: True
+K3 charge flux [-6.28319, -6.28319, -6.28319] vs -6.28319: True
+K4 triangle: area/|a|^2 [5.1961524227, 5.1961524227, 5.1961524227, 5.1961524227, 5.1961524227, 5.1961524227] (3 sqrt3 = 5.1961524227), complex line, calibrated: True
+K5 flux: V minimum at a = 0.0 (analytic: a = 0 only), num vs analytic 5.9e-13; conditional door Phi* 1.151293 = 1.151293: True
+outcome ENDPOINT_ONLY; interior value found: False; doc 125 stays parked; significant False

@@ -35,6 +35,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 123 | Does the three-zero picture force the triple point? It fits it exactly but forces nothing: the three-fold symmetry and the π/3 angles come from standard geometry, it sets no scale, and the 3 is a lattice choice. | computed; not significant |
 | 124 | The two-brane crossing at finite circle size: the far-field kink of 3/16 is reproduced, but matching forces it; the core itself is a hard 3D problem and was not solved within budget. | computed; inconclusive |
 | 125 | Search for a fourth special point: natural ones exist (−1 and e^{iπ/3}), but every one is automatic or just repeats the 60° angle; the +1 ratio is not pinned. | computed; not significant |
+| 126 | What fixes the +1 ratio? In the local model, nothing: it is boundary data. Torsion, volume and charge are flat; the one handle is a triangle 3-sphere of volume 6√3πε\|a\|². Flux on it would pin only the endpoint a = 0. | computed two ways; no interior value found |
 
 ## What was ruled out
 
@@ -169,3 +170,20 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 4. **Higher orders in the circle size (ε², ε³).** Docs 122 and 124 go to order ε, and to all orders in one brane's field at probe level. Interaction effects could first appear at higher order.
 5. **Embedding in a compact space.** In the local model, the ratio is boundary data. In a compact G₂ space it becomes a genuine modulus, which flux or instantons could fix (see doc 126).
 6. **A richer three-zero structure.** Doc 123 tested the minimal reading only: three points and an involution. A version with a metric, or with the twistor norm of doc 96, was not tested.
+
+## Update, doc 126: what fixes the +1 ratio? (December 2026)
+
+**What was asked.** Is there an energy, volume, flux or stability effect that picks a preferred value of the +1 ratio (displacement over circle size)? A preferred value would reopen doc 125's fourth point.
+
+**What came out** (each result checked two independent ways):
+- **In the local model, the ratio is a setting, not a moving part.** Changing it changes the geometry all the way out to infinity, at infinite cost (the size of the change grows like R³). So it is fixed by whatever larger space the model sits inside, not by anything local.
+- **The tested quantities do not depend on the ratio:** the torsion potential (zero), the volume through second order (only a cutoff artefact), and the brane charges.
+- **New handle.** The triangle between the three crossing points lifts to a calibrated 3-sphere of volume 6√3·π·ε·|a|². It is the only quantity found that depends on the displacement.
+- **If flux can thread that 3-sphere** (in a compact embedding, an assumption), it gives the displacement a mass and pins **a = 0**, the undisplaced triple point. That is an endpoint, not an interior value. The triangle's membrane instanton gives a Yukawa coupling, not a potential.
+
+**Verdict.** No interior preferred value found by these methods. Not significant. The doc 125 fourth point stays **parked, not closed**.
+
+**Open doors added by doc 126:**
+- a compact embedding with flux plus a pure-moduli instanton or gaugino condensate, which could give an interior value;
+- interaction effects at third order in the circle size;
+- matter vevs acting through the triangle Yukawa.
