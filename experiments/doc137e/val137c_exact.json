@@ -1,0 +1,22 @@
+{
+ "(0, 0)": {
+  "casimir": 0.0,
+  "weighted_source_norm": 0.02221759403885043,
+  "residual_lstsq": 8.602303494920138e-15
+ },
+ "(2, 0)": {
+  "casimir": 20.0,
+  "weighted_source_norm": 0.1504055224108938,
+  "residual_lstsq": 4.220587013166069e-15
+ },
+ "(2, 2)": {
+  "casimir": 32.0,
+  "weighted_source_norm": 0.5122993844189712,
+  "residual_lstsq": 1.740964099530207e-14
+ },
+ "(4, 0)": {
+  "casimir": 56.0,
+  "weighted_source_norm": 0.38115209660073246,
+  "residual_lstsq": 3.649745998357502e-15
+ }
+}
