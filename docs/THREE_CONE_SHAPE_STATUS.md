@@ -910,3 +910,24 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 1. Matter vevs through the triangle couplings (item 7).
 2. Fluxes, which change the brane budget, and N=2-sector orbifolds (item 4, next).
 3. Non-factorizable branes; K-theory constraints.
+
+## Update, doc 153: periodic Kähler potential, the orbifold without the second Z₃, and N=2 sectors (December 2026)
+
+**What was asked.** Three leftover doors from docs 128 and 129, building on doc 144:
+1. Can the brane's half-period position be special on a different flux branch?
+2. Does dropping DGKT's extra Z₃ symmetry let fluxes push on our brane?
+3. In orbifolds with "N=2 sectors", where one-loop effects depend on brane positions, which positions are picked?
+
+Questions, controls and rules were committed before any code.
+
+**What came out.**
+- **The half period is not special on any flux branch.** Going around the brane's circle shifts the superpotential by a term no flux can cancel. Checked two ways, with a control that is cancelled as it should be.
+- **Without the extra Z₃, new moduli appear, but they don't couple to our brane.** Checked two ways. The reason is simple: our brane runs parallel to the orientifold plane, so those couplings vanish by symmetry.
+- **In an N=2-sector toy, the half-periods are always picked. The one-third points are picked too, but only when the relevant torus is hexagonal.** This is the kind of mechanism that could pin a fourth point. But it rests on assumptions no consistent model has been built for yet, and in the DGKT vacuum the relevant torus is rectangular, where the one-third points are not picked.
+
+**Verdict.** Doors 1 and 2: **not found within doc 153's framework** (the full search with the new moduli is parked as a model build). Door 3: **found within a toy only**. **Not significant.** The doc 125 fourth point stays **parked, not closed**, now with one concrete lead.
+
+**Open doors after doc 153:**
+1. A consistent orbifold with an N=2 sector, a condensing group and a hexagonal torus: the concrete next test for the fourth point.
+2. The vacuum search with the new moduli of the orbifold without the second Z₃.
+3. Branes not parallel to the orientifold plane (doc 152's classes), where the new couplings switch on.
