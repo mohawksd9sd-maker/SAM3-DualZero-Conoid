@@ -1,0 +1,121 @@
+{
+ "originator": "Shawn Dykes",
+ "S1_way1": {
+  "irrep_label": "(2, 0)",
+  "dim": 14,
+  "casimir": 20.0,
+  "stab_dim": 4,
+  "stab_gap": 1326398663338465.2,
+  "U2_invariance_residual": 8.267086580086795e-15,
+  "stab_equals_U2_centraliser": true,
+  "positive_control_trivial_stab_dim": 10,
+  "must_fail_random_stab_dim": 0,
+  "must_fail_gap": Infinity
+ },
+ "S2_way2_5x5": {
+  "u2_invariant_traceless_dim": 1,
+  "eigen_multiplicities": [
+   3,
+   2
+  ],
+  "eigenvalues": [
+   -0.666667,
+   1.0
+  ],
+  "stab_dim_so5": 4,
+  "gap": 1439017745400318.8,
+  "predicted_from_multiplicities": 4,
+  "eigs_imag_max": 5.551115123125783e-17
+ },
+ "S2_cohomogeneity": {
+  "way1_numeric_generic_orbit_dim_CP3": 4,
+  "min_gap": Infinity,
+  "cohomogeneity_CP3": 2,
+  "cohomogeneity_cone": 3,
+  "way2_analytic": "S(O(2)xO(3)) on S4 in R2+R3: generic orbit S1xS2 (dim 3, cohomogeneity 1); stabiliser of a generic point of S4 is SO(2) (rotations of R3 about the point's R3 component), acting on the twistor fibre S2 with cohomogeneity 1. Total on CP3: 1 + 1 = 2, generic orbit dim 4; on the cone 3."
+ },
+ "S2_cohomogeneity_one": {
+  "subalgebras": {
+   "sp(2)": {
+    "dim": 10,
+    "generic_orbit_dim_CP3": 6,
+    "transitive_on_CP3": true,
+    "min_gap": 2158570568187668.8
+   },
+   "so(4)=sp(1)+sp(1)": {
+    "dim": 6,
+    "generic_orbit_dim_CP3": 5,
+    "transitive_on_CP3": false,
+    "min_gap": 1547202963296097.5
+   },
+   "u(2)=so(2)+so(3) (centraliser of GEN)": {
+    "dim": 4,
+    "generic_orbit_dim_CP3": 4,
+    "transitive_on_CP3": false,
+    "min_gap": Infinity
+   },
+   "stab(v0)": {
+    "dim": 4,
+    "generic_orbit_dim_CP3": 4,
+    "transitive_on_CP3": false,
+    "min_gap": Infinity
+   },
+   "isotropy u(1)+sp(1)": {
+    "dim": 4,
+    "generic_orbit_dim_CP3": 4,
+    "transitive_on_CP3": false,
+    "min_gap": Infinity
+   }
+  },
+  "centraliser_of_sp2_dim": 0,
+  "note": "Connected subgroups of SO(5) = Sp(2)/Z2 of dimension >= 6 are conjugate to SO(4) or SO(5) [D, standard]; SU(3) (dim 8) is not a subgroup; Sp(2)xU(1) would need a nonzero centraliser. So the only cohomogeneity-one group preserving phi_C (with the vertex fixed) is Sp(2), whose invariant sector needs Casimir 0."
+ },
+ "S1_way2b_trivial_sector": {
+  "homH_dims": [
+   1,
+   0,
+   2,
+   2,
+   2
+  ],
+  "mu": [
+   2.220446049250313e-16,
+   11.99999999999998
+  ],
+  "rates_from_mu": [
+   -3.0,
+   -2.6645352591003757e-15
+  ],
+  "mu20_present": false,
+  "rate_records": {
+   "1.0": {
+    "mu": 20.0,
+    "S_eig": 0,
+    "S_sys": 0,
+    "gauge_w1": 0,
+    "gauge_w2": 0,
+    "genuine_w1": 0,
+    "genuine_w2": 0
+   },
+   "0.0": {
+    "mu": 12.0,
+    "S_eig": 1,
+    "S_sys": 1,
+    "gauge_w1": 1,
+    "gauge_w2": 1,
+    "genuine_w1": 0,
+    "genuine_w2": 0
+   },
+   "-1.0": {
+    "mu": 6.0,
+    "S_eig": 0,
+    "S_sys": 0,
+    "gauge_w1": 0,
+    "gauge_w2": 0,
+    "genuine_w1": 0,
+    "genuine_w2": 0
+   }
+  }
+ },
+ "verdict_S": "NOT_IN_INVARIANT_SECTOR"
+}

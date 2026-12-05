@@ -1,0 +1,137 @@
+derivation {"split": {"sp1_dim": 3, "fibre_dim": 2, "mixed": 2.4884318120056133e-16}, "d_ReOmega": 3.3306690738754696e-16, "x": -1.0, "y": -2.0, "fit_res": [3.6222718592747396e-16, 2.925864678593744e-16, 5.852215655852552e-16], "p": 3.9999999999999996, "q": 1.9999999999999996, "link_closure_omega2": 4.966725616128565e-16, "ReOmega_BBB_part": 8.881784197001246e-16, "ReOmega_FF_part": 2.5370330836160804e-16, "consistency": [-2.220446049250313e-16, -2.220446049250313e-16], "literature_BS_ODE_in_repo_normalisation": "A' = 2 - A^2/B^2, B' = A/B (CGLP a' = 1 - a^2/b^2, b' = a/b with A = 2a, B = sqrt2 b)", "match_literature": true}
+BS {"DOP853": {"rtol": 1e-12, "max_rel_err_vs_closed_form": 1.7199286598373254e-13, "invariant_C_range": [0.999999981844766, 1.0000000170429055]}, "Radau": {"rtol": 1e-11, "max_rel_err_vs_closed_form": 1.1873753241355555e-12, "invariant_C_range": [0.9999997279745433, 1.0000004186600535]}, "initial_condition": {"t0": 0.05, "A0": 0.09983416203135646, "B0": 1.0024948115397967}}
+{
+ "originator": "Shawn Dykes",
+ "psi_ansatz_check": 6.594320619412314e-16,
+ "BS": {
+  "DOP853": {
+   "rtol": 1e-12,
+   "max_rel_err_vs_closed_form": 1.7199286598373254e-13,
+   "invariant_C_range": [
+    0.999999981844766,
+    1.0000000170429055
+   ]
+  },
+  "Radau": {
+   "rtol": 1e-11,
+   "max_rel_err_vs_closed_form": 1.1873753241355555e-12,
+   "invariant_C_range": [
+    0.9999997279745433,
+    1.0000004186600535
+   ]
+  },
+  "initial_condition": {
+   "t0": 0.05,
+   "A0": 0.09983416203135646,
+   "B0": 1.0024948115397967
+  }
+ },
+ "torsion_direct_BS": {
+  "t": [
+   0.3,
+   1.0,
+   2.5,
+   6.0
+  ],
+  "residual": {
+   "DOP853": [
+    1.2817814995030004e-10,
+    1.623881471211538e-11,
+    1.5474674527341046e-11,
+    4.2219747403333996e-13
+   ],
+   "Radau": [
+    6.098497111115705e-11,
+    2.842203855912735e-10,
+    2.891564183067946e-10,
+    5.316569012632947e-11
+   ]
+  }
+ },
+ "must_fail_wrong_ODE": {
+  "t": [
+   0.3,
+   1.0,
+   2.5,
+   6.0
+  ],
+  "residual": [
+   0.15604599054949686,
+   0.4188230465066694,
+   0.2846524517322488,
+   0.13680839348940385
+  ]
+ },
+ "cone_control": {
+  "max_dev": 2.220446049250313e-15,
+  "torsion": [
+   3.338456724185038e-13,
+   1.136210683531358e-12
+  ]
+ },
+ "linearised_rates": [
+  -4.0,
+  -1.0
+ ],
+ "linearised_rates_numeric": [
+  -4.0000000003000595,
+  -1.0000000003988299
+ ],
+ "sector_map": {
+  "2.0": {
+   "end_A": 9.999999992446607e-07,
+   "end_B": 1.1892071149762011,
+   "B_predicted_bolt": 1.189207115002721,
+   "t_extent_inward": 5.286037078072068,
+   "status": 1,
+   "kind": "bolt (A -> 0, B -> C^(1/4)): smooth complete Bryant-Salamon, scale C^(1/4)"
+  },
+  "1.0": {
+   "end_A": 1.0000000000322251e-06,
+   "end_B": 0.9999999999509296,
+   "B_predicted_bolt": 1.0,
+   "t_extent_inward": 5.400157586274915,
+   "status": 1,
+   "kind": "bolt (A -> 0, B -> C^(1/4)): smooth complete Bryant-Salamon, scale C^(1/4)"
+  },
+  "0.25": {
+   "end_A": 1.0000000007642784e-06,
+   "end_B": 0.7071067810246382,
+   "B_predicted_bolt": 0.7071067811865476,
+   "t_extent_inward": 5.576200044503832,
+   "status": 1,
+   "kind": "bolt (A -> 0, B -> C^(1/4)): smooth complete Bryant-Salamon, scale C^(1/4)"
+  },
+  "0.0": {
+   "end_A": 9.999999999976694e-05,
+   "end_B": 9.999999999976694e-05,
+   "B_predicted_bolt": null,
+   "t_extent_inward": 5.999900000000005,
+   "status": 1,
+   "kind": "cone (A = B = t, vertex at t = 0)"
+  },
+  "-0.25": {
+   "end_A": 70.71067836202809,
+   "end_B": 0.007071067819653852,
+   "B_predicted_bolt": null,
+   "t_extent_inward": 5.40112253634225,
+   "status": 1,
+   "kind": "singular: A/B -> infinity as B -> 0 at finite t"
+  },
+  "-1.0": {
+   "end_A": 100.00000032244238,
+   "end_B": 0.010000000016769194,
+   "B_predicted_bolt": null,
+   "t_extent_inward": 5.153557995561226,
+   "status": 1,
+   "kind": "singular: A/B -> infinity as B -> 0 at finite t"
+  }
+ },
+ "controls_pass": {
+  "BS_exact": true,
+  "torsion_direct": true,
+  "must_fail": true,
+  "derivation_matches_literature": true,
+  "rate1_in_sp2_sector": false
+ }
+}
