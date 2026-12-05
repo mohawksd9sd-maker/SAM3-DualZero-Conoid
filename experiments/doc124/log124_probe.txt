@@ -1,0 +1,6 @@
+doc 124 probe addendum (originator: Shawn Dykes)
+P0 Lagrangian automatic: True; P1 Omega|L = A B^2, first integral, ODE vs closed 3.4e-11: True
+P2 far offset (kappa=1/2 i.e. eps=1): [0.1860207556990261, 0.18748477433837252, 0.1874998476705514, 0.1875] target 3/16; O(kappa) offset 3/8 (constant); True
+P3 near core a ~ b^1.5/(2 sqrt kappa): ratio 1.00000; tangent angles {'1e-6': 89.97135212408993, '1e-3': 89.09451171513174, '1': 69.47337559167485, '1e3': 60.01858082553614, '1e6': 60.00001860732347}: True
+max offset 0.375000 (kappa=1, approaches 3/8 monotonically)
+outcome PROBE_EXISTS; full backreacted core still open; significant False

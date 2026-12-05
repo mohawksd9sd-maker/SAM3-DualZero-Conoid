@@ -130,3 +130,11 @@ Every doc lists its own assumptions and failures. Tests for docs 88–120 run wi
 **Verdict.** Inconclusive. Doc 122 stays "survives, conditional". Not significant.
 
 *Still: not constructed, not disproven.*
+
+## Update, doc 124 addendum: the crossing solved at probe level (December 2026)
+
+**What changed.** With the usage limit lifted, one brane was treated exactly and the other as a light "probe" in its field. The crossing shape then has an exact formula.
+- **The probe brane is smooth through the crossing.** Far away it is shifted by exactly 3/16 of the circle size, which is the doc 122 kink, now valid to all orders in the first brane's field.
+- **Near the crossing the kink is smoothed out** over about half a circle size: the brane meets the other brane at a right angle, then turns to 60°.
+
+**Verdict.** The crossing exists at probe level. The full version, with both branes pulling on each other, is still open; it needs mathematics (a well-posed formulation of the full 3D equations) that is not yet available. Doc 122 is partly upgraded. Not significant on its own.
