@@ -1,0 +1,89 @@
+{
+ "R1": {
+  "centraliser_dim": 4,
+  "generic_orbit_dim_on_CP3": 4,
+  "min_rank": 4,
+  "sp2_control_rank": [
+   "6"
+  ],
+  "invariant_error": 6.38378239159465e-15,
+  "identity_I1_plus_I2_eq_t_1mt": 2.8449465006019636e-16,
+  "independent_invariants_on_CP3": [
+   "2"
+  ],
+  "cohomogeneity_on_cone": 3,
+  "ODE_reduction": false,
+  "pass_": true
+ },
+ "R2": {
+  "TN_lengths": [
+   [
+    10.0,
+    0.01,
+    0.6252003053624663
+   ],
+   [
+    100.0,
+    0.01,
+    0.6252003053624663
+   ],
+   [
+    1000.0,
+    0.01,
+    0.6252003053624663
+   ],
+   [
+    10000.0,
+    0.01,
+    0.6252003053624663
+   ]
+  ],
+  "min_circle_length_on_sphere": [
+   [
+    10.0,
+    0.0006283185272622067
+   ],
+   [
+    100.0,
+    0.00062831852754495
+   ],
+   [
+    1000.0,
+    0.0006283185275732245
+   ],
+   [
+    10000.0,
+    0.0006283185275760519
+   ]
+  ],
+  "generic_far_length": 6.283185307179586,
+  "verdict": "fixed set unbounded -> action not free outside any compact set -> not a principal-bundle (FHN ALC) end",
+  "pass_": true
+ },
+ "R3": {
+  "TN_rel_dev_slope_in_r": 2.0000000011244947,
+  "TN_coef": 0.24999999848063226,
+  "probe_rel_corr_slope_in_rho": 0.999848426359186,
+  "probe_coef": 0.7999933333890928,
+  "rate_M_theory": 2,
+  "rate_IIA": 1,
+  "pass_": true
+ },
+ "R4": {
+  "decided": false,
+  "condition": "a homogeneous infinitesimal G2 deformation of C(CP3), growth rate 2 relative to the cone, invariant under U(1)xSp(1) but not Sp(2)",
+  "needs": "spectrum of the G2 deformation (Dirac/Laplace-type) operator on nearly-Kahler CP3 = Sp(2)/U(1)Sp(1), restricted to the invariant sector; free by Sp(2) harmonic analysis",
+  "pass_": true
+ },
+ "R5": {
+  "paid_part": "only the final nonlinear cohomogeneity-3 elliptic solve (28 metric functions of 3 variables, DeTurck gauge, Newton-Krylov)",
+  "unknowns": 7340032,
+  "box": "8 cores / ~4 GB free: enough for 32^3 trials, marginal for 64^3",
+  "cloud_estimate_usd": "about 20-150 per full attempt (10-50 h on a 32-64 core node at ~2-3 USD/h); 100-500 for several attempts",
+  "blocker": "formulation (boundary conditions at a cone point plus fixed loci that run to infinity), not compute",
+  "started_paid": false,
+  "pass_": true
+ },
+ "outcome": "E1_STRUCTURE_MAPPED_NOT_DECIDED",
+ "originator": "Shawn Dykes"
+}
