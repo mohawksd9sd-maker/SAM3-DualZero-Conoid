@@ -1,0 +1,28 @@
+{
+  "doc": "138b",
+  "title": "Door two: a duality search for maps exchanging the T0 and T1 cycles, and a dedicated free vacuum census",
+  "originator": "Shawn Dykes",
+  "registered_before_code": true,
+  "note_on_registration": "Committed and pushed before any doc 138b code, scratch included. Doc 131/135/138 code was read, not run, for 138b before this file.",
+  "question": "Doc 138 left two doors open: (1) dualities beyond doc 135's orbifold-normaliser search that could exchange the T0 (Re Omega) and T1 (J1 ^ dx7) cycles and so make the slice T0 = gamma(T1) a fixed set; (2) a dedicated vacuum census (doc 138's 240-start census found no interior vacua, so it had no data). Does either find a selection?",
+  "frameworks": {
+    "U_full_untwisted": "The full 7-dimensional untwisted period space of T7/S3 (doc 131: b3 = 7, Re Omega plus 6 mixed (1,1) ^ dx7 forms), K = -3 log Vol7 with the exact Hitchin volume. Dualities of the 4d N=1 theory must be isometries of this Kahler metric, so the candidate dualities are linear automorphisms of Vol7 (up to scale) on the period lattice.",
+    "V_census": "Doc 138 frameworks FB (gluino condensate, h in {1, eta^-12}) and FC/FD/FE as in doc 138, larger ensemble, starts including points on the slice and near the doc 138 AdS point; Im T box enlarged to 20."
+  },
+  "checks": {
+    "U1_continuous": "Lie algebra of linear maps X on the 7-dim period space with d/de Vol7(phi + e X phi) = c Vol7(phi) at all points (projective infinitesimal automorphisms). Two ways: linear system from finite differences at 40 random points, and from exact symbolic/autodiff derivatives at the same points; ranks must agree. Report whether any element mixes the T0 and T1 directions.",
+    "U1_discrete": "All signed permutations of the natural 7-form basis (2^7 * 7! = 645,120), and all doc-135-type normaliser maps, that preserve Vol7 up to a constant (checked at random points to 1e-9, survivors re-checked at 20 more points). Two ways: vectorized numeric screen, and exact re-check with sympy rationals on the survivors. Report every survivor mapping the T0 direction to the T1 direction.",
+    "U2_slice_fixed_set": "For any survivor exchanging T0 and T1: does its fixed set meet the doc 130/131 diagonal slice exactly in T0 = T1 (or T0 = gamma(T1))? Is W (flux + condensate) invariant for some flux choice, and is that flux choice integral? Selection = yes to all.",
+    "V1_census": "Same criteria as doc 138 S3/S5: critical points of V (both ways verified: numpy gradient and mpmath gradient); slice distance two ways; selection = fraction with d < 0.05 at least 5x the permutation null with at least 5 vacua; identification = at least 5 near-slice vacua with |x + 1| < 0.05 in the Higgs class; fourth point = one x value shared by at least 80% of vacua (other than the automatic mirror fixed points). If fewer than 20 vacua are found, the census is reported as underpowered, not negative."
+  },
+  "outcomes": {
+    "DUALITY_SELECTS_SLICE": "U1/U2 find an automorphism exchanging T0 and T1 whose fixed set is the slice, with an invariant integral flux",
+    "CENSUS_SELECTS": "V1 meets its selection criterion",
+    "NOT_FOUND_WITHIN_TESTED_FRAMEWORKS": "neither; worded as 'not found within the untwisted Hitchin-volume automorphisms and the FB-FE census', never as closed",
+    "UNDETERMINED": "two ways disagree or controls fail"
+  },
+  "controls": ["Known automorphisms must be found: the scalings of the diagonal slice and the 24 tori-2/3 swaps of doc 135", "Census: the doc 138 AdS point must be re-found from a nearby start"],
+  "untested_and_kept_open": ["twisted-sector (blow-up) moduli and their dualities", "non-perturbative E7(Z)-type U-dualities beyond Kahler isometries of the untwisted sector", "IIA/heterotic dual frames", "non-geometric fluxes", "landscape measures"],
+  "assumptions": ["[D] doc 131 T7/S3 untwisted period space and exact Hitchin volume", "[A] dualities act linearly on the period lattice (true for geometric and axion-shift dualities; not assumed to exhaust U-duality)", "[A] doc 138 frameworks and illustrative terms for the census", "[A] L = w = 1"],
+  "compute": "free, local; the census runs in the background for up to a few hours. If paid compute were needed: estimate and stop."
+}
