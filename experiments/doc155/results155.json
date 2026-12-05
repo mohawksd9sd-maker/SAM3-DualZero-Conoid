@@ -1,0 +1,124 @@
+{
+ "doc": "155",
+ "originator": "Shawn Dykes",
+ "Q0": {
+  "rows": [
+   {
+    "amag": 0.0,
+    "R": 4.0,
+    "MC": 0.0,
+    "MC_err": 0.0,
+    "analytic": 0.0,
+    "z": 0.0
+   },
+   {
+    "amag": 0.3,
+    "R": 3.0,
+    "MC": -30.244806215921777,
+    "MC_err": 0.7199723092696699,
+    "analytic": -31.499056648698634,
+    "z": 1.7420814892855412
+   },
+   {
+    "amag": 0.3,
+    "R": 4.0,
+    "MC": -72.70452014468047,
+    "MC_err": 3.032189573429409,
+    "analytic": -75.1599116478175,
+    "z": 0.8097750630940836
+   }
+  ],
+  "pass_": true,
+  "C1_a0": true
+ },
+ "Q1": {
+  "rows": [
+   {
+    "amag": 0.0,
+    "R": 4.0,
+    "eps": 0.5,
+    "MC": 5.700894530768913e-11,
+    "MC_err": 3.191584229797858e-10,
+    "analytic_total": -2.7935166779168335e-19,
+    "analytic_linear_eps3": 0.0,
+    "analytic_quadratic_eps4": -2.7935166779168335e-19,
+    "z": 0.17862271988557704,
+    "comoving": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "amag": 0.4,
+    "R": 3.0,
+    "eps": 0.5,
+    "MC": 10.486548842063188,
+    "MC_err": 0.2478469949407479,
+    "analytic_total": 10.916364619651558,
+    "analytic_linear_eps3": 11.9574626792643,
+    "analytic_quadratic_eps4": -1.041098059612742,
+    "z": -1.7341980591337183,
+    "comoving": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "amag": 0.4,
+    "R": 4.0,
+    "eps": 0.5,
+    "MC": 20.232613977634568,
+    "MC_err": 0.6883836368469616,
+    "analytic_total": 20.048830695882963,
+    "analytic_linear_eps3": 21.529953536281536,
+    "analytic_quadratic_eps4": -1.4811228403985748,
+    "z": 0.2669779929595637,
+    "comoving": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "amag": 0.8,
+    "R": 4.0,
+    "eps": 0.5,
+    "MC": 79.92296960864863,
+    "MC_err": 1.4083911942478613,
+    "analytic_total": 77.07919977980951,
+    "analytic_linear_eps3": 81.9191685110368,
+    "analytic_quadratic_eps4": -4.839968731227292,
+    "z": 2.019161892273694,
+    "comoving": [
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "C2_max_diff": 0.0,
+  "C1_linear_at_a0": 0.0,
+  "regulator_dependent": true,
+  "comoving_zero": true,
+  "pass_": true
+ },
+ "C3": {
+  "rerun_MC": -31.9486326155009,
+  "rerun_analytic": -33.561997742482504,
+  "recorded_MC": -31.9486326155009,
+  "recorded_analytic": -33.561997742482504,
+  "identical": true,
+  "rc": 0
+ },
+ "P1": true,
+ "P2": true,
+ "Q2": {
+  "status": "PARKED",
+  "reason": "no written, checked second-order adiabatic equations with planar Dirac (brane) sources exist to use; FHN17 (arXiv:1709.04904) defers the brane-source case to a future paper. Deriving them is a new derivation, not light compute; not attempted, so nothing about h2 is claimed."
+ },
+ "verdict": {
+  "Q0": "FLAT_THROUGH_EPS2",
+  "Q1": "REGULATOR_ONLY",
+  "Q2": "PARKED",
+  "overall": "NO_INTERACTION_FOUND_THROUGH_EPS2_AND_IN_THE_EPS3_BENDING_PART; EPS3_H2_PART_PARKED"
+ },
+ "significant": false
+}

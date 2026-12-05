@@ -1,0 +1,11 @@
+doc 155 results (originator: Shawn Dykes)
+Q0 |a|=0.0 R=4.0: MC 0.000 +- 0.000, analytic 0.000, z 0.00
+Q0 |a|=0.3 R=3.0: MC -30.245 +- 0.720, analytic -31.499, z 1.74
+Q0 |a|=0.3 R=4.0: MC -72.705 +- 3.032, analytic -75.160, z 0.81
+Q1 |a|=0.0 R=4.0 eps=0.5: MC 0.000 +- 0.000, analytic -0.000 (eps^3 part 0.000, eps^4 part -0.000), z 0.18, co-moving [0.0, 0.0]
+Q1 |a|=0.4 R=3.0 eps=0.5: MC 10.487 +- 0.248, analytic 10.916 (eps^3 part 11.957, eps^4 part -1.041), z -1.73, co-moving [0.0, 0.0]
+Q1 |a|=0.4 R=4.0 eps=0.5: MC 20.233 +- 0.688, analytic 20.049 (eps^3 part 21.530, eps^4 part -1.481), z 0.27, co-moving [0.0, 0.0]
+Q1 |a|=0.8 R=4.0 eps=0.5: MC 79.923 +- 1.408, analytic 77.079 (eps^3 part 81.919, eps^4 part -4.840), z 2.02, co-moving [0.0, 0.0]
+C2 bending off: max diff 0.0; C1 linear term at a=0 0.00e+00; regulator dependent True; co-moving zero True
+C3 doc 126 rerun (temp copy): K2 MC -31.9486 vs recorded -31.9486; analytic -33.5620 vs -33.5620; identical True
+P1 True P2 True; verdict {'Q0': 'FLAT_THROUGH_EPS2', 'Q1': 'REGULATOR_ONLY', 'Q2': 'PARKED', 'overall': 'NO_INTERACTION_FOUND_THROUGH_EPS2_AND_IN_THE_EPS3_BENDING_PART; EPS3_H2_PART_PARKED'}
