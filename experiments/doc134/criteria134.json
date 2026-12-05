@@ -1,0 +1,23 @@
+{
+  "doc": 134,
+  "title": "Fixing Dorey's additive constant C(tau) in the compact T7/S3 model: does an N=1* vacuum with W = 0 survive once the volumes are dynamical?",
+  "originator": "Shawn Dykes",
+  "registered_before_code": true,
+  "question": "Doc 133: with masses m_i ~ N_D^(i)/T_i, W_eff = m1 m2 m3 (e_k(tau) + C(tau)) runs away unless W_eff = 0, and W = 0 needs Dorey's additive function C(tau). Fix C in the compact model and settle whether a supersymmetric W = 0 vacuum exists at finite volumes.",
+  "identification": "tau_YM = T0 (doc 133 N3: gauge kinetic function = period of the iota0-fixed T3). In M-theory on T3 the SL(2,Z) factor of the U-duality group acts on C_123 + i Vol(T3), i.e. on T0 - the 4d S-duality of the N=4 sector.",
+  "checks": {
+    "C1_modularity_fixes_C": "If SL(2,Z) on T0 is a symmetry, W must have modular weight 2 (Dorey sec. 3, verified) and C(tau) must vanish. Two ways: (a) no holomorphic weight-2 modular form for SL(2,Z) (dimension formula; E2 numerically non-modular with the anomaly 6 tau/(pi i)); (b) vacuum-sum: the e_k are permuted by S and T with weight 2 and sum to 0, so sum_k W_k = 3 m1 m2 m3 C would itself have to be a weight-2 modular form.",
+    "C2_zeros_of_W": "With C = 0, W_k = 0 iff e_k(tau) = 0. Two ways: numeric root search of e_k over the upper half plane, and j(tau) = 1728 / E6(tau) = 0 at every root (zeros only on SL(2,Z).i, simple).",
+    "C3_susy_with_dynamical_volumes": "SUGRA K = -4 log Im T0 - sum log Im T_i (doc 131 weights), W_eff = A h(T0) e_k(T0)/(T1 T2 T3) with h nowhere zero (h = 1 and h = eta^-12 tested). D_Ti W = 0 forces W = 0 (doc 133), then D_T0 W = dW/dT0 = A h e_k'/(T1T2T3) (gluino condensate) != 0 at the simple zero. Two ways: analytic and numeric F-term search for k = 1, 2, 3.",
+    "C4_exploratory_bulk_fluxes": "Exploratory, reported whatever it gives: add c + N0 T0 + sum Na Ta (real c, integer fluxes) and search SUSY points with Im T > 1; each hit re-verified with independent finite differences.",
+    "C5_three_zero": "Our own test: record where on Dorey's torus the would-be W = 0 vacuum sits (expected the S-fixed dyonic point X = w1 + w2 at tau = i) and whether the Higgs vacuum x = -1 can ever have W = 0."
+  },
+  "outcomes": {
+    "W0_VACUUM_EXCLUDED_IN_FRAMEWORK": "C1-C3 pass: C = 0 by modularity, W = 0 only at tau in SL(2,Z).i where the gluino condensate keeps F_T0 != 0",
+    "W0_VACUUM_EXISTS": "a SUSY W = 0 point at finite volumes",
+    "UNDETERMINED": "checks disagree"
+  },
+  "prediction": "W0_VACUUM_EXCLUDED_IN_FRAMEWORK. If SL(2,Z) on T0 is not a symmetry of the compact model, C is not fixed and a tuned double zero of e_k + C stays an open door.",
+  "assumptions": ["[A] SL(2,Z) acting on T0 is a symmetry of the compact model (U-duality of the fixed T3)", "[A] tau_YM = T0 with unit normalisation", "[A] N=1 SUGRA, diagonal slice, doc 130 triangle masses", "[A] any SUGRA normalisation factor h(T0) is holomorphic and nowhere zero"],
+  "compute": "free, local"
+}
