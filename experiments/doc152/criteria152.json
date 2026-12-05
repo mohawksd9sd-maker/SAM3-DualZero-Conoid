@@ -1,0 +1,32 @@
+{
+ "doc": "152",
+ "title": "Doc 128 open door 3: the hidden (second) brane B in a different volume class",
+ "originator": "Shawn Dykes",
+ "source": "doc 128 open door 3 ('non-parallel second brane, B in a different minimal-volume class: the strip becomes a rigid disk/triangle; would need a new W term'); doc 128 B2 found 216 oriented calibrated wrapping triples of minimal volume",
+ "framework_F": "doc 128's T^6/(Z3 x Omega R) hexagonal orientifold (BGK), zero background flux, factorizable D6-branes with wrappings |n|,|m| <= 3, A in pi_0 (doc 128), doc 128's Kahler potential and B6 SUGRA retest machinery",
+ "questions": {
+  "Q1": "Which calibrated classes pi_B, other than pi_0 and its Z3 images, can carry the hidden brane B consistently with the RR tadpole (A orbit + B orbit + orientifold images = 4 O6)? Also: can B be a stack (N_B >= 2) or two different branes?",
+  "Q2": "For each allowed B: intersection numbers I(A, B), I(A, B'), I(A, theta B) etc.; is A parallel to B in any torus (then the doc 128 strip survives); do rigid triangles A-B-X exist, and does any rigid disk/triangle give a W term depending on A's position Phi_A without charged-matter vevs?",
+  "Q3": "Hidden gauge group: with B in a different class, is any hidden group asymptotically free (gaugino condensation backup)?",
+  "Q4": "Only if Q2 or Q3 gives a Phi_A-dependent W term at zero matter vevs: re-test special cross-ratios (-1, 2, 1/2) in SUGRA with doc 128's machinery. Otherwise record 'no new term, nothing to retest'."
+ },
+ "methods_two_ways": {
+  "Q1": "way 1 exact integer homology (8-component classes, Z3 and Omega R as integer matrices, reusing doc 128 B1); way 2 calibration-volume budget (the calibrated volume is linear in the class, so the tadpole fixes the total volume) plus an angle check",
+  "Q2": "way 1 integer intersection numbers (product of 2D determinants); way 2 geometric: angles between the branes per torus and the triangle-area / rigidity computation from explicit line intersection points",
+  "Q3": "way 1 rank budget from Q1; way 2 one-loop beta coefficient b = 3 T(adj) - sum T(R) with the intersection matter of Q2"
+ },
+ "controls": {
+  "C1": "B in pi_0 itself must reproduce doc 128 B2 (tadpole saturated, parallel to A in torus 1, strip family dimension 2)",
+  "C2": "a non-calibrated class must be rejected by the phase test",
+  "C3": "intersection number of a brane with itself is 0 and with its parallel copy is 0; I(pi_0, theta pi_0) must equal doc 128's |I| = 3 bookkeeping (sign per convention)"
+ },
+ "pass_rules": {
+  "P1": "controls pass, else UNDETERMINED",
+  "P2": "ways 1 and 2 agree for every candidate class in Q1 and every pair in Q2",
+  "P3": "a 'new W term' counts only if it is rigid (isolated, no extra zero modes beyond the Harvey-Moore count used in doc 128) and depends on Phi_A at zero charged-matter vevs"
+ },
+ "verdict_labels": ["NEW_TERM_FOUND_WITHIN_F (then Q4 result)", "NOT_FOUND_WITHIN_F", "UNDETERMINED"],
+ "assumptions": ["[R] BGK orientifold and tadpole (doc 128)", "[A] zero background flux (fluxes are doc 129's framework)", "[A] factorizable branes with |n|,|m| <= 3", "[A] worldsheet-instanton couplings between intersecting branes need charged fields at the corners (standard intersecting-brane Yukawa structure) [R: Cremades-Ibanez-Marchesano hep-th/0302105]"],
+ "wording_rule": "negatives are 'not found within F'; the doc 125 fourth point stays parked; not significant unless it is",
+ "compute": "free, local, seconds"
+}
