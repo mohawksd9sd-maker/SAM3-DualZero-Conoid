@@ -1,0 +1,19 @@
+{
+  "doc": "124 (addendum, usage limit lifted)",
+  "title": "Probe-level solve of the two-brane core: L1 special Lagrangian in the EXACT one-brane structure of L0",
+  "originator": "Shawn Dykes (t1409u)",
+  "committed_before_any_probe_code": true,
+  "honesty_note": "The reduction below was worked out by hand before this file was written; the code checks it. This addendum does not change the pre-registered E1 test (the fully backreacted CS-ALC core), which stays as defined in criteria124.json.",
+  "setup": "[A] Probe approximation: L0 = R^3 is the source, carrying the exact one-brane structure (omega0 = sum dy^dx, Omega_V = wedge_a (V^-1/4 dy_a + i V^1/4 dx_a), V = 1 + kappa/rho, kappa = eps*q = eps/2). L1 is a probe: Lagrangian for omega0 and special Lagrangian for Omega_V, exact to all orders in the source field but first order in its own charge. SO(3)-invariant ansatz (Harvey-Lawson): L = {gamma(s) u : u in S^2}, gamma = a + i b, rho = |b|.",
+  "tests": {
+    "P0": "omega0 restricted to the ansatz vanishes identically (Lagrangian automatically).",
+    "P1": "Omega_V restricted to the ansatz is A B^2 (ds ^ area) with A = V^-1/4 b' + i V^1/4 a', B = V^-1/4 b + i V^1/4 a, so SL means Re(A B^2) = 0, which has the exact first integral a^2 b = G(b) + C, G(b) = int_0^b beta^2/V(beta) d beta. Check symbolically and by direct ODE integration (agreement 1e-8).",
+    "P2": "With C = 0 the probe exists for all b > 0, passes through the crossing, and is asymptotic to the pi/3 ray. Its far field is the ray shifted by a constant normal offset that matches doc 122's kink 3 kappa/8 = 3 eps/16 to 1e-6, and at O(kappa) the offset is constant for every b (the doc 122 kink).",
+    "P3": "Near the crossing (rho << kappa) the kink is resolved: record the tangent direction and the regularity class."
+  },
+  "outcomes": {
+    "PROBE_EXISTS": "P0-P3 pass: a regular probe-level core exists and reproduces 3 eps/16. This partly upgrades doc 122; the fully backreacted E1 remains open.",
+    "PROBE_FAILS": "No regular C = 0 solution, or the offset differs from 3 eps/16: doc 122 is in tension."
+  },
+  "prediction": "PROBE_EXISTS; tangent at the crossing is the perpendicular direction theta = pi/2, with a ~ b^(3/2)/(2 sqrt kappa) (C^1 but not C^2)."
+}
