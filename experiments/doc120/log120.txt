@@ -1,0 +1,52 @@
+== doc 120: analytic KL-style count (criteria120.json pre-registered) ==
+
+-- A. critical rates --
+C(SU(3)/T^2), AC end: coclosed 2-form modes with mu <= 12 (rates lam+- = (-7 +- sqrt(1+4mu))/2):
+   {'rep': 'trivial', 'mu': 0.0, 'mult': 2, 'gamma_mult': 2, 'real_dim': 2, 'U1_dim': 2, 'SO2U1_dim': 2, 'disp_dim': 0, 'lam_plus': -3.0, 'lam_minus': -4.0}
+   {'rep': 'trivial', 'mu': 12.0, 'mult': 1, 'gamma_mult': 0, 'real_dim': 1, 'U1_dim': 1, 'SO2U1_dim': 1, 'disp_dim': 0, 'lam_plus': 0.0, 'lam_minus': -7.0}
+   {'rep': '(1,1)', 'mu': 10.455996, 'mult': 2, 'gamma_mult': 0, 'real_dim': 16, 'U1_dim': 8, 'SO2U1_dim': 4, 'disp_dim': 6, 'lam_plus': -0.227998, 'lam_minus': -6.772002}
+   {'rep': '(1,1)', 'mu': 12.0, 'mult': 1, 'gamma_mult': 1, 'real_dim': 8, 'U1_dim': 4, 'SO2U1_dim': 2, 'disp_dim': 3, 'lam_plus': 0.0, 'lam_minus': -7.0}
+C(CP^3), CS ends:
+   {'rep': 'trivial', 'mu': 0.0, 'mult': 1, 'gamma_mult': 1, 'real_dim': 1, 'U1_dim': 1, 'SO2U1_dim': 1, 'disp_dim': None, 'lam_plus': -3.0, 'lam_minus': -4.0}
+   {'rep': 'trivial', 'mu': 12.0, 'mult': 1, 'gamma_mult': 0, 'real_dim': 1, 'U1_dim': 1, 'SO2U1_dim': 1, 'disp_dim': None, 'lam_plus': 0.0, 'lam_minus': -7.0}
+   {'rep': '(0,1)', 'mu': 7.450166, 'mult': 1, 'gamma_mult': 0, 'real_dim': 5, 'U1_dim': 3, 'SO2U1_dim': 1, 'disp_dim': None, 'lam_plus': -0.725083, 'lam_minus': -6.274917}
+   {'rep': '(2,0)', 'mu': 10.455996, 'mult': 1, 'gamma_mult': 0, 'real_dim': 10, 'U1_dim': 4, 'SO2U1_dim': 2, 'disp_dim': None, 'lam_plus': -0.227998, 'lam_minus': -6.772002}
+CP^3 good (no gamma modes for lam in (-3,0]): True;  Killing fields of CP^3 (full, U(1)-commuting, torus-commuting): {'full': 10, 'U1': 4, 'SO2U1': 2}
+AC crossings in (-7+eps,-4): {'U1': 8, 'SO2U1': 4, 'real': 16, 'disp': 6};  rate -4 (harmonic 2-forms of F3): 2 (SU(3)-invariant, spin 0)
+
+-- B. real structure of the rate -7 displacement sector --
+   {'rep': '(1,1)', 'dimV': 8, 'intertwiner_found': 1, 'J_squared_phase': [1.0, 0.0], 'real_type': True, 'displacement_complex_dim': 3, 'J_preserves_sector': True, 'displacement_real_dim': 3}
+
+-- C. topology of M (IIA model) --
+   {'intersection_signs': {'ab': -1, 'bc': -1, 'ca': -1}, 'e_cup_matrix': [[-1, -1, 0], [0, -1, -1], [-1, 0, -1]], 'e_cup_rank': 3, 'det_e_cup': -2, 'det_formula': -2, 'b_Y': {0: 1, 1: 0, 2: 3, 3: 0, 4: 3, 5: 0, 6: 0}, 'b_A': {0: 1, 1: 0, 2: 2, 3: 0, 4: 0, 5: 3, 6: 0}, 'b2_M': 2, 'b3_M': 0, 'b4_M_upper': 3, 'T0_upper': 2, 'T0_expected': 0, 'CP3_local_check': {'b3_A': 1, 'b4_A': 0}, 'euler_M_from_fixed_set': 9}
+
+-- D. count (geometric moduli minus constraints minus required) --
+ U1 (required 3):
+   {'T0': 0, 'im_Upsilon4': 0, 'AC_rate': '-7+eps', 'crossings': 8, 'required': 3, 'excess': -11}
+   {'T0': 0, 'im_Upsilon4': 0, 'AC_rate': '(-6.772,-4)', 'crossings': 0, 'required': 3, 'excess': -3}
+   {'T0': 0, 'im_Upsilon4': 0, 'AC_rate': '(-4,-3)', 'crossings': 0, 'required': 3, 'excess': -3}
+   {'T0': 0, 'im_Upsilon4': 2, 'AC_rate': '-7+eps', 'crossings': 10, 'required': 3, 'excess': -13}
+   {'T0': 0, 'im_Upsilon4': 2, 'AC_rate': '(-6.772,-4)', 'crossings': 2, 'required': 3, 'excess': -5}
+   {'T0': 0, 'im_Upsilon4': 2, 'AC_rate': '(-4,-3)', 'crossings': 0, 'required': 3, 'excess': -3}
+   {'T0': 2, 'im_Upsilon4': 0, 'AC_rate': '-7+eps', 'crossings': 8, 'required': 3, 'excess': -9}
+   {'T0': 2, 'im_Upsilon4': 0, 'AC_rate': '(-6.772,-4)', 'crossings': 0, 'required': 3, 'excess': -1}
+   {'T0': 2, 'im_Upsilon4': 0, 'AC_rate': '(-4,-3)', 'crossings': 0, 'required': 3, 'excess': -1}
+   {'T0': 2, 'im_Upsilon4': 2, 'AC_rate': '-7+eps', 'crossings': 10, 'required': 3, 'excess': -11}
+   {'T0': 2, 'im_Upsilon4': 2, 'AC_rate': '(-6.772,-4)', 'crossings': 2, 'required': 3, 'excess': -3}
+   {'T0': 2, 'im_Upsilon4': 2, 'AC_rate': '(-4,-3)', 'crossings': 0, 'required': 3, 'excess': -1}
+ SO2U1 (required 1):
+   {'T0': 0, 'im_Upsilon4': 0, 'AC_rate': '-7+eps', 'crossings': 4, 'required': 1, 'excess': -5}
+   {'T0': 0, 'im_Upsilon4': 0, 'AC_rate': '(-6.772,-4)', 'crossings': 0, 'required': 1, 'excess': -1}
+   {'T0': 0, 'im_Upsilon4': 0, 'AC_rate': '(-4,-3)', 'crossings': 0, 'required': 1, 'excess': -1}
+   {'T0': 0, 'im_Upsilon4': 2, 'AC_rate': '-7+eps', 'crossings': 6, 'required': 1, 'excess': -7}
+   {'T0': 0, 'im_Upsilon4': 2, 'AC_rate': '(-6.772,-4)', 'crossings': 2, 'required': 1, 'excess': -3}
+   {'T0': 0, 'im_Upsilon4': 2, 'AC_rate': '(-4,-3)', 'crossings': 0, 'required': 1, 'excess': -1}
+   {'T0': 2, 'im_Upsilon4': 0, 'AC_rate': '-7+eps', 'crossings': 4, 'required': 1, 'excess': -3}
+   {'T0': 2, 'im_Upsilon4': 0, 'AC_rate': '(-6.772,-4)', 'crossings': 0, 'required': 1, 'excess': 1}
+   {'T0': 2, 'im_Upsilon4': 0, 'AC_rate': '(-4,-3)', 'crossings': 0, 'required': 1, 'excess': 1}
+   {'T0': 2, 'im_Upsilon4': 2, 'AC_rate': '-7+eps', 'crossings': 6, 'required': 1, 'excess': -5}
+   {'T0': 2, 'im_Upsilon4': 2, 'AC_rate': '(-6.772,-4)', 'crossings': 2, 'required': 1, 'excess': -1}
+   {'T0': 2, 'im_Upsilon4': 2, 'AC_rate': '(-4,-3)', 'crossings': 0, 'required': 1, 'excess': 1}
+best-case excess at rate -7+eps: {'U1': -9, 'SO2U1': -3};  U(1) best case over all rates: -1
+
+== verdict: {"P1": false, "P2": true, "within_KL_framework": "NEGATIVE", "strict_preregistered": "INCONCLUSIVE", "reason": "every best-case excess is negative (U(1): -9, SO(2)xU(1): -3 at rate -7+eps; U(1) negative at every rate: -1) ; the unpinned topological and Upsilon^4 terms cannot flip it, but the count rests on the mixed CS/AC extension of KL and on the IIA topological model, which the pre-registration lists as unproven ingredients", "cost_estimate": "not produced (verdict is not POSITIVE)", "significant": false}

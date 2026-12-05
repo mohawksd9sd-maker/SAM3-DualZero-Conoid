@@ -1,0 +1,506 @@
+{
+ "criteria": {
+  "doc": 120,
+  "title": "Pre-registered criteria for the analytic (Karigiannis-Lotay style) count, fixed BEFORE any doc 120 computation",
+  "question": "Can a circle-invariant torsion-free G2 conifold exist that is asymptotically conical to C(SU(3)/T^2) at rate -7+eps (leading displacement term at rate -7) and has three conical singularities modelled on C(CP^3), starting from the hexagonal (3,3,-3) toy's symmetric triple point with one stack displaced?",
+  "definitions": {
+   "required_dimension": "a displaced solution automatically comes in a family of dimension 3 = 1 (dilation, KL Remark 5.37) + 2 (rotating the displacement direction by the residual SO(3) of the asymptotic cone, which the solution breaks to SO(2)); in the SO(2)xU(1)-equivariant count the required dimension is 1 (dilation only)",
+   "vdim": "virtual dimension = (deformation dimension) - (obstruction dimension) from the KL index-change bookkeeping: base count at AC rate in (-4,-3) with good CS points, minus the critical rates crossed at the AC end down to -7+eps; computed U(1)-equivariantly (circle-invariant family) and SO(2)xU(1)-equivariantly"
+  },
+  "POSITIVE_requires_all": [
+   "P1: vdim - required_dimension >= 0 in BOTH the U(1) and the SO(2)xU(1) equivariant counts, using only computed or proven inputs (no unproven mixed CS/AC term and no framing term whose geometric meaning is unproven)",
+   "P2: the rate -7 displacement sector (U(1)-charge 0, spin 1 of the residual SU(2)) has real dimension exactly 3 (a real spin-1 representation, matching the 3 displacement directions)"
+  ],
+  "NEGATIVE_if": "vdim - required_dimension < 0 in the U(1) or SO(2)xU(1) count with ALL inputs computed or proven (no unproven term able to change the sign); meaning a solution would have to be obstructed (non-generic), not that it is impossible",
+  "INCONCLUSIVE_if": "the sign of vdim - required_dimension depends on any unproven ingredient (mixed CS/AC analogue of KL, topology inputs resting on stated assumptions, or the geometric status of framing terms)",
+  "cost_estimate_rule": "a fresh cost estimate for a paid 5D or neural step is produced only if the verdict is POSITIVE",
+  "significance_rule": "significant only if POSITIVE with all inputs proven"
+ },
+ "A": {
+  "F3_rows": [
+   {
+    "rep": "trivial",
+    "mu": 0.0,
+    "mult": 2,
+    "gamma_mult": 2,
+    "real_dim": 2,
+    "U1_dim": 2,
+    "SO2U1_dim": 2,
+    "disp_dim": 0,
+    "lam_plus": -3.0,
+    "lam_minus": -4.0
+   },
+   {
+    "rep": "trivial",
+    "mu": 12.0,
+    "mult": 1,
+    "gamma_mult": 0,
+    "real_dim": 1,
+    "U1_dim": 1,
+    "SO2U1_dim": 1,
+    "disp_dim": 0,
+    "lam_plus": 0.0,
+    "lam_minus": -7.0
+   },
+   {
+    "rep": "(1,1)",
+    "mu": 10.455996,
+    "mult": 2,
+    "gamma_mult": 0,
+    "real_dim": 16,
+    "U1_dim": 8,
+    "SO2U1_dim": 4,
+    "disp_dim": 6,
+    "lam_plus": -0.227998,
+    "lam_minus": -6.772002
+   },
+   {
+    "rep": "(1,1)",
+    "mu": 12.0,
+    "mult": 1,
+    "gamma_mult": 1,
+    "real_dim": 8,
+    "U1_dim": 4,
+    "SO2U1_dim": 2,
+    "disp_dim": 3,
+    "lam_plus": 0.0,
+    "lam_minus": -7.0
+   }
+  ],
+  "CP3_rows": [
+   {
+    "rep": "trivial",
+    "mu": 0.0,
+    "mult": 1,
+    "gamma_mult": 1,
+    "real_dim": 1,
+    "U1_dim": 1,
+    "SO2U1_dim": 1,
+    "disp_dim": null,
+    "lam_plus": -3.0,
+    "lam_minus": -4.0
+   },
+   {
+    "rep": "trivial",
+    "mu": 12.0,
+    "mult": 1,
+    "gamma_mult": 0,
+    "real_dim": 1,
+    "U1_dim": 1,
+    "SO2U1_dim": 1,
+    "disp_dim": null,
+    "lam_plus": 0.0,
+    "lam_minus": -7.0
+   },
+   {
+    "rep": "(0,1)",
+    "mu": 7.450166,
+    "mult": 1,
+    "gamma_mult": 0,
+    "real_dim": 5,
+    "U1_dim": 3,
+    "SO2U1_dim": 1,
+    "disp_dim": null,
+    "lam_plus": -0.725083,
+    "lam_minus": -6.274917
+   },
+   {
+    "rep": "(2,0)",
+    "mu": 10.455996,
+    "mult": 1,
+    "gamma_mult": 0,
+    "real_dim": 10,
+    "U1_dim": 4,
+    "SO2U1_dim": 2,
+    "disp_dim": null,
+    "lam_plus": -0.227998,
+    "lam_minus": -6.772002
+   }
+  ],
+  "kill_CP3": {
+   "full": 10,
+   "U1": 4,
+   "SO2U1": 2
+  },
+  "AC_open_crossings": [
+   {
+    "rep": "(1,1)",
+    "mu": 10.455996,
+    "mult": 2,
+    "gamma_mult": 0,
+    "real_dim": 16,
+    "U1_dim": 8,
+    "SO2U1_dim": 4,
+    "disp_dim": 6,
+    "lam_plus": -0.227998,
+    "lam_minus": -6.772002
+   }
+  ],
+  "AC_minus4": [
+   {
+    "rep": "trivial",
+    "mu": 0.0,
+    "mult": 2,
+    "gamma_mult": 2,
+    "real_dim": 2,
+    "U1_dim": 2,
+    "SO2U1_dim": 2,
+    "disp_dim": 0,
+    "lam_plus": -3.0,
+    "lam_minus": -4.0
+   }
+  ],
+  "displacement_sector_rate_minus7": [
+   {
+    "rep": "(1,1)",
+    "mu": 12.0,
+    "mult": 1,
+    "gamma_mult": 1,
+    "real_dim": 8,
+    "U1_dim": 4,
+    "SO2U1_dim": 2,
+    "disp_dim": 3,
+    "lam_plus": 0.0,
+    "lam_minus": -7.0
+   }
+  ],
+  "CP3_window": [
+   {
+    "rep": "trivial",
+    "mu": 12.0,
+    "mult": 1,
+    "gamma_mult": 0,
+    "real_dim": 1,
+    "U1_dim": 1,
+    "SO2U1_dim": 1,
+    "disp_dim": null,
+    "lam_plus": 0.0,
+    "lam_minus": -7.0
+   },
+   {
+    "rep": "(0,1)",
+    "mu": 7.450166,
+    "mult": 1,
+    "gamma_mult": 0,
+    "real_dim": 5,
+    "U1_dim": 3,
+    "SO2U1_dim": 1,
+    "disp_dim": null,
+    "lam_plus": -0.725083,
+    "lam_minus": -6.274917
+   },
+   {
+    "rep": "(2,0)",
+    "mu": 10.455996,
+    "mult": 1,
+    "gamma_mult": 0,
+    "real_dim": 10,
+    "U1_dim": 4,
+    "SO2U1_dim": 2,
+    "disp_dim": null,
+    "lam_plus": -0.227998,
+    "lam_minus": -6.772002
+   }
+  ],
+  "CP3_good": true,
+  "C_AC": {
+   "U1": 8,
+   "SO2U1": 4,
+   "real": 16,
+   "disp": 6
+  },
+  "b2_F3_modes": 2
+ },
+ "B": {
+  "rep": "(1,1)",
+  "dimV": 8,
+  "intertwiner_found": 1,
+  "J_squared_phase": [
+   1.0,
+   0.0
+  ],
+  "real_type": true,
+  "displacement_complex_dim": 3,
+  "J_preserves_sector": true,
+  "displacement_real_dim": 3
+ },
+ "C": {
+  "intersection_signs": {
+   "ab": -1,
+   "bc": -1,
+   "ca": -1
+  },
+  "e_cup_matrix": [
+   [
+    -1,
+    -1,
+    0
+   ],
+   [
+    0,
+    -1,
+    -1
+   ],
+   [
+    -1,
+    0,
+    -1
+   ]
+  ],
+  "e_cup_rank": 3,
+  "det_e_cup": -2,
+  "det_formula": -2,
+  "b_Y": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0,
+   "4": 3,
+   "5": 0,
+   "6": 0
+  },
+  "b_A": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 0,
+   "4": 0,
+   "5": 3,
+   "6": 0
+  },
+  "b2_M": 2,
+  "b3_M": 0,
+  "b4_M_upper": 3,
+  "T0_upper": 2,
+  "T0_expected": 0,
+  "CP3_local_check": {
+   "b3_A": 1,
+   "b4_A": 0
+  },
+  "euler_M_from_fixed_set": 9
+ },
+ "D": {
+  "rates_minus3_to_0_extra": 0,
+  "required": {
+   "U1": 3,
+   "SO2U1": 1
+  },
+  "framing_per_point": {
+   "full": 10,
+   "U1": 4,
+   "SO2U1": 2
+  },
+  "table": {
+   "U1": [
+    {
+     "T0": 0,
+     "im_Upsilon4": 0,
+     "AC_rate": "-7+eps",
+     "crossings": 8,
+     "required": 3,
+     "excess": -11
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 0,
+     "AC_rate": "(-6.772,-4)",
+     "crossings": 0,
+     "required": 3,
+     "excess": -3
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 0,
+     "AC_rate": "(-4,-3)",
+     "crossings": 0,
+     "required": 3,
+     "excess": -3
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 2,
+     "AC_rate": "-7+eps",
+     "crossings": 10,
+     "required": 3,
+     "excess": -13
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 2,
+     "AC_rate": "(-6.772,-4)",
+     "crossings": 2,
+     "required": 3,
+     "excess": -5
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 2,
+     "AC_rate": "(-4,-3)",
+     "crossings": 0,
+     "required": 3,
+     "excess": -3
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 0,
+     "AC_rate": "-7+eps",
+     "crossings": 8,
+     "required": 3,
+     "excess": -9
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 0,
+     "AC_rate": "(-6.772,-4)",
+     "crossings": 0,
+     "required": 3,
+     "excess": -1
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 0,
+     "AC_rate": "(-4,-3)",
+     "crossings": 0,
+     "required": 3,
+     "excess": -1
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 2,
+     "AC_rate": "-7+eps",
+     "crossings": 10,
+     "required": 3,
+     "excess": -11
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 2,
+     "AC_rate": "(-6.772,-4)",
+     "crossings": 2,
+     "required": 3,
+     "excess": -3
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 2,
+     "AC_rate": "(-4,-3)",
+     "crossings": 0,
+     "required": 3,
+     "excess": -1
+    }
+   ],
+   "SO2U1": [
+    {
+     "T0": 0,
+     "im_Upsilon4": 0,
+     "AC_rate": "-7+eps",
+     "crossings": 4,
+     "required": 1,
+     "excess": -5
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 0,
+     "AC_rate": "(-6.772,-4)",
+     "crossings": 0,
+     "required": 1,
+     "excess": -1
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 0,
+     "AC_rate": "(-4,-3)",
+     "crossings": 0,
+     "required": 1,
+     "excess": -1
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 2,
+     "AC_rate": "-7+eps",
+     "crossings": 6,
+     "required": 1,
+     "excess": -7
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 2,
+     "AC_rate": "(-6.772,-4)",
+     "crossings": 2,
+     "required": 1,
+     "excess": -3
+    },
+    {
+     "T0": 0,
+     "im_Upsilon4": 2,
+     "AC_rate": "(-4,-3)",
+     "crossings": 0,
+     "required": 1,
+     "excess": -1
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 0,
+     "AC_rate": "-7+eps",
+     "crossings": 4,
+     "required": 1,
+     "excess": -3
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 0,
+     "AC_rate": "(-6.772,-4)",
+     "crossings": 0,
+     "required": 1,
+     "excess": 1
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 0,
+     "AC_rate": "(-4,-3)",
+     "crossings": 0,
+     "required": 1,
+     "excess": 1
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 2,
+     "AC_rate": "-7+eps",
+     "crossings": 6,
+     "required": 1,
+     "excess": -5
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 2,
+     "AC_rate": "(-6.772,-4)",
+     "crossings": 2,
+     "required": 1,
+     "excess": -1
+    },
+    {
+     "T0": 2,
+     "im_Upsilon4": 2,
+     "AC_rate": "(-4,-3)",
+     "crossings": 0,
+     "required": 1,
+     "excess": 1
+    }
+   ]
+  },
+  "best_case_excess_at_minus7": {
+   "U1": -9,
+   "SO2U1": -3
+  },
+  "best_case_excess_U1_any_rate": -1
+ },
+ "verdict": {
+  "P1": false,
+  "P2": true,
+  "within_KL_framework": "NEGATIVE",
+  "strict_preregistered": "INCONCLUSIVE",
+  "reason": "every best-case excess is negative (U(1): -9, SO(2)xU(1): -3 at rate -7+eps; U(1) negative at every rate: -1) ; the unpinned topological and Upsilon^4 terms cannot flip it, but the count rests on the mixed CS/AC extension of KL and on the IIA topological model, which the pre-registration lists as unproven ingredients",
+  "cost_estimate": "not produced (verdict is not POSITIVE)",
+  "significant": false
+ }
+}
