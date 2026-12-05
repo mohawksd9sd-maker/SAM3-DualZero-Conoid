@@ -1,0 +1,204 @@
+{
+ "B1": {
+  "stack_angles_mod180": [
+   [
+    30.0,
+    0.0,
+    0.0
+   ],
+   [
+    90.0,
+    60.0,
+    60.0
+   ],
+   [
+    150.0,
+    120.0,
+    120.0
+   ]
+  ],
+  "theta_maps_stacks": [
+   2,
+   0,
+   1
+  ],
+  "R_maps_stacks": [
+   0,
+   2,
+   1
+  ],
+  "O6_planes": [
+   {
+    "dirs": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "angles": [
+     30.0,
+     0.0,
+     0.0
+    ],
+    "stack": 0
+   },
+   {
+    "dirs": [
+     [
+      2,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "angles": [
+     150.0,
+     120.0,
+     120.0
+    ],
+    "stack": 2
+   },
+   {
+    "dirs": [
+     [
+      -1,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "angles": [
+     90.0,
+     60.0,
+     60.0
+    ],
+    "stack": 1
+   }
+  ],
+  "fixed_components_per_torus": [
+   1,
+   1,
+   1
+  ],
+  "classes": [
+   [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    -2
+   ],
+   [
+    -2,
+    2,
+    2,
+    -2,
+    1,
+    -1,
+    -1,
+    1
+   ]
+  ],
+  "pass_": true
+ },
+ "B2": {
+  "vol_pi0": 1.7320508075688772,
+  "min_susy_volume": 1.732050807568877,
+  "n_min_volume_classes": 216,
+  "max_dynamical_D6_per_orbit": 2.0000000000000004,
+  "tadpole_two_branes": true,
+  "reading": "the tadpole is saturated by exactly two dynamical D6 of minimal volume (ours, A, and one more, B); BGK: M = 4 with images",
+  "pass_": true
+ },
+ "B4": {
+  "annulus_family_real_dim": 2,
+  "b1_of_S1xS2": 1,
+  "harvey_moore": "contributes to W only if rigid with b1 = 0 (2 fermion zero modes); b1 = 1 adds harmonic 1-form zero modes",
+  "pass_": true,
+  "reading": "strip instanton does not contribute to W (not found by zero-mode counting, two ways)"
+ },
+ "B5": {
+  "beta_coefficients": {
+   "SO(4), 3 symmetric chirals": -12,
+   "SO(4), 3 antisymmetric(=adj) chirals": 0,
+   "U(2)->SU(2), 3 adjoint chirals": 0
+  },
+  "extra_intersection_multiplets": 3,
+  "pass_": true,
+  "reading": "no asymptotically free hidden group: gaugino condensation not found (rank budget + beta function)"
+ },
+ "B6": {
+  "algebraic": {
+   "K_S": -2.4464831805515175,
+   "dW_dphiB_never_zero": true
+  },
+  "susy_solutions": [],
+  "V_along_S": {
+   "0.5": 5959.211171086032,
+   "1": 159.5717813848467,
+   "2": 8.49499804473126,
+   "4": 0.6382287391490491,
+   "8": 0.05924240979988345,
+   "16": 0.0062724700726451916
+  },
+  "runaway_in_S": true,
+  "fixed_S_critical_points": [],
+  "special_cross_ratio_hits": [],
+  "pass_": true
+ },
+ "B3": {
+  "closed_weight_IIA": 7,
+  "closed_weight_M": 7.0,
+  "M_check": 6.999999999999998,
+  "open_metric": {
+   "Kyy_over_T1_over_S": [
+    0.5000003744370929,
+    0.5000002190058694,
+    0.5000007519129213,
+    0.5000003078237114
+   ],
+   "constant": true
+  },
+  "pass_": true
+ },
+ "verdict": {
+  "outcome": "NOT_FOUND",
+  "halfway_point_survives": false,
+  "doc125": "stays parked",
+  "significant": false,
+  "all_checks_pass": true
+ }
+}

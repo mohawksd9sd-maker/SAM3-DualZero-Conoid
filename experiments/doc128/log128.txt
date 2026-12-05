@@ -1,0 +1,8 @@
+doc 128 results (originator: Shawn Dykes)
+B1 Z3 maps stacks [2, 0, 1] (0->2->1), Omega R maps [0, 2, 1] (fixes L0, swaps L1/L2), O6 planes along stacks [0, 2, 1], fixed comps [1, 1, 1]: True
+B2 tadpole with A + B (+images): True; min SUSY volume 1.732051 = Vol(pi0) 1.732051; max dynamical D6 per orbit 2.000: True
+B3 closed weight IIA 7 vs M-theory 7.000000; open K_yy/(T1/S) [0.5, 0.5, 0.500001, 0.5]: True
+B4 annulus family dim 2, b1(S1xS2) = 1 -> no W contribution: True
+B5 beta coefficients {'SO(4), 3 symmetric chirals': -12, 'SO(4), 3 antisymmetric(=adj) chirals': 0, 'U(2)->SU(2), 3 adjoint chirals': 0} (all <= 0) -> no condensation: True
+B6 SUSY solutions found: 0; V along S ['5.959e+03', '1.596e+02', '8.495e+00', '6.382e-01', '5.924e-02', '6.272e-03'] (runaway: True); fixed-S critical points []; special cross-ratio hits []
+outcome NOT_FOUND; halfway point survives: False; doc 125 stays parked; all checks pass: True
