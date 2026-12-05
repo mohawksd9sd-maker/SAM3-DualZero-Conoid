@@ -49,6 +49,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 137 | E1 proper, the crossing with a finite circle at infinity. No ODE reduction: the most symmetry possible, U(1)×Sp(1), leaves a 3-variable PDE. As stated, E1 is outside the FHN ALC class, because the branes (where the circle collapses) run to infinity. The 1/R expansion about the Atiyah–Witten cone is set up: the finite circle is a rate-2 mode. Matching needs a U(1)×Sp(1)-invariant rate-2 G2 deformation of C(CP³); that is not decided here, and it is a free next step. Paid compute is not needed yet; only the final full solve is costed (about $20–150 per attempt), and nothing was started. | structure mapped, not decided; doc 125 stays parked |
 | 137b | The rate-2 deformation test for door one. On the Atiyah–Witten cone C(CP³), every rate-2 G2 deformation is pure gauge in every symmetry sector (checked two ways; the scan is provably complete). So doc 137's rate-2 matching condition, as stated, fails, but this does not rule E1 out. The allowed tip modes (invariant under U(2) and even under the brane swap) sit at rates 1, 2.18, 2.62 and 3 (complete below 3.40). That gives the tip boundary condition for any later solve: one free coefficient at rate 1. | no genuine rate 2; doc 137 corrected; doc 125 stays parked |
 | 137c | Second-order check of the rate-1 squashing mode at the crossing (doc 137b's lowest allowed tip mode). It is a true first-order torsion-free deformation (two ways), and a homogeneous rate-2 correction exists in all four sectors the quadratic source reaches, including the critical (2,2) sector. No logs are needed. Pure-gauge controls pass and random sources fail, so the test has teeth. The next possible obstruction is third order (rate 3, resonant with a genuine (2,2) mode), not yet checked. | survives second order; third order open; doc 125 stays parked |
+| 138 | Is anything dynamical selecting the T0 = T1 slice and the x = −1-on-Higgs identification? Five frameworks: flux, gluino condensate, racetrack, corrected K, uplift. No Kähler isometry fixes the slice (curvatures −1/2 vs −2, two ways). The potential pushes off it (normal-gradient share 0.53–0.82). x = −1 is critical only with doc 130's flux tuning. The vacuum census found no interior vacua in 240 starts (all runaway), so it had no data. One exploratory AdS point lies off the slice. Controls pass. | selection mechanism not found within frameworks FA–FE; census uninformative; doors open |
 
 ## What was ruled out
 
@@ -517,3 +518,25 @@ Some earlier lines on this page read as closed ("ruled out", "no", "coincidence"
 | Doc 137b: "doc 137's rate-2 condition fails" | No genuine rate-2 mode within the Karigiannis–Lotay linear framework on the Atiyah–Witten cone. E1 itself stays open, with allowed modes at other rates. | Non-homogeneous gauges; the global ALC solve. |
 
 Negatives on this page should be read in this sense throughout: **"not found within the stated framework"**, never "impossible".
+
+## Update, doc 138: is the coincidence slice selected by dynamics? (December 2026)
+
+**What was asked.** Doc 135 showed no selection within its framework; it did not prove a coincidence (see the wording audit above). Doc 138 asked whether anything dynamical picks the slice where the gauge-coupling torus and the brane torus have the same shape, or the identification that puts Dorey's Higgs vacuum on the brane half period.
+
+**What came out.**
+- **No symmetry does it.** The two directions have different curvature in moduli space, and the tested corrections never equalise them, so no symmetry has the slice as its fixed set. Checked two ways, and a symmetric control model passes.
+- **The potential does not do it.** In every framework (flux, gluino condensate, racetrack, corrected Kähler potential, uplift), most of the force at slice points points off the slice.
+- **x = −1 on the brane circle is special only with tuned flux** (doc 130's condition), not generically.
+- **The vacuum census had no data.** All 240 searches ran away to large volume, so this check could neither confirm nor rule out clustering on the slice. One exploratory vacuum found separately sits off the slice.
+
+**Verdict.** Selection mechanism **not found within the five tested frameworks**. Not significant. Not a proof of coincidence: U-dualities, a dedicated vacuum census, derived quantum corrections and non-geometric fluxes are untested.
+
+**Open doors after doc 138:**
+1. Door one (E1): third order at rate 3 (doc 137c).
+2. U-dualities exchanging the T0 and T1 cycles.
+3. A dedicated vacuum census (free, hours).
+4. Doc 139: a smooth resolved G2 (Joyce resolution or TCS).
+5. Doc 140: a metric or twistor norm on the three zeros.
+6. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
