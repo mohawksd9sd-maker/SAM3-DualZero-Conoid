@@ -1,0 +1,17 @@
+{
+  "doc": 156,
+  "kind": "add-only amendment to criteria156.json, committed before any doc 156 code was written or run",
+  "reason": "While working out the hand algebra for S3 (no code run yet) I found two mistakes in the S3 wording of criteria156.json. They are corrected here in the open rather than silently.",
+  "corrections": {
+    "c1_control_prediction_was_wrong": "criteria156 S3 said the faster candidate c = Q/(4 pi |t|^2) 'gives slope -1 (vanishing)' for the whole boundary term. That is wrong. X = c(t) V^{-1} eta does not decay in the transverse Taub-NUT direction (|V^{-1} eta| -> 1), because the potential of the L^2 form F cannot decay: oint lambda ^ F over the circle-at-infinity is a fixed nonzero number (q * ell) for every potential lambda of F. So the part of the sphere S_R far from the brane (r ~ R) contributes a non-vanishing term for ANY nonzero c. The pre-registered split below replaces the wrong prediction.",
+    "c2_split_into_tube_and_rest": "The question doc 122 Q4 asks about the tubes is the part of S_R with r < r_tube (r_tube = 2). S3 now reports B1 and B2 split into TUBE (r < 2) and REST (r >= 2), each way 1 (boundary quadrature) and, for the total, way 2 (Stokes volume integral). The 'rest' part is the generic bulk of the end, which is governed by the FHN window, not by the tubes.",
+    "c3_regularised_candidates": "To keep Stokes valid (no singularity at t = 0) the candidates use smooth cores: slow c_slow(s) = Q/(4 pi) (s^2 + 1)^(-1/2) (tail Q/(4 pi s), charge Q); fast control c_fast(s) = Q/(4 pi) (s^2 + 1)^(-1) (tail ~ s^-2)."
+  },
+  "revised_predictions": {
+    "P2_tube_part": "TUBE part of B1 and B2 -> 0 for both candidates: slope about -1 for c_slow, about -3 for c_fast (analytic: tube part = ell q Q^2 int_0^{r_tube} (r / s) V^{-1} (s^2 c^2 / (Q/4pi)^2) dr with s = sqrt(R^2 - r^2)). So the tube boundary terms vanish in the F-sector too, but more slowly than in the function sector (-7).",
+    "P2_rest_part": "REST part: for c_slow grows with slope +1 (B ~ Q^2 ell q R); for c_fast tends to a nonzero constant (slope 0, = ||F||^2 int c^2 d^3t). The total (way 2) equals tube + rest.",
+    "P2_channel_table": "Only the dt123 channel of phi contributes; the dt_a ^ omega_a channels vanish identically (F ^ omega_a = 0, anti-self-dual against self-dual).",
+    "P3_discriminating_control": "The scalar-sector candidate X = I_a d f (doc 151 f) must have both tube and rest parts decaying; so the test separates the F-sector (rest part does not vanish) from the scalar sectors (all vanish)."
+  },
+  "outcome_mapping": "Predicted outcome stays SLOW_SECTOR_FOUND_CONDITION_NEEDED, now read as: tube terms vanish in every tested sector (F-sector slower); in the F-sector the lemma's decay hypothesis on the bulk end fails for any nonzero tail charge and indeed for any F-component of dX, so Lemma 4.75 can only be applied to deformations whose dX has zero F-component on the end (extra condition). Not an obstruction to the +1."
+}
