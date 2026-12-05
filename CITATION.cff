@@ -8,3 +8,7 @@ abstract: "SAM-3 / Dual-Zero framework, originated by Shawn Dykes: geometric and
 repository-code: "https://github.com/mohawksd9sd-maker/SAM3-DualZero-Conoid"
 date-released: 2026-11-24
 type: software
+doi: 10.5281/zenodo.24868110
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24868110

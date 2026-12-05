@@ -14,6 +14,12 @@ SAM-3 / Dual-Zero framework originated by Shawn Dykes. Please cite this reposito
 
 ---
 
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24868110.svg)](https://doi.org/10.5281/zenodo.24868110)
+
+originator: Shawn Dykes.
+
 ## Start here (outsiders)
 
 1. **[`BOTTOM_LINE.md`](BOTTOM_LINE.md)** — short public statement of where the work stands
