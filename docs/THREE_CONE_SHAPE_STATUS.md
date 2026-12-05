@@ -60,6 +60,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 140 | Door four: Shawn's light-first (twistor) picture and an infinitesimal (hyperreal) reading, tested on the new cone results. Exact: the twistor norm Σ = −i·GEN (the Atiyah–Witten circle) puts the two brane links at Σ = ±1, antipodal on the light-ray spheres over one great S², with the junction Σ = 0 as each sphere's equator; spheres over the s = 0 circle lie entirely in the junction (two ways, ≤ 2e-14). But the rate-1 mode is only 2/7 a fiber-vs-base squash (rest: tilt 10/21, base reshaping 5/21; the rate-4 mode squashes more, 0.336), and its +2/−3/zero-at-s² = 3/5 profile is forced by the circle symmetry. Σ cannot fix the size of t (zooming), does not fix its sign (the sign is meaningful), and gives no fourth-point match. The hyperreal reading reproduces the forced log coefficient exactly (three ways, ≤ 1.3e-15) but, by transfer, predicts nothing new. | light-first: not found within framework (a, b); hyperreal: clean restatement (c); door four parked; doc 125 stays parked |
 | 145 | The three-brane analogue (doc 136 door 2): the Atiyah–Witten flag cone C(SU(3)/T²), three branes. Full mode list for rates in (−3, 4] (complete below 4.33). The one tip mode that keeps the circle's U(2) and all three-brane permutations is at rate (−7+√129)/2 ≈ 2.179 in (2,2); it survives orders 2, 3 and 4 with pure powers (no logs), two ways, plus a third route at order 2. The same code reproduces Foscolo's known obstruction (control). Also records that doc 115's "1.772 is gauge" mixed a function rate with a form rate (the gauge modes are at 0.772). Finite-circle version not run (paid; needs Shawn's approval). | computed two ways; not significant on its own |
 | 137f | Fifth-order (level 5) check of the rate-1 squashing mode with a log-carrying (polyhomogeneous) ansatz, pre-registered (cad8660) before any code. The level-5 source carries one power of log r (d_S = 1, measured two ways). All 12 reached sectors are solvable with J = d_S = 1, so no additional log power is needed (residuals ≤ 4.3e-12; mpmath way 2 agrees on every sector's minimal J, coefficient difference ≤ 4.4e-12). The only genuine rate-5 mode among the 21 reached irreps is the swap-odd U(2)-invariant one, which swap-even sources cannot reach. Controls pass: gauge modes (levels 2–5), random sources, log teeth (real level-4 resonance and a synthetic L¹ source), gauge shift. Outcome **SURVIVES_ORDER_5**: an obstruction was not found within the tested log-polynomial framework. Not significant on its own. | not constructed, not disproven |
+| 146 | All-levels argument for the rate-1 squashing mode, pre-registered (2dbd1c7) before any code. Proven: a Kronecker log lemma (any level is solvable with log degree ≤ d_S + m iff the source meets every polynomial compatibility condition) and source compatibility from d∘d = 0 and the G₂ identity (ι_Xφ)∧dψ = −(ι_Xψ)∧dφ (fitted constant −1, residual 1e-15). The remaining hypothesis H (no other compatibility conditions) holds numerically in all 21 built sectors at rates 1–12 with no grey call, which re-derives levels 2–5 with log degree ≤ floor(k/4). Outcome **PROVEN_CONDITIONAL_ON_H**: continuation to every order holds if H holds in the larger sectors reached from level 6 on, which is not proven within the tested approach. Side finding: doc 137b's rate-5 (6,0) 'genuine' mode is not a torsion-free mode (d(Θ′x) relative 8.0). In all 21 sectors the true roots obey (λ+3)(λ+4) = Casimir (integer roots only at 1 and 4). | not constructed, not disproven |
 
 ## What was ruled out
 
@@ -781,5 +782,33 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 1. Door one (E1): level 6 and beyond (each level needs its own log-power check), several tip modes together, and the global ALC solve (paid, $20–150 per attempt, not run).
 2. Everything listed after docs 140, 144 and 145 stays open; doc 139 stays reserved.
 3. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 146: does the expansion continue to every order? (December 2026)
+
+**What was asked.** Docs 137c–137f checked orders 2 to 5 one at a time. Can we show the local formal expansion of the rate-1 squashing mode continues to every order, allowing powers of log r? The claim, the routes and the pass rules were committed before any code (2dbd1c7).
+
+**What came out.**
+- **The core argument is proven.** At any order, the equations are finite linear systems in each symmetry sector.
+  - A standard linear-algebra fact (the Kronecker form of a matrix pencil) shows they can always be solved with log terms, as long as the right-hand side meets every consistency condition. It also gives the number of extra log powers needed.
+  - Two identities guarantee that the right-hand side meets the known conditions at every order: d∘d = 0, and a G₂ identity checked to 1e-15.
+- **One piece is not proven in general (H):** that these known conditions are all the conditions there are.
+  - H holds in all 21 symmetry sectors we have built, at every integer rate from 1 to 12, with no borderline calls. That covers every sector reached up to fifth order, so orders 2–5 are re-derived this way, with at most floor(k/4) log powers (0, 0, 1, 1, matching the data).
+  - From sixth order on, larger sectors appear that were not built (the box is shared with doc 145's heavy run).
+- **Verdict in plain words.** The expansion continues to every order *if* H holds in those larger sectors. It is not proven within the tested approach, and nothing found points the other way.
+- **Side finding.** Doc 137b's rate-5 mode in the (6,0) sector is not a real torsion-free mode: it fails the exact equations by a relative 8.0. This is the same kind of correction doc 143 made for two other doc 137b modes, and nothing in docs 137e/137f relied on it.
+  - In all 21 sectors the real resonant rates follow one formula, (λ+3)(λ+4) = Casimir. That gives integer resonances only at rate 1 (the mode itself) and rate 4 (doc 137e's log).
+  - If the formula holds beyond the 21 sectors (not verified), the next resonance would be at order 13.
+- **Disclosed.** One pre-registered data-consistency check disagreed at that (6,0) rate-5 point, and the disagreement is explained by the side finding. The root-formula scan was an extra, not pre-registered.
+- **Limits.** Conditional on H; a formal expansion only (no convergence); only the rate-1 mode switched on.
+
+**Verdict.** PROVEN_CONDITIONAL_ON_H: continuation to every order inside the log-polynomial ansatz is proven given H, and H is verified wherever tested. In general it is not proven within the tested approach. Not significant on its own.
+
+**Open doors after doc 146:**
+1. Prove H in general: through ellipticity of the linearised G₂ complex with analytic Fredholm theory, or by proving the root formula (λ+3)(λ+4) = Casimir for all sectors. Free.
+2. Build the p + q = 12 sectors when the box is free and test H plus the predicted order-13 resonance in (4,8). Free.
+3. Door one's global ALC solve (paid, $20–150 per attempt, only with approval); everything listed after docs 140, 144, 145 and 137f stays open; doc 139 stays reserved.
+4. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
