@@ -1,0 +1,22 @@
+{
+  "doc": 128,
+  "title": "Consistent toy: supergravity Kahler potential with brane-position coupling, tadpole cancellation, and whether the halfway point (or any special cross-ratio) survives; can the strip instanton contribute; gaugino-condensate backup",
+  "originator": "Shawn Dykes (t1409u; 'don't close doors prematurely')",
+  "committed_before_any_doc128_code": true,
+  "rules": "Criteria before code; every result two ways where possible; negatives worded 'not found by method X'; assumptions labelled; pull before every push.",
+  "plan": {
+    "B1_embedding": "[R: Blumenhagen-Gorlich-Kors hep-th/9912204, read this session] Use the Z3 x Omega R orientifold of T6 with hexagonal tori. Test (a) that the hexagonal triple is one D6 plus its two Z3 images, (b) that Omega R acts as the doc 123 mirror (fixes L0, swaps L1 and L2), and (c) that the O6 orbit lies along the three hexagonal directions. Two ways: angle bookkeeping vs integer homology (R and theta matrices on H1 of each T2).",
+    "B2_tadpole": "Tadpole: sum_a N_a (pi_a + pi_a') = 4 pi_O6 (BGK: (M - 4)^2 = 0, M counted with images). Determine which D6 content cancels it, in particular whether exactly one extra dynamical D6 parallel to ours (the doc 127 hidden brane B) is forced or allowed. Two ways: homology classes vs calibrated-volume budget.",
+    "B3_kahler": "Derive K. Closed part from the scaling weight (IIA: Kahler moduli weight 3 plus dilaton weight 4 = 7) vs M-theory (K = -3 log Vol7, Vol7 homogeneous of degree 7/3 in the 7 periods). Open part from D6 DBI kinetic-term scaling K_yy ~ Re T1/Re S vs the second derivative of the proposed K = -4 log[S + Sbar - k sum (Phi + Phibar)^2/(T1 + T1bar)] - sum log(T_i + T_ibar). Diagonal T_i only [A].",
+    "B4_strip_instanton": "Can the strip S1 x S2 (between A and B) contribute to W? Two ways: Harvey-Moore zero-mode criterion (b1 = 1 gives extra zero modes; hep-th/9907026, read this session) vs the dimension of the family of holomorphic annuli between A and B (numerical).",
+    "B5_condensate": "Backup: a hidden gauge group with gaugino condensation, allowed by the tadpole budget? Two ways: rank budget from B2 vs the one-loop beta coefficient b = 3 C(adj) - sum T(R) for the allowed groups with their adjoint deformation chirals.",
+    "B6_sugra_retest": "With the derived K and the doc 127 W (A5 kept as an assumption): (i) SUSY vacua D_i W = 0, algebraic vs numerical root scan; (ii) non-SUSY critical points of V in (y, T1) at fixed S, T2, T3, plus the S-direction scaling. Report whether a* = 2D (cross-ratio 1/2) or any special cross-ratio (-1, 2, 1/2, e^{+-i pi/3}) appears."
+  },
+  "outcomes": {
+    "SURVIVES": "the halfway point or another special cross-ratio is a genuine vacuum of the consistent toy, checked two ways (reopens doc 125)",
+    "NOT_FOUND": "none found by the methods used; report which ingredient failed",
+    "PARTIAL": "some steps not completed within budget"
+  },
+  "prediction": "B1 holds; the tadpole allows exactly two dynamical D6 in the O6 class (ours plus one parallel B, so the hidden brane is natural); the strip instanton does not contribute (b1 = 1, a 2-dimensional family of annuli); the condensate is not available (rank 2, b <= 0); no SUSY vacuum (D_S W = K_S W forces W = 0, which is overdetermined) and a runaway in S. NOT_FOUND; doc 125 stays parked.",
+  "significance_rule": "Significant only for SURVIVES."
+}
