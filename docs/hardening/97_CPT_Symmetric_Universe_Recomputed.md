@@ -70,3 +70,13 @@
 - The surviving numbers are untestable (M₁) or not decidable before the late 2030s (Σ = 0.0588, r = 0).
 - [U] Whether the n_s tension is already discussed in the literature was not checked.
 - Not significant for this project: the result is negative, and the model is Boyle–Finn–Turok's, not ours. **No paper or post.**
+
+---
+
+## Add-on (doc 148, 5 December 2026): was the n_s tension already discussed?
+
+**Not found in the sources searched.**
+- **What was searched.** The 19 papers INSPIRE lists as citing arXiv:2302.00344 (abstracts). Full texts of the five closest: Cline–Hell 2603.05683, Bateman–Turok 2607.00096, Boyle–Turok–Vaibhav 2509.09346, Valtin–Ganz–Domènech 2604.27568, Buoninfante et al. 2412.08696. The ACT DR6 extended-models paper 2503.14454. The reviews Kallosh–Linde 2505.13646 and McDonough–Ferreira 2512.05108. None of these discusses the 0.958 vs 2025-data tension.
+- **Their own comparison.** Boyle–Turok compared against Planck's 0.9587 ± 0.0056, with running treated as extra parameters, as noted in §4 above.
+- **Caveat.** McDonough–Ferreira report that n_s shifts upward when DESI BAO data are added, most of all for ACT, tied to the CMB–BAO tension. So the +4.8σ/+5.5σ pulls above lean on that combination; the CMB-only +3.5σ does not.
+- **Details and links:** doc 148 §D. This is a literature check, not a new calculation.

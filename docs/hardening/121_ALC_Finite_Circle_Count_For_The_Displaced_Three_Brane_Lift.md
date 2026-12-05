@@ -159,3 +159,13 @@ These use the doc 118 spectral engine, extended to μ ≤ 36. The relation μ = 
 This is an order-of-magnitude estimate with a factor of about 3 uncertainty, and it is conditional on the extension above.
 
 **Recommended free step first.** Solve the first adiabatic correction (order ℓ/|a|) on the box. It is a linear elliptic problem on flat R⁶ with explicit sources, and it tests for an obstruction at the first order beyond this count. Spend money only if that also comes out clean.
+
+---
+
+## Addendum (doc 148, add-only): the far-region assumption checked
+
+Doc 148 tested caveat 2 above.
+- **Literature:** no theorem covering circle actions whose fixed set reaches infinity was found in the sources searched. FHN17 defers even compact fixed sets to "a future paper".
+- **Rates:** the brane translations decay at rate −2 **away from** the branes, as found here. **Along** each brane they do not decay (rate 0); what remains after removing that brane's rigid shift decays at rate −3. So the window count above holds only in a two-weight (quasi-fibred-boundary-type) framework, which is not yet a theorem for G₂.
+- **Compact branes:** a compact-brane variant with net D6 charge does not reproduce the +1 within the tested framework.
+- **Status of this doc:** unchanged (POSITIVE-CONDITIONAL), with the assumption stated more precisely in doc 148 §5.

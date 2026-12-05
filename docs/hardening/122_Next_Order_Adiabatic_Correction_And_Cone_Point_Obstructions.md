@@ -92,3 +92,9 @@
 1. **The CS-ALC two-brane core.** This is the finite-coupling solution around each CP³ point, with the kink of §2 as its far field. It has SO(3)×U(1) symmetry, so it is a **3D** problem (C³/SO(3) is 3-dimensional). Its existence is open [U]. It is the best remaining free target.
 2. **Higher orders (ε²).** The bulk is unobstructed by §3. The local terms at the cores tie back to item 1.
 3. **The doc 121 ALC-end extension** is still unproven.
+
+---
+
+## Addendum (doc 148, add-only)
+
+Doc 148 checked the order-ε step inside the brane tubes. There the other branes' field decays at rate −1 and its gradient at rate −2, so the gluing error in each tube decays at rate −2 (checked two ways). The §4 integration-by-parts boundary terms on the brane tubes were **not** checked. The doc 121 extension is still unproven, and SURVIVES-CONDITIONAL is unchanged. See doc 148.
