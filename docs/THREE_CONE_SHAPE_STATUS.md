@@ -63,6 +63,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 146 | All-levels argument for the rate-1 squashing mode, pre-registered (2dbd1c7) before any code. Proven: a Kronecker log lemma (any level is solvable with log degree ≤ d_S + m iff the source meets every polynomial compatibility condition) and source compatibility from d∘d = 0 and the G₂ identity (ι_Xφ)∧dψ = −(ι_Xψ)∧dφ (fitted constant −1, residual 1e-15). The remaining hypothesis H (no other compatibility conditions) holds numerically in all 21 built sectors at rates 1–12 with no grey call, which re-derives levels 2–5 with log degree ≤ floor(k/4). Outcome **PROVEN_CONDITIONAL_ON_H**: continuation to every order holds if H holds in the larger sectors reached from level 6 on, which is not proven within the tested approach. Side finding: doc 137b's rate-5 (6,0) 'genuine' mode is not a torsion-free mode (d(Θ′x) relative 8.0). In all 21 sectors the true roots obey (λ+3)(λ+4) = Casimir (integer roots only at 1 and 4). | not constructed, not disproven |
 | 148 | The far-region assumption of docs 121–122 (doc 137 door 2), pre-registered (818e506) before any code. (a) No theorem covering circle actions whose fixed set (branes) reaches infinity was found in the sources searched; FHN17 defers even compact fixed sets to "a future paper", and FHN26's ALC ends are circle bundles. (b) Doc 121's brane translations decay at rate −2 off the branes (reproduced two ways), but along each brane they do not decay (rate 0); after removing that brane's rigid shift the rest decays at rate −3. The tube error decays at rate −2, and the collapse set is a fraction ~R⁻³ of each sphere. So the steps hold only in a two-weight (quasi-fibred-boundary-type) framework, which has no G₂ theorem yet. (c) Flat C³ has no compact special Lagrangian (two ways); compact branes move only by b₁ (McLean), and the known compact example has none, so the +1 is not reproduced within the tested framework. Goal 2: the doc 97 n_s tension was not found in the literature searched. | SHARPENED_CONDITIONAL: docs 121–122 unchanged; door parked; not significant |
 | 147 | Doc 134 open door 1: S-duality on T0 dropped, so Dorey's constant C is free (pre-registered, 820fb89). (a) With C one free number, a tuned double zero (W = 0 and ∂W/∂T0 = 0) needs a flat point of e_k: exactly one exists in the strip Im T0 ∈ [0.25, 6], up to shift and mirror, at T0 = ±0.388 + 0.372i with C = 0.094 ∓ 0.349i (two ways: findroot and argument principle, agreeing cell by cell). It sits at Im T0 = 0.372 (g² ≈ 34), outside validity; none for Im T0 ≥ 1. With two free numbers (c₀ + c₁q or c₀ + c₁E₂) a double zero can be tuned anywhere, so nothing is selected. No flux-quantisation or tadpole limit on C found within the framework. A tuned double zero is supersymmetric Minkowski with T₁–T₃ flat. (b) Proven within the framework for any C(τ): V > 0 except at double zeros and V scales as λ⁻⁹ in the volumes, so no non-supersymmetric critical point; 384 numeric searches agree. Doc 134 reproduced at C = 0. | computed two ways; not significant; door parked |
+| 151 | Doc 148 next step, pre-registered (f6f8e60) before any code. (1) Two-weight test on the model around one brane: fading rate along the brane μ = m − 1 for a bending of degree m (and −2, −3, … singular), rate away from it ν = μ − 2, no root in (−2, 0); the FHN window holds exactly μ = 0, the 3 rigid shifts per brane, 9 in all, as doc 121 counted (quadrature vs closed form 3e-15; non-harmonic control breaks). (2) On R³ × Taub-NUT, decaying harmonic functions fade at the bulk rate −4 along the brane too (flat control 7e-4; the infinite-circle control differs, −5 vs −2.5). Doc 122's boundary terms on the tubes fade at rate −7 against −4. | WINDOW_EXISTS_AND_TUBE_TERMS_VANISH in the tested linear model; docs 121–122 stay conditional (no G₂ theorem); not significant |
 
 ## What was ruled out
 
@@ -931,3 +932,25 @@ Questions, controls and rules were committed before any code.
 1. A consistent orbifold with an N=2 sector, a condensing group and a hexagonal torus: the concrete next test for the fourth point.
 2. The vacuum search with the new moduli of the orbifold without the second Z₃.
 3. Branes not parallel to the orientifold plane (doc 152's classes), where the new couplings switch on.
+
+## Update, doc 151: the two-speed test on the brane tube (December 2026)
+
+**What was asked.** Doc 148 found that the brane-shift modes fade away from the branes but not along them, so the far-region step needs a "two-speed" theory. Does such a window exist on the model shape around one brane, and does it give doc 121's count? And does doc 122's leftover boundary step work on the brane tubes? Criteria committed before any code (f6f8e60); code and results c1083a6; write-up 43bfc6d.
+
+**What was found.**
+- **A two-speed window exists and counts exactly right.**
+  - Along the brane, a bending of degree m fades (or grows) at rate m − 1. Away from the brane it fades at a rate two lower. This is checked two ways, agreeing to 3·10⁻¹⁵, and a deliberately wrong profile breaks the check as it should.
+  - The window where the far-region theory works holds only the rigid shifts: 3 per brane, 9 in all. That is exactly doc 121's count, and no other rate lands in between.
+- **Nothing fades slowly along the brane at finite circle size.** On the exact one-brane shape (R³ × Taub-NUT), decaying solutions fade at the normal rate along the brane too. A flat control matches the exact answer to 0.07 %. An infinite-circle control behaves differently, so the test has teeth.
+- **Doc 122's leftover step works on the tubes.** The boundary terms there fade much faster than elsewhere (rate −7 vs −4), so the tubes add nothing.
+- **Disclosed.** The infinite-circle control's outer wall was too close in the first pass and was moved. An extra longer-distance check was added. Both are in doc 151.
+
+**Verdict.** WINDOW_EXISTS_AND_TUBE_TERMS_VANISH within the tested linear model. Docs 121–122 stay conditional (no G₂ theorem yet), but the assumption is narrowed to building the two-speed theory for the full equations. Not significant on its own.
+
+**Open doors after doc 151:**
+1. The same two-speed test for the 1-form and 3-form parts of the brane-tube model (free, small).
+2. A proof of the two-speed (quasi-fibred-boundary) theory for G₂; watch for FHN's promised paper.
+3. Everything listed after docs 148, 150 and 153 stays open; door one's global solve is paid (ask first); doc 139 stays reserved.
+4. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
