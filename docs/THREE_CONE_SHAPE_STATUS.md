@@ -48,6 +48,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 136 | Doc 124 E1, the fully backreacted two-brane crossing. It is exactly known in the conical regime: Atiyah–Witten's G2 cone on CP³ reduces to two D6-branes crossing at the 60° supersymmetric angles, and its Bryant–Salamon smoothing gives the recombined S²×R brane. The doc 124 probe branches match these: C = 0 is the crossing (the cone), C < 0 is the recombination (the smoothing). The finite-circle (ALC) interpolation is still not built. | conical limit exact; E1 proper open; doc 125 stays parked |
 | 137 | E1 proper, the crossing with a finite circle at infinity. No ODE reduction: the most symmetry possible, U(1)×Sp(1), leaves a 3-variable PDE. As stated, E1 is outside the FHN ALC class, because the branes (where the circle collapses) run to infinity. The 1/R expansion about the Atiyah–Witten cone is set up: the finite circle is a rate-2 mode. Matching needs a U(1)×Sp(1)-invariant rate-2 G2 deformation of C(CP³); that is not decided here, and it is a free next step. Paid compute is not needed yet; only the final full solve is costed (about $20–150 per attempt), and nothing was started. | structure mapped, not decided; doc 125 stays parked |
 | 137b | The rate-2 deformation test for door one. On the Atiyah–Witten cone C(CP³), every rate-2 G2 deformation is pure gauge in every symmetry sector (checked two ways; the scan is provably complete). So doc 137's rate-2 matching condition, as stated, fails, but this does not rule E1 out. The allowed tip modes (invariant under U(2) and even under the brane swap) sit at rates 1, 2.18, 2.62 and 3 (complete below 3.40). That gives the tip boundary condition for any later solve: one free coefficient at rate 1. | no genuine rate 2; doc 137 corrected; doc 125 stays parked |
+| 137c | Second-order check of the rate-1 squashing mode at the crossing (doc 137b's lowest allowed tip mode). It is a true first-order torsion-free deformation (two ways), and a homogeneous rate-2 correction exists in all four sectors the quadratic source reaches, including the critical (2,2) sector. No logs are needed. Pure-gauge controls pass and random sources fail, so the test has teeth. The next possible obstruction is third order (rate 3, resonant with a genuine (2,2) mode), not yet checked. | survives second order; third order open; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -466,6 +467,26 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 
 ## Open doors (updated after doc 137b; nothing is closed)
 1. **E1 proper:** the global finite-circle solve with the doc 137b tip condition (one free coefficient at rate 1); whether the allowed modes are obstructed at second order; extending ALC theory to branes reaching infinity. The full solve is costed in doc 137; ask before any paid run.
+2. **A dynamically fixed fourth point** that survives a supergravity check (doc 138, next).
+3. **A smooth, resolved compact G2 version** (Joyce resolution or twisted connected sum). Queued (doc 139).
+4. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞ (doc 140), with an optional hyperreal reading kept separate.
+5. The three-brane analogue (cone on SU(3)/U(1)²) with the doc 137b method; U-dualities exchanging the T0 and T1 cycles; the S-duality assumption behind C = 0 (doc 134); non-supersymmetric minima.
+6. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
+
+## Update, doc 137c: does the crossing's lowest mode survive at second order? (December 2026)
+
+**What was asked.** Doc 137b found that the gentlest allowed change to the crossing is a "rate-1 squashing" of the Atiyah–Witten cone. A finite-circle solution would likely need it. Does it still work once nonlinear (second-order) effects are included?
+
+**What came out** (each result checked two ways):
+- **Yes, through second order.** The needed second-order correction exists in every piece of the problem, without any logarithmic terms.
+- **The test is real, not automatic.** Random made-up sources fail it, and pure coordinate-change modes pass it, as they must.
+- **Next hurdle:** third order, where a genuine mode at the same rate could cause trouble. That is still free to check but needs more code.
+- The criteria file was committed before any code this time, per Shawn's rule.
+
+**Verdict.** Survives at second order; door one stays open. Not significant on its own. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 137c; nothing is closed)
+1. **E1 proper:** third-order check of the rate-1 mode (rate 3, resonant with a genuine (2,2) mode); the other allowed modes at second order; then the global finite-circle solve (costed in doc 137; ask before any paid run).
 2. **A dynamically fixed fourth point** that survives a supergravity check (doc 138, next).
 3. **A smooth, resolved compact G2 version** (Joyce resolution or twisted connected sum). Queued (doc 139).
 4. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞ (doc 140), with an optional hyperreal reading kept separate.
