@@ -44,6 +44,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 132 | Strong dynamics of the leftover SU(2) at a = 0. Exact R and flavour symmetries rule out any generated superpotential (checked two ways: symmetry/holomorphy and Dorey's exact elliptic superpotential, which vanishes with one mass). So ⟨Tr Φ₃²⟩ = 0 exactly: the knob stays at a = 0 in the full quantum theory. The origin is the conformal Leigh–Strassler point, not a runaway. The other two brane moduli stay flat. | a = 0 survives fully (rigid N=1 framework); doc 125 stays parked |
 | 133 | All three adjoint masses (N=1*). Fluxes can give all three masses within the doc 130/131 framework: the same triangle in every torus, no tadpole. Dorey's exact Higgs vacuum at x = −1 lives on the gauge-coupling torus (spacetime-circle holonomy, set by T0), not on our brane circle (set by T1). On the brane circle the vacua sit at or near x = +1 within the valid regime. With three masses a = 0 no longer holds in every vacuum, and vacua with W_eff ≠ 0 run away once the moduli are dynamical. The mirror x ↔ 1/x is the SU(2) Weyl reflection on both tori. | masses allowed; x = −1 not on the brane circle within the framework; doc 125 stays parked |
 | 134 | Dorey's additive constant fixed in the compact model. With the gauge coupling τ = T0 and S-duality acting on T0 (assumed), modularity forces C = 0. Then W = 0 only at isolated j = 1728 couplings, where the gluino condensate keeps the T0 F-term nonzero. No supersymmetric W = 0 vacuum at finite volumes, so the all-three-masses vacua run away back to the doc 132 situation. | W = 0 vacuum excluded within the framework (S-duality assumed); doc 125 stays parked |
+| 135 | The tuned-coincidence slice. The gauge-coupling torus (T0) and the brane torus (T1) have the same shape on a codimension-1 slice. There, the brane-circle half period lands on Dorey's Higgs point (x = −1) for only 2 of the 6 ways to identify the tori; the other 4 land on the two confining vacua. No orbifold symmetry exchanges the T0 and T1 cycles, and the volumes run through the slice. | shape coincidence only; not a physical selection; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -385,3 +386,24 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 6. **A smooth, resolved compact G2 version** (Joyce resolution or twisted connected sum; queued).
 7. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞ (queued).
 8. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
+
+## Update, doc 135: when the two tori have the same shape (December 2026)
+
+**What was asked.** On the special slice where the gauge-coupling torus and the brane torus have the same shape, does Dorey's x = −1 land on our brane circle's x = −1?
+
+**What came out** (each result checked two ways):
+- **The slice exists.** It is one complex condition on the volumes.
+- **On it, there are 6 ways to identify the two tori.** In 2 of them the brane's half period lands on the Higgs point (x = −1); in the other 4 it lands on one of the two confining vacua.
+- **Nothing picks the slice or the identification.** No symmetry of the orbifold swaps the two cycles, and the volumes keep running through the slice.
+- **Recorded as a parallel only:** the 6 identifications permute the three half periods as S3, the same abstract group as the orbifold and as permutations of the three zeros. No map between them was found.
+
+**Verdict.** A shape coincidence, not a physical selection, within the T⁷/S3 + N=1 framework. Not significant as new physics. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 135; nothing is closed)
+1. **Fully backreacted two-brane crossing** (doc 124, E1). Next.
+2. **A dynamically fixed fourth point** that survives a supergravity check. Queued.
+3. **A smooth, resolved compact G2 version** (Joyce resolution or twisted connected sum). Queued.
+4. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞. Queued.
+5. U-dualities that could exchange the T0 and T1 cycles; moduli stabilisation that lands on the slice.
+6. The S-duality assumption behind C = 0 (doc 134); non-supersymmetric minima near the W = 0 points.
+7. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
