@@ -40,6 +40,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 128 | Consistent orientifold toy (hexagonal Z3 orientifold, tadpole cancelled, real Kähler potential with the brane-position modulus). The tadpole allows exactly our brane plus one hidden brane. The strip instanton gives no superpotential, no hidden group condenses, and supergravity runs away. The halfway point (½) and the other special cross-ratios were not found. | computed two ways; NOT_FOUND by these methods; doc 125 stays parked |
 | 129 | DGKT type IIA fluxes added to the Z3 orientifold. The flux tadpole allows at most one mobile brane (ours), so the hidden brane is excluded. A stable vacuum exists (DGKT spectrum reproduced) and pins our brane on the orientifold plane, a = 0: the symmetric endpoint, not an interior value. No special cross-ratio (½, 2, e^{iπ/3}) found within the BGK/DGKT framework. | computed two ways; ENDPOINT_ONLY within BGK/DGKT; doc 125 stays parked |
 | 130 | The brane-position test done directly in M-theory (G2/ALC: no orientifold, no smearing). Flux through the triangle 3-sphere fixes a = 0 (supersymmetric, flat space). The doc 129 AdS mechanism does not carry over, because it needs the Romans mass. a = 0 is always a symmetric critical point. The periodic form allows one other symmetric position, the half-period point, but only with tuned flux. | computed two ways; a = 0 selected wherever a vacuum was found; doc 125 stays parked |
+| 131 | The triple placed in an explicit compact G2 orbifold, T⁷/S3 (the M-theory lift of the doc 128 orientifold). Its real periods reproduce the doc 130 model exactly on the diagonal slice. Membrane instantons do not move the vacuum off a = 0. At a = 0 a light SU(2)×SU(2) appears; with the flux mass the leftover SU(2) is asymptotically free, and its strong dynamics is not computed. Tuning for x = −1 makes the brane position flat, so x = −1 is not selected. | computed two ways; a = 0 survives at the level of W; open issue at a = 0; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -287,5 +288,29 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 4. The fully backreacted crossing (doc 124, E1), and the far-region assumption (doc 121).
 5. Position lifting by worldsheet instantons or backreaction, and matter vevs through the triangle Yukawa coupling.
 6. Orbifolds without DGKT's second Z3, and orbifolds with N=2 sectors.
+7. Higher orders in the circle size (ε², ε³).
+8. A richer three-zero structure (metric or twistor norm; doc 123).
+
+## Update, doc 131: a real compact G2 space, instantons, and the a = 0 point (December 2026)
+
+**What was asked.** Put the brane triple in an explicit compact G2 space so the periods are real. Add membrane instantons on the triangle 3-sphere. Analyse the singular a = 0 point, and test whether a vacuum can sit at the tuned point x = −1.
+
+**What came out** (each result checked two ways):
+- **An explicit compact space works:** T⁷/S3, a flat G2 orbifold built from the hexagonal tori and the brane reflections. It is the M-theory version of the doc 128 orientifold (Kachru–McGreevy correspondence).
+- **Its real periods reproduce doc 130's model exactly** on the diagonal slice (to 1e-12). So doc 130's results no longer rest on a toy there. There are 7 untwisted periods, not the 10 predicted; the prediction was wrong and is disclosed.
+- **a = 0 is the orbifold point**, and moving the brane = resolving a singular locus. The counts match the string picture: 2 mobile branes, SU(2)×SU(2) = SO(4), 3 moduli each.
+- **Membrane instantons do not move the vacuum off a = 0.** They always come with the intersection matter, so with that matter at zero they do nothing. 10/10 numerical runs stay at a = 0.
+- **Open issue at a = 0.** The instanton action vanishes there and a light SU(2)×SU(2) gauge sector appears. The flux gives one adjoint field a mass; the remaining SU(2) is asymptotically free (b = +2), and its strong dynamics could in principle change things. Not computed.
+- **x = −1 is not selected.** The flux tuning that would make it symmetric actually makes the brane position completely flat, so every position is equally good. With the physical real constant, no vacuum was found at x = −1.
+
+**Verdict.** a = 0 survives membrane instantons at the level of the superpotential, now in an explicit compact G2 orbifold. Not significant as new physics. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 131; nothing is closed)
+1. **Strong dynamics at a = 0:** SU(2) with 2 adjoints after the flux mass. Does it shift or lift the a = 0 vacuum?
+2. A smooth, resolved holonomy-G2 version (Joyce-type resolution of the singular loci and the 6 S3 points, or a twisted connected sum).
+3. The 3 mixed untwisted periods and the twisted periods off the diagonal slice.
+4. Membrane-instanton rigidity and zero modes, and other associative cycles.
+5. Frameworks without N=1 supersymmetry; the fully backreacted crossing (doc 124, E1); the far-region assumption (doc 121).
+6. Position lifting by worldsheet instantons or backreaction; matter vevs through the triangle Yukawa coupling.
 7. Higher orders in the circle size (ε², ε³).
 8. A richer three-zero structure (metric or twistor norm; doc 123).
