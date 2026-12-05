@@ -1,0 +1,31 @@
+{
+  "doc": "137e",
+  "title": "Fourth- and fifth-order survival of the rate-1 squashing mode of the Atiyah-Witten cone (rates 4 and 5)",
+  "originator": "Shawn Dykes",
+  "registration_note": "Registered and pushed before ANY code for doc 137e, including scratch. Resonance information below for irreps with Casimir <= 80 is read from the committed doc 137b results (experiments/doc137b/results137b.json); no new computation was run. Level 4 is run, committed and reported before level 5 is started.",
+  "question": "Continue phi = phi_C + sum_k t^k eta_k (eta1 = rate-1 (2,0) mode, eta2 and eta3 from docs 137c/137d). Level N (N = 4, then 5): does a rate-N eta_N exist with d eta_N = 0 and d(Theta'(eta_N) + S_N) = 0, where S_N is the t^N coefficient of Theta(phi_C + sum_{k<N} t^k eta_k) minus its linear part? If not homogeneous, does the log ansatz r^N (A + log r B) work?",
+  "resonances_identified_in_advance": {
+    "source": "doc 137b table (irreps with Casimir <= 80 scanned; genuine = not pure gauge)",
+    "rate_4": "genuine modes at mu = 56: (4,0) [U(2)-invariant AND swap-even: RESONANT if the level-4 source reaches (4,0), which it does by Sym^4 of (2,0)]; (3,0) [genuine but not U(2)-invariant: cannot be reached]; (3,3), (4,1) at rate 4 are pure gauge.",
+    "rate_5": "genuine modes at mu = 72: (3,3) [U(2)-invariant but swap-ODD: not reached by a swap-even source], (4,1) [not U(2)-invariant]. No known swap-even U(2)-invariant rate-5 genuine mode among Casimir <= 80.",
+    "unscanned": "Irreps with Casimir >= 84 reached by the level-4/5 sources (expected among (6,0), (4,4), (6,2), (8,0), (6,4), (8,2), (10,0), ...) were not scanned in doc 137b. Step R0 computes, with the doc 137b analyse() routine and before any level-N solve, the genuine/gauge split at rates 4 and 5 in every reached irrep, and records it. The pass rule below does not depend on which sectors resonate: every reached sector must be solvable."
+  },
+  "method": {
+    "sections": "Every eta_k is an Sp(2)-equivariant section, stored as a finite list (irrep W, H-equivariant hom A in Hom_H(W, Lambda^3), invariant vector y in W); its value at a group element g is A rho_W(g)^{-1} y in the cone orthonormal frame.",
+    "way_1": "Source S_N from the exact nonlinear Hitchin map: at sample points g_s, compute the t^N coefficient of Theta(phi_C + sum_{k<N} t^k eta_k(g_s)) by exact truncated power-series arithmetic (generalising doc 137d taylor137d to polynomial paths, float64). Project onto irreps by Frobenius least squares on Hom_H(W, Lambda^4) (x) W^{U(2), swap-even}, sample set A. Solve the reduced rate-N system (doc 137c/137d operator) per sector; solvability = least-squares residual and left-null projection.",
+    "way_2_more_independent": "Different discretization AND different arithmetic: (a) the t^N coefficient recomputed pointwise in mpmath (dps >= 40) by finite differences in t of the nonlinear Theta along the same path (no power-series code), on an independent sample set B, projected separately; (b) the obstruction in every resonant sector recomputed as the pairing of the source with left-null vectors of the rate-N operator obtained by an mpmath SVD at dps >= 30. Way 1 and way 2 source coefficients must agree to 1e-8 (relative); way-2 obstruction must agree with way 1 on solvable/unsolvable.",
+    "validation": "Before level 4: the method must reproduce doc 137c (level 2) and doc 137d (level 3) sources to 1e-10 relative and their verdicts. Frobenius fit residual < 1e-10 (completeness of the irrep list)."
+  },
+  "thresholds": {"solvable": "both residuals (least squares, left-null) < 1e-8 relative to the source", "unsolvable": "either > 1e-6; 1e-8..1e-6 = UNDETERMINED for that sector", "teeth": "random sources in each resonant sector must give residual > 1e-6", "source_agreement": "way 1 vs way 2 < 1e-8 relative"},
+  "controls": ["gauge controls: the same level-N run on the pure-gauge first-order modes at rates 0.6235 and 1.6235 (doc 137c/137d) must be solvable in every sector", "random-source must-fail in each resonant sector", "gauge independence: redo level N with eta_{N-1} shifted by a random element of the rate-(N-1) kernel; verdict must not change"],
+  "outcomes": {
+    "SURVIVES_ORDER_N": "homogeneous eta_N exists in all reached sectors",
+    "SURVIVES_WITH_LOG_N": "only an r^N log r corrected eta_N exists (not an obstruction)",
+    "OBSTRUCTION_FOUND_AT_ORDER_N": "no eta_N even with logs; worded 'obstruction found within the local formal-expansion framework at the tip', never 'ruled out'",
+    "UNDETERMINED": "controls fail, validation fails, the two ways disagree, or a sector lands in the grey zone"
+  },
+  "prediction": "none registered",
+  "wording_rule": "Negatives only as 'not found within this framework'.",
+  "assumptions": ["[D] doc 137b-137d machinery, mode list and eta1-eta3", "[D] torsion-free G2 as d phi = 0 = d Theta(phi)", "[A] local formal expansion at the tip; only the rate-1 mode switched on; the free coefficients of genuine modes at rates 3 and 4 (resonant kernels) are set to zero", "[A] an H-isotypic shortcut for Hom_H(W, Lambda^k) on large irreps, validated against doc 137b homH on irreps up to (4,2)"],
+  "compute": "free, local; if a level needs paid compute, estimate and stop"
+}
