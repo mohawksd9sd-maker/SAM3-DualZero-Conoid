@@ -1,0 +1,22 @@
+{
+  "doc": 122,
+  "title": "Pre-registered criteria for the next-order (order epsilon) adiabatic correction of the displaced three-brane ALC configuration, and for the CP3 cone-point obstructions",
+  "originator": "Shawn Dykes (t1409u: keep working until a real breakthrough, chaining free steps; doc 121's recommended free next step)",
+  "fixed_before_computation": true,
+  "disclosure": "Written and committed before any doc 122 script was written or run. While planning I computed by hand that a single plane at Kahler angles (pi/3,pi/3,pi/3) is NOT special Lagrangian in the exact one-brane background (R^3 x Taub-NUT reduced on the circle): d/dV Im(Omega_V) on it is 3 sqrt(3)/8 in magnitude. This is recorded below as a prediction so it can fail.",
+  "setting": "Flat C^3, three SL planes L_k = U_k R^3 + n_k (U_k in SU(3), theta_k = 0, pi/3, 2pi/3; displacement n_k from doc 121). Circle-invariant G2 structure phi = eps theta ^ omega + h^{3/4} Re Omega (Foscolo-Haskins-Nordstrom 1709.04904 notation), omega = omega_0 fixed. Leading order: h = 1 + eps h1, h1 = sum_k 1/(2 rho_k), dtheta = F = sum_k F_k (Dirac monopoles along the planes). Next order: the order-eps correction of Omega, taken from the exact one-brane solution of each brane (linear superposition), and the condition that each brane locus stays special Lagrangian (the circle's fixed set is associative) for the corrected structure.",
+  "tests": {
+    "Q1_leading_order_exact": "superposed (h1, F) satisfy dF = 0, F ^ omega_0^2 = 0 and dh1 = *(F ^ Re Omega_0) away from the planes, numerically at sample points of the displaced configuration (relative residual < 1e-6).",
+    "Q2_brane_condition_solvable": "the order-eps source s_k on each plane (from the other two branes) gives a bending equation Laplacian(psi_k) = -s_k on L_k that is solvable in closed form with displacement grad(psi_k) bounded at infinity (ALC rate <= -2, inside or below the FHN window (-3,-1)), and with the 3 translations per brane remaining free homogeneous solutions (no cokernel). PASS iff all hold, verified numerically.",
+    "Q3_symmetric_point": "for the undisplaced triple point the net source on every plane vanishes (|sum_j I_jk| < 1e-12), as the S3 symmetry of C(SU(3)/T^2) requires.",
+    "Q4_CP3_obstructions_decouple": "the Karigiannis-Lotay (Thm 6.13) ineffectiveness argument for the cone-point obstructions goes through in the CS + ALC setting: the obstruction-space dimension is determined, and every step is either proven in KL / FHN 2604.14704 or reduces to the same ALC-end extension already assumed in doc 121 (no new assumption). PASS iff so."
+  },
+  "outcomes": {
+    "SURVIVES_CONDITIONAL": "Q1-Q4 pass: the +1 margin survives through order eps, conditional on the doc 121 extension.",
+    "FAILS": "an order-eps obstruction with nonzero pairing is found (Q2 fails), or a cone-point obstruction is shown to be effective (Q4 fails with a concrete constraint).",
+    "INCONCLUSIVE": "anything else."
+  },
+  "strict_reading": "Reported too: proven inputs only. Because the ALC-end extension of doc 121 is still unproven, this reading can be at best INCONCLUSIVE.",
+  "significance_rule": "Significant only if it changes the sign of the count or proves existence.",
+  "predictions": {"pair_source_magnitude_dV_ImOmega": 0.649519, "undisplaced_net_source": 0}
+}
