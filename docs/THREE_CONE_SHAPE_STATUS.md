@@ -58,6 +58,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 137e | Fourth-order (level 4) check of the rate-1 squashing mode at the crossing, at the pre-identified rate-4 resonance (genuine (4,0) mode). A homogeneous rate-4 correction exists in 8 of the 9 sectors the quartic source reaches (≤ 5e-13, two ways). In the resonant (4,0) sector the pure power r⁴ is obstructed (cokernel share 0.57, also 0.573 in mpmath), but r⁴(A + log r·B) solves it (1.1e-14; mpmath 5.9e-14). Outcome **SURVIVES_WITH_LOG_4**, with one disclosed deviation: the literal validation against doc 137c's recorded numbers misses 1e-10 (5e-9) because doc 137c used a finite-difference Hessian. Rerunning doc 137c with exact derivatives matches to 2e-14. By the literal rule: UNDETERMINED. Level 5 is not run; it needs a new pre-registration with log-carrying sources. Not significant on its own. | not constructed, not disproven |
 | 144 | The doc 125 fourth point re-opened by symmetric criticality: which positions of our brane on its circle are critical for every potential the model's symmetries allow? The full affine normaliser of the DGKT orientifold (order-54 group from DGKT's generators; 1,458 normalising maps, index 27, two ways) acts on the knob only as t → ±t, so there are no fractional-shift points (no e^{iπ/3} or e^{2πi/3}). The half-period (x = −1) is not symmetric for untuned flux: going once around the circle changes W by −2pk(2ΦL + t₁L²), nonzero because the tadpole forces p ≠ 0 (sympy, plus a positivity argument that no periodic Kähler potential exists); the doc 131 tuning is reproduced as the only exception. The two off-mirror doc 138b vacua drift (Δκ up to 1.4e-3 and 4.7e-3 for 1% changes; linear response agrees). Not significant. | NOT_FOUND_WITHIN_FRAMEWORK (F144); x = +1 is the only symmetry-pinned point; doc 125 stays parked |
 | 140 | Door four: Shawn's light-first (twistor) picture and an infinitesimal (hyperreal) reading, tested on the new cone results. Exact: the twistor norm Σ = −i·GEN (the Atiyah–Witten circle) puts the two brane links at Σ = ±1, antipodal on the light-ray spheres over one great S², with the junction Σ = 0 as each sphere's equator; spheres over the s = 0 circle lie entirely in the junction (two ways, ≤ 2e-14). But the rate-1 mode is only 2/7 a fiber-vs-base squash (rest: tilt 10/21, base reshaping 5/21; the rate-4 mode squashes more, 0.336), and its +2/−3/zero-at-s² = 3/5 profile is forced by the circle symmetry. Σ cannot fix the size of t (zooming), does not fix its sign (the sign is meaningful), and gives no fourth-point match. The hyperreal reading reproduces the forced log coefficient exactly (three ways, ≤ 1.3e-15) but, by transfer, predicts nothing new. | light-first: not found within framework (a, b); hyperreal: clean restatement (c); door four parked; doc 125 stays parked |
+| 145 | The three-brane analogue (doc 136 door 2): the Atiyah–Witten flag cone C(SU(3)/T²), three branes. Full mode list for rates in (−3, 4] (complete below 4.33). The one tip mode that keeps the circle's U(2) and all three-brane permutations is at rate (−7+√129)/2 ≈ 2.179 in (2,2); it survives orders 2, 3 and 4 with pure powers (no logs), two ways, plus a third route at order 2. The same code reproduces Foscolo's known obstruction (control). Also records that doc 115's "1.772 is gauge" mixed a function rate with a form rate (the gauge modes are at 0.772). Finite-circle version not run (paid; needs Shawn's approval). | computed two ways; not significant on its own |
 
 ## What was ruled out
 
@@ -719,5 +720,37 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 4. "Richer three-zero structure (metric or twistor norm)" is now tested in its twistor-norm form (doc 140). A metric-only version on the three points alone was not separately tested.
 5. Carried over from doc 144: a non-symmetric pinning (doc 127's degree-ratio type) in a consistent model with justified instanton terms; U-dualities and non-geometric symmetries; door one (E1) and the paid global solve (approval needed). Doc 139 is still reserved; doc 137f (level 5) and doc 145 (the three-brane analogue) are pre-registered as separate docs.
 6. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+
+## Update, doc 145: the three-brane analogue, the flag cone (December 2026)
+
+**What was asked.** Doc 136 named the three-brane version of the crossing: the Atiyah–Witten cone on the flag manifold SU(3)/T², where the M-theory circle gives three branes through one point. Docs 137b–137e had only done the two-brane case. Which ways can this cone start to bend while keeping the three-brane symmetry, and does the first one survive order by order?
+
+**What was found (pre-registered before any code, commit 4246b91; code and results 1290e22; write-up 27c2348).**
+- **The full list of bending modes** at rates up to 4 was computed. It is complete below 4.33 and every count was checked two ways.
+- **Only one mode keeps all the symmetry.** It must keep the circle's symmetry and be unchanged when the three branes are permuted. Exactly one such mode exists, at rate ≈ 2.179 (= (−7+√129)/2).
+  - A rate-1 mode exists too, but it flips sign when two branes are swapped. It would fit only if the branes had unequal charges, which is the same pattern as in the two-brane case.
+- **That mode meets no obstruction through fourth order.** In the local expansion at the tip, orders 2, 3 and 4 all solve with ordinary powers of r and no log terms.
+  - Residuals are ≤ 2e-10, with two independent ways and a third route at order 2.
+  - Random sources fail, so the test has teeth.
+- **The method catches a real obstruction.** The same code finds Foscolo's known obstruction of the flag's own shape-changes, which serves as a control.
+- **A wording correction to doc 115 (add-only).** Doc 115 said the rate 1.772 modes are pure gauge. They are genuine; the gauge modes are at 0.772. Doc 115 took the rate of the harmonic function, which is one more than the rate of its 3-form. Its conclusions are unaffected.
+- **Disclosed.**
+  - The rule for a sector whose source is already zero up to round-off was added after the first runs and then tightened. Everything was rerun from order 2.
+  - The second way's contour settings were changed twice to reach the pre-registered accuracy.
+  - One copied prediction (P4, from doc 115) failed.
+  - All first-pass numbers are kept.
+- **Limits.** Fourth order only, one mode switched on, a local formal expansion at the tip, and minimum-norm choices. Level 5 was skipped because it needs about 3 GB of memory and the shared box did not have it free. The finite-circle (ALC) three-brane geometry was **not** built; it is a paid-scale solve and needs Shawn's approval.
+
+**Verdict.** SURVIVES_ORDER_4: within the local formal-expansion framework at the flag-cone tip, no obstruction to the symmetric three-brane mode was found through fourth order. Not significant on its own.
+
+**Open doors after doc 145:**
+1. Door two of doc 136 (the three-brane analogue): level 5 and beyond for the flag-cone mode (free, when about 3 GB of memory is free); the other modes (the swap-odd rate-1 mode for unequal charges, the second symmetric mode at 3.685, several modes together).
+2. The finite-circle three-brane (ALC) solve: paid, only with Shawn's approval; a free low-resolution trial first if wanted (doc 143 shows such trials are resolution-limited).
+3. A proof that the trivial-sector source is exactly closed (removes one disclosure).
+4. Everything listed after doc 140 stays open (door one E1 and its paid global solve, door two of doc 138b, door four). Doc 139 is still reserved; doc 137f (level 5 of the two-brane mode) is separate.
+5. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
