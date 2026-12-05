@@ -1,0 +1,30 @@
+{
+ "doc": "153",
+ "title": "Doc 129 open doors 2 and 4 plus doc 128 open door 2: periodic Kahler potential on flux branches, the orbifold without the second Z3, and N=2-sector orbifolds",
+ "originator": "Shawn Dykes",
+ "builds_on": "doc 144 A2 (no periodic K on the brane circle; the full-period and half-period-mirror shifts change the DGKT W by Delta W = -2 p k (2 Phi L + t1 L^2) unless p = 0). Not redone here.",
+ "questions": {
+  "Q1": "Periodic/multi-branched completion on other DGKT flux branches: is doc 144's Delta W absorbed by a shift of the DGKT flux quanta (e0, e_a, m0, p, F2 quanta q_a)? If yes, the half period is a symmetric point on the shifted branch; if no, it is not on any DGKT branch.",
+  "Q2": "Orbifold without the second Z3 (BGK T^6/(Z3 x Omega R), doc 128's lattice): which mixed Kahler forms dz_i ^ dzbar_j survive, and is the MRZ coupling m^a_j = int_Pi omega_a ^ zeta_j (arXiv:1410.0209 eq. 3.7) nonzero for our brane pi_0? If nonzero, does the resulting bilinear W = m^a_j Phi^j T_a make Delta W absorbable by flux shifts (Q1 redone with the new terms)?",
+  "Q3": "N=2-sector toy: an open string sector between parallel branes in one torus gives a position-dependent threshold f = S - (1/4pi^2)... log ||theta1(Y|U)||-type; with a condensing group W ~ exp(-f/b). Which brane separations Y are SUSY critical points (D_Y W = 0, equivalently critical points of ||theta1(Y|U)|| = |theta1| exp(-pi (Im Y)^2 / Im U)) on the hexagonal torus U = exp(i pi/3) and the square torus U = i, and of which type?"
+ },
+ "methods_two_ways": {
+  "Q1": "way 1 sympy: decompose Delta W in the monomial basis of the DGKT flux superpotential and test membership; way 2 numeric least-squares fit of Delta W sampled at 200 random field points to the same basis (residual vs 1e-10)",
+  "Q2": "way 1 antisymmetrised evaluation of omega_a ^ zeta_j on the brane's tangent vectors (doc 129 C3 style); way 2 complex-coordinate formula Re/Im(u_i conj(u_k)) on pairs of brane lattice directions; Z3 and Omega R parities computed from the lattice matrices of doc 128",
+  "Q3": "way 1 numerical root-finding of grad log||theta1|| from a 20 x 20 grid of starts plus Hessian classification; way 2 the fixed points of the torus point group (half-periods; Z3 centres for hexagonal) evaluated directly"
+ },
+ "controls": {
+  "C1": "Q1: a shift that IS a flux shift (Delta W = c t1) must be absorbed (way 1 and way 2)",
+  "C2": "Q2: in DGKT's T^6/Z3^2 (second Z3 present) the mixed forms must be killed, reproducing doc 129 C3 (m = 0)",
+  "C3": "Q3: ||theta1|| must be invariant under Y -> Y + 1 and Y -> Y + U (to 1e-10), and vanish at Y = 0"
+ },
+ "pass_rules": {
+  "P1": "controls pass, else UNDETERMINED for that question",
+  "P2": "both ways agree for each question",
+  "P3": "a 'new special point' counts only if it is a SUSY critical point (D_Y W = 0) in Q3, or a symmetric point on an allowed flux branch in Q1/Q2"
+ },
+ "verdict_labels": ["per question: FOUND_WITHIN_F / NOT_FOUND_WITHIN_F / UNDETERMINED / PARKED (if a full vacuum search needs a new model build beyond this round)"],
+ "assumptions": ["[R] DGKT, BGK, MRZ 1410.0209 (eq. 3.7, verified this run)", "[A] Q3 assumes an N=2 sector with a condensing non-abelian group and the standard one-loop threshold form; no consistent orbifold model is built here", "[A] doc 129 local K and k = 1/4 for Q1"],
+ "wording_rule": "negatives are 'not found within F'; the fourth point stays parked; 'significant' only if it really is",
+ "compute": "free, local, seconds"
+}
