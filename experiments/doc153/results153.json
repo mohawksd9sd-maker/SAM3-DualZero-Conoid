@@ -1,0 +1,204 @@
+{
+ "Q1": {
+  "full_period": {
+   "absorbed_way1": false,
+   "residual_way2": 4.666519973136722,
+   "absorbed_way2": false
+  },
+  "half_period_mirror": {
+   "absorbed_way1": false,
+   "residual_way2": 4.408336835252625,
+   "absorbed_way2": false
+  }
+ },
+ "C1": true,
+ "Q2": {
+  "n_inv_bgk": 9,
+  "mixed_bgk": 6,
+  "n_inv_dgkt": 3,
+  "mixed_dgkt": 0,
+  "n_odd_bgk": 6,
+  "m_table": [
+   {
+    "form": {
+     "Re_12": 0.5,
+     "Im_12": -0.866025
+    },
+    "m_way1": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "m_way2": [
+     0.0,
+     0.0,
+     -0.0
+    ]
+   },
+   {
+    "form": {
+     "Re_13": -0.5,
+     "Im_13": 0.866025
+    },
+    "m_way1": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "m_way2": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "form": {
+     "J2": 1.0
+    },
+    "m_way1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "m_way2": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "form": {
+     "Im_23": 1.0
+    },
+    "m_way1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "m_way2": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "form": {
+     "J3": 1.0
+    },
+    "m_way1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "m_way2": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "form": {
+     "J1": 1.0
+    },
+    "m_way1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "m_way2": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "agree": true,
+  "mrz_coupling_nonzero": false,
+  "absorb": {
+   "full_period": {
+    "absorbed_way1": false,
+    "residual_way2": 3.817808293295159
+   },
+   "half_period_mirror": {
+    "absorbed_way1": false,
+    "residual_way2": 3.811306317096711
+   }
+  }
+ },
+ "C2": true,
+ "Q3": {
+  "hexagonal": {
+   "periodicity": 1.6653345369377348e-16,
+   "zero_at_origin": 4.449583723802903e-35,
+   "way1_critical": {
+    "(np.float64(0.33333), np.float64(0.33333))": "max",
+    "(np.float64(0.0), np.float64(0.5))": "saddle",
+    "(np.float64(0.5), np.float64(0.5))": "saddle",
+    "(np.float64(0.5), np.float64(0.0))": "saddle",
+    "(np.float64(0.66667), np.float64(0.66667))": "max"
+   },
+   "way2_symmetric": {
+    "half (1/2,0)": {
+     "grad": 0.0,
+     "type": "saddle"
+    },
+    "half (0,1/2)": {
+     "grad": 3.8163916471489756e-11,
+     "type": "saddle"
+    },
+    "half (1/2,1/2)": {
+     "grad": 3.8163916471489756e-11,
+     "type": "saddle"
+    },
+    "Z3 (1/3,1/3)": {
+     "grad": 1.3877787807814457e-11,
+     "type": "max"
+    },
+    "Z3 (2/3,2/3)": {
+     "grad": 2.0816681711721685e-11,
+     "type": "max"
+    }
+   },
+   "agree": true
+  },
+  "square": {
+   "periodicity": 8.326672684688674e-17,
+   "zero_at_origin": 3.918886094970119e-35,
+   "way1_critical": {
+    "(np.float64(0.5), np.float64(0.5))": "max",
+    "(np.float64(0.0), np.float64(0.5))": "saddle",
+    "(np.float64(0.5), np.float64(0.0))": "saddle"
+   },
+   "way2_symmetric": {
+    "half (1/2,0)": {
+     "grad": 0.0,
+     "type": "saddle"
+    },
+    "half (0,1/2)": {
+     "grad": 4.85722573273506e-11,
+     "type": "saddle"
+    },
+    "half (1/2,1/2)": {
+     "grad": 4.85722573273506e-11,
+     "type": "max"
+    }
+   },
+   "agree": true
+  }
+ },
+ "C3": true,
+ "verdict": {
+  "Q1": "half period symmetric on another DGKT flux branch: NOT_FOUND_WITHIN_F153",
+  "Q2": "MRZ coupling nonzero: False; Delta W absorbable with it: False; full vacuum search PARKED (new model build)",
+  "Q3": "toy: SUSY critical points at the half-periods and, on the hexagonal torus, at the Z3 (third-of-period) points ['Z3 (1/3,1/3)', 'Z3 (2/3,2/3)'] - FOUND_WITHIN_TOY (assumption-laden, no consistent model)",
+  "P1": true,
+  "P2": true,
+  "significant": false
+ },
+ "supplementary_rectangular": {
+  "Z3-like (1/3,1/3)": 1.0181450370988498,
+  "half (1/2,0)": 0.0,
+  "half (0,1/2)": 2.656295322589486e-11,
+  "half (1/2,1/2)": 2.667137344314341e-11
+ }
+}
