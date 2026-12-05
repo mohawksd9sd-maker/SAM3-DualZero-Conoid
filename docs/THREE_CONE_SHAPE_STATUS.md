@@ -153,3 +153,19 @@ Every doc lists its own assumptions and failures. Tests for docs 88–120 run wi
 - **The +1 ratio (displacement over circle size) is not pinned.** Any fourth point that involves it is an arbitrary choice, and nothing computed so far selects a value.
 
 **Verdict.** Not significant. Pinning the +1 would need a new physical ingredient, such as a potential for the modulus, not a new point.
+
+## Doc 125 status: the fourth point is parked, not closed (December 2026)
+
+At Shawn's request: doc 125 did **not** rule out a fourth special point. It found that the natural candidates (the mirror point −1, the three-fold points e^{±iπ/3}, and the Calabi–Yau phase point) are automatic or repeat the 60° angle.
+
+- **The question is parked, not closed.** It reopens if any later work finds a *preferred value* of the +1 ratio (displacement over circle size). Such a value would be a physically selected fourth point, and its cross-ratio would then be computed and tested.
+- **Doc 126 is the first attempt** to find such a preferred value.
+
+## Open doors (kept up to date; nothing here is closed)
+
+1. **The fully backreacted crossing (doc 124, test E1).** Does the finite-coupling two-brane core with a C(CP³) point exist when both branes act on each other? It exists at probe level; the full version is open.
+2. **The far-region assumption (doc 121).** That the ALC deformation theory of FHN26 extends to ends where the circle collapses along branes at infinity. Used in docs 121 and 122; not proven.
+3. **The fourth point via energy or dynamics (doc 125 → doc 126).** A preferred value of the +1 ratio would supply a physically selected fourth point.
+4. **Higher orders in the circle size (ε², ε³).** Docs 122 and 124 go to order ε, and to all orders in one brane's field at probe level. Interaction effects could first appear at higher order.
+5. **Embedding in a compact space.** In the local model, the ratio is boundary data. In a compact G₂ space it becomes a genuine modulus, which flux or instantons could fix (see doc 126).
+6. **A richer three-zero structure.** Doc 123 tested the minimal reading only: three points and an involution. A version with a metric, or with the twistor norm of doc 96, was not tested.
