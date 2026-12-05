@@ -878,3 +878,19 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 4. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
+
+## Update, doc 150: doc 113's lower-symmetry classes (December 2026)
+
+**What was asked.** Doc 113 searched for a space with more than one cone only in the one symmetry class small enough to compute (SU(3)). The wording audit kept "lower-symmetry classes, which have not been computed" open. Questions, controls and rules were committed before any code.
+
+**What came out.**
+- **Every class a computer could reduce by symmetry is empty.** This covers any continuous symmetry, at any number of cones. A compact, torsion-free G₂ space with even one cone point cannot have any continuous symmetry, by a short standard argument (Bochner). It rests on one stated assumption about how symmetries behave right at a cone tip, which is exactly true on the cones themselves. This turns doc 113's §5(2) assumption into a result, conditional on that one assumption.
+- **Checked two ways.** First the proof, then numerical checks of each ingredient on doc 113's engine. All passed, including two controls: Bryant–Salamon, which is non-compact and keeps its symmetry, and a flat torus, which has no tip and keeps its symmetry. These show both compactness and the tip are really used.
+- **The remaining classes (only finite symmetries, like S₃ or Z₃) are fully 7-dimensional.** They need about 75 GB per copy at the smallest useful grid. **Parked as heavy.**
+
+**Verdict.** Continuous lower-symmetry classes: **empty, proven conditional on one assumption**. Finite-symmetry classes: **parked (heavy, would need rented memory and approval)**. **Not significant.** This narrows where a three-cone space could be. It neither finds nor rules one out.
+
+**Open doors after doc 150:**
+1. The finite-symmetry (S₃/Z₃) classes, a 7D computation (rented memory, needs approval).
+2. Non-compact multi-cone spaces (the argument does not apply there).
+3. A proof of the tip assumption for cones approached at a rate.
