@@ -1,0 +1,40 @@
+{
+  "doc": "143",
+  "title": "Low-resolution U(2)-invariant (cohomogeneity-3) trial continuation of the rate-1 squashing mode away from the Atiyah-Witten cone",
+  "originator": "Shawn Dykes",
+  "registration_note": "Registered and pushed before ANY code for doc 143, scratch included. Only committed docs 137b-142 and their code were read. No prediction is registered. A LOW-RESOLUTION TRIAL IS EVIDENCE ONLY, NOT PROOF, whatever it shows.",
+  "formulation": {
+    "why_initial_value": "The inner data (cone + rate-1 mode, continued by the formal series through third order, with the free coefficients of the genuine modes at rates 2.18, 2.62, 3 set to zero as in docs 137c-137d) fix the solution completely up to scale and the sign a1 = +-1 of the mode. So the natural trial is a radial continuation (initial-value problem) from a small radius outward, not a boundary-value solve with an assumed outer condition. The asymptotics are then read off, not imposed.",
+    "equations": "Hitchin flow in the Gaussian-normal (geodesic) gauge: on slices t = const, phi = alpha + dt^beta, psi = Theta(phi) = sigma + dt^gamma with sigma = (1/2) beta^beta and gamma = hat(alpha) (Hitchin dual of the stable 3-form alpha); torsion-free <=> d_L alpha = 0, d_L(beta^2) = 0 (constraints, preserved) and d_t alpha = d_L beta, beta ^ d_t beta = d_L hat(alpha). Scaled variables a = alpha/t^3, b = beta/t^2, tau = log t make the system autonomous with the AW cone as the fixed point (a, b) = (ReOmega, -omega) (KL / repo conventions, sign of Theta as found in doc 137c). This is our gauge choice; it is disclosed as an assumption.",
+    "discretisation": "Sp(2)-harmonic Galerkin (pseudo-spectral) on CP3 = Sp(2)/U(1)Sp(1): fields are U(2)-invariant, swap-even sections, sum over irreps W of A rho_W(g)^-1 y with A in Hom_H(W, Lambda^k m) (doc 137b homH) and y in W^{U(2), w=+1}; d_L is exact per irrep (doc 137b dmat); pointwise nonlinear maps (Hitchin dual, inverse Lefschetz map) are evaluated at sample points of CP3 and projected back by least squares. Radial direction: adaptive ODE integration in tau.",
+    "resolutions": "Level L_C keeps every U(2)-invariant swap-even irrep with Casimir <= C (Casimir normalised as in doc 137b, 2(a(a+3)+b(b+1))). Planned C = 60, 110, and 170 if within budget. Sample count >= 3 x (number of real basis sections per form degree), and a doubled sample count is also run at one level.",
+    "series": "The inner data are recomputed inside this discretisation as the formal series of the scaled flow, X = X* + sum_{k=1..3} delta^k X_k (delta = a1 t), with (k - DF) X_k = N_k solved per irrep by least squares; N_k from exact truncated power-series arithmetic of the pointwise maps. X_1 is the eigenvector of DF with eigenvalue 1 in irrep (2,0) satisfying the constraints. Free kernel components at integer resonances are set to zero (minimum-norm least squares)."
+  },
+  "checks": {
+    "K0_linear_spectrum": "Two ways for the discretised operator: eigenvalues of DF at the cone restricted to the constraint surface, per irrep, must contain doc 137b's genuine U(2)-invariant swap-even rates in the irreps listed there (1 in (2,0); 2.1789 in (2,2); 2.6235 in (2,0); 3 in (2,2)) to 1e-6; and the rate-1 eigenvector must have zero constraint residual (< 1e-10).",
+    "K1_series": "The series through third order must be solvable in every reached irrep with least-squares relative residual < 1e-8 (reproducing docs 137c/137d's 'no obstruction through third order' in an independent gauge and discretisation). Agreement criterion with docs 137c/137d: the same solvable/unsolvable verdict; sector lists compared and disclosed.",
+    "C1_BS_control": "Exact Bryant-Salamon reproduction in the same U(2) code at every resolution: start from the closed-form BS slice data at t0 = 0.3 (scale C = 1, see doc 142) and flow to t = 10; the extracted fibre/base scales A(t), B(t) must match the closed form to relative error < 1e-8 with two integrators (DOP853 rtol 1e-11, Radau rtol 1e-10), and every non-(0,0) component must stay < 1e-10.",
+    "C2_must_fail": "(a) Initial data with a random NON-closed perturbation of size 1e-3 must give a closure-constraint residual > 1e-4 throughout (the monitor must detect it). (b) A deliberately wrong flow sign (d_t alpha = -d_L beta) must fail the BS comparison by > 1e-2.",
+    "C3_independent_torsion_check": "At >= 3 radii along each production run, reconstruct the 7-d phi at >= 30 sample points and compute psi with the repo's 7-d Hitchin map (doc 137c g2alg.Theta); it must agree with (sigma, gamma) of the flow to < 1e-8 relative (checks the gauge and the 6-d Hitchin formulas independently). Constraint residuals d_L a and d_L(b^2) (relative) are monitored and reported.",
+    "convergence": {
+      "radial": "two integrators/tolerances (DOP853 rtol 1e-10 and Radau rtol 1e-9) must agree on the classification and on reported numbers to < 1e-4 relative.",
+      "angular": "at least two resolutions; classification must agree between the two highest levels and reported numbers (singular radius, asymptotic invariants) must differ by < 5%; otherwise the verdict is RESOLUTION_LIMITED.",
+      "inner_radius": "delta0 in {0.02, 0.04}: states compared at common delta must agree to O(delta0^4) scaling within a factor 4 (or the resonance-log behaviour disclosed); classification must agree.",
+      "samples": "doubled sample count at one level changes reported numbers by < 1e-3 relative."
+    }
+  },
+  "classification": {
+    "SETTLES_AC": "the scaled state converges to a fixed point (|dX/dtau| < 1e-3 |X| over the last Delta tau >= 1) with the stable-form conditions holding: an asymptotically conical end (report whether it is the AW cone up to Sp(2)).",
+    "ALC_CANDIDATE": "the scaled length |K_GEN|/t of the Atiyah-Witten circle's Killing field (max over samples) decays with log-slope in [-1.2, -0.8] over the last Delta tau >= 1 while the other scaled metric eigenvalues stay bounded and nonzero: a fixed-size circle at infinity.",
+    "SINGULAR": "at finite tau: the stable-form condition fails (Hitchin lambda(a) >= 0 at a sample), the Lefschetz map of b degenerates (condition number > 1e12), or |X| > 1e6. Report the radius.",
+    "UNSETTLED": "none of the above by the end of the run (tau_max chosen from the budget).",
+    "verdict_rule": "Verdict = the common classification of both signs a1 = +-1 reported separately, if all controls pass and all convergence tests pass; RESOLUTION_LIMITED if the angular test fails; UNDETERMINED if a control fails or the integrators disagree."
+  },
+  "budget": "About 4 h of CPU and well under the free RAM of the shared box (target < 3 GB). If the next level would exceed this, stop at the largest feasible level, report, and estimate the paid run.",
+  "progress_file": "/workspace/sam3-143-progress.txt: a line after this commit and after the BS control passes.",
+  "exploratory_not_counted": "Optional: small nonzero values of the free rate-2.1789 coefficient, to see whether the outcome depends on it. Not part of the verdict.",
+  "prediction": "none registered",
+  "wording_rule": "Negatives only as 'not found within this framework', never 'ruled out'. Evidence only, not proof.",
+  "assumptions": ["[D] doc 137b machinery and mode list; doc 142 (U(2) is the mode's symmetry)", "[D] torsion-free G2 as d phi = 0 = d Theta(phi); Hitchin flow equivalence for half-flat initial data", "[A] Gaussian-normal gauge; U(2)-invariance and swap-evenness imposed (equal brane charges)", "[A] free genuine-mode coefficients at rates 2.18, 2.62, 3 set to zero; resonant kernel components set to zero", "[AN] Galerkin truncation in Casimir; the continuum radial problem is a Cauchy problem for an elliptic system, so high harmonics are amplified like t^(rate); truncation controls this and the resolution test measures it"],
+  "compute": "free, local"
+}
