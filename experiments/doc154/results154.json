@@ -1,0 +1,111 @@
+{
+ "Q1a": {
+  "ob_mean": 44.34050067334283,
+  "ob_std": 1.208131615874746e-14,
+  "way2_mean": 76.7999999992718,
+  "way2_std": 1.911874967259125e-14,
+  "sq_identity": 1.3877787807814457e-16,
+  "per_cone_ok": true,
+  "C1": true
+ },
+ "Q1b": {
+  "(0, 0)": {
+   "S": 1,
+   "genuine": 0
+  },
+  "(1, 1)": {
+   "S": 1,
+   "genuine": 1
+  }
+ },
+ "Q2": {
+  "n_irreps": 25,
+  "n_pairs_indicial": 96,
+  "two_ways": true,
+  "complete_below": 12.043355914003168,
+  "integer_rate_modes": [
+   [
+    [
+     1,
+     1
+    ],
+    0.0
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    1.0
+   ],
+   [
+    [
+     2,
+     2
+    ],
+    3.0
+   ],
+   [
+    [
+     3,
+     0
+    ],
+    3.0
+   ],
+   [
+    [
+     3,
+     3
+    ],
+    5.0
+   ],
+   [
+    [
+     4,
+     4
+    ],
+    7.0
+   ],
+   [
+    [
+     5,
+     5
+    ],
+    9.0
+   ],
+   [
+    [
+     6,
+     0
+    ],
+    5.0
+   ],
+   [
+    [
+     6,
+     6
+    ],
+    11.0
+   ],
+   [
+    [
+     10,
+     1
+    ],
+    11.0
+   ]
+  ],
+  "pairs": [],
+  "pairs_u2": [],
+  "rep_agree": true,
+  "C2": true,
+  "C3": true
+ },
+ "P1": true,
+ "P2": 1.0,
+ "verdict": {
+  "Q1": "OBSTRUCTED_FOR_ALL_TESTED",
+  "Q2": "NOT_FOUND_WITHIN_SELECTION_RULE_UP_TO_RATE_11"
+ },
+ "significant": false
+}
