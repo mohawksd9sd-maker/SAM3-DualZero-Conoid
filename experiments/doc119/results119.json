@@ -1,0 +1,774 @@
+{
+ "criteria_file": {
+  "doc": 119,
+  "title": "Pre-registered go/no-go criteria for the 3D cloud run (USD 40-200, one A100), fixed BEFORE any doc 119 computation",
+  "question": "Is the paid 3D run worth it as a test of: tuned three-D6 triple point lifts to a cone over SU(3)/T^2, and a generic displacement splits it into CP^3-type cones carrying the same 9 chiral multiplets?",
+  "GO_requires_all": {
+   "C1_tuned_lift": "C(F3)/U(1) (Acharya-Witten circle) has exactly 3 fixed components, each a cone over S^2 (3-dim fixed set in 7D), normal weights |w| = (1,1) (charge-1 D6, smooth quotient), cyclically permuted by a phi-preserving Z3 commuting with the circle; residual symmetry of dimension 3 (SO(3)); fitted exponent of h = 1/|K|^2 versus base distance r_perp within -1 +/- 0.02 near each fixed component; link metric equals -B/12 with Ric = 5g to 1e-10",
+   "C2_pair_lift": "C(CP^3)/U(1) has exactly 2 such components, each charge 1, residual symmetry of dimension 3",
+   "C3_chiral_count": "tuned toy: 3 triple points x 3 chirals = 9; generic displacement: 9 distinct pairwise points x 1 = 9 and no triple point",
+   "C4_reducible_to_3D": "the displaced (generic) configuration has cohomogeneity <= 3 in the 6D IIA base, so that a 128^3 grid can represent the M-theory lift at all",
+   "C5_numerics": "2D solver on the symmetry-reduced problem: max error decreases with observed order >= 1.5 over 128^2 -> 256^2 -> 512^2 and discrete residual <= 1e-8; engine |K|^2 matches the closed form to 1e-10"
+  },
+  "NO_GO_if": [
+   "any of C1-C3 fails: the shape itself is not plausible, do not spend",
+   "C4 fails: a 3D run cannot represent the displaced configuration, so it cannot answer question (b), do not spend on it",
+   "C5 fails: the pipeline is not trustworthy, fix for free first"
+  ],
+  "informational_only": {
+   "I1": "slowest decaying non-gauge indicial rate of C(F3) in the displacement sector (U(1)-charge 0, spin 1 of the residual SU(2)); tells how a displacement must appear at infinity"
+  }
+ },
+ "lift": {
+  "F3": {
+   "link": "SU(3)/T^2",
+   "ric_minus_5g": 0.0,
+   "metric_plus_B_over_12": 0.0,
+   "exp_2piX_is_central_w3": 7.447602459741819e-16,
+   "exp_tX_noncentral_for_t_in_(0,2pi)": true,
+   "K2_closed_form_maxdev": 2.220446049250313e-16,
+   "fixed_components": [
+    {
+     "vertex": 0,
+     "K_norm": 2.6289519471683315e-17,
+     "abs_weights": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "signed_weights_J": [
+      -1.0,
+      0.0,
+      1.0
+     ],
+     "exponent_range": [
+      -0.9999951344697555,
+      -0.9999940768141804
+     ]
+    },
+    {
+     "vertex": 1,
+     "K_norm": 6.094900334345785e-19,
+     "abs_weights": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "signed_weights_J": [
+      -1.0,
+      0.0,
+      1.0
+     ],
+     "exponent_range": [
+      -0.9999951862534846,
+      -0.9999946451081314
+     ]
+    },
+    {
+     "vertex": 2,
+     "K_norm": 3.0147409486745727e-18,
+     "abs_weights": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "signed_weights_J": [
+      -1.0,
+      0.0,
+      1.0
+     ],
+     "exponent_range": [
+      -0.9999951820239896,
+      -0.9999942577586046
+     ]
+    }
+   ],
+   "n_fixed_components_found": 3,
+   "residual_symmetry_dim": 3,
+   "Rc_maps_vertex0_to": 2,
+   "Rc_maps_vertex1_to": 0,
+   "K2_barycentre": 0.3333333333333333,
+   "K2_mean_exact_Dirichlet": 0.25
+  },
+  "CP3": {
+   "link": "CP^3",
+   "ric_minus_5g": 1.82176455560018e-14,
+   "metric_plus_B_over_12": 3.617476688570302e-15,
+   "X_in_sp2": 0.0,
+   "exp_2piX_is_central_minus1": 1.2246467991473532e-16,
+   "fixed_components": [
+    {
+     "K_norm": 1.078082173055701e-15,
+     "abs_weights": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "signed_weights_J": [
+      -1.0,
+      0.0,
+      1.0
+     ],
+     "exponent_range": [
+      -0.999997013555247,
+      -0.9999940873953567
+     ]
+    },
+    {
+     "K_norm": 5.525590075371473e-16,
+     "abs_weights": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "signed_weights_J": [
+      -1.0,
+      -0.0,
+      1.0
+     ],
+     "exponent_range": [
+      -0.9999969374957007,
+      -0.9999942699271811
+     ]
+    }
+   ],
+   "n_fixed_components_found": 2,
+   "min_K2_found": 5.3930630816849596e-18,
+   "residual_symmetry_dim": 3,
+   "K2_orbit_samples": [
+    [
+     0.05,
+     0.0,
+     0.09499999999999979
+    ],
+    [
+     0.05,
+     0.5,
+     0.08312499999999941
+    ],
+    [
+     0.05,
+     1.0,
+     0.047499999999999785
+    ],
+    [
+     0.2,
+     0.0,
+     0.3199999999999999
+    ],
+    [
+     0.2,
+     0.5,
+     0.2799999999999991
+    ],
+    [
+     0.2,
+     1.0,
+     0.1599999999999994
+    ],
+    [
+     0.35,
+     0.0,
+     0.45500000000000024
+    ],
+    [
+     0.35,
+     0.5,
+     0.39812499999999934
+    ],
+    [
+     0.35,
+     1.0,
+     0.2274999999999993
+    ],
+    [
+     0.5,
+     0.0,
+     0.5000000000000006
+    ],
+    [
+     0.5,
+     0.5,
+     0.4374999999999995
+    ],
+    [
+     0.5,
+     1.0,
+     0.24999999999999928
+    ],
+    [
+     0.65,
+     0.0,
+     0.45500000000000074
+    ],
+    [
+     0.65,
+     0.5,
+     0.3981249999999998
+    ],
+    [
+     0.65,
+     1.0,
+     0.22749999999999937
+    ],
+    [
+     0.8,
+     0.0,
+     0.3200000000000005
+    ],
+    [
+     0.8,
+     0.5,
+     0.2800000000000001
+    ],
+    [
+     0.8,
+     1.0,
+     0.1599999999999997
+    ],
+    [
+     0.95,
+     0.0,
+     0.09500000000000046
+    ],
+    [
+     0.95,
+     0.5,
+     0.08312500000000037
+    ],
+    [
+     0.95,
+     1.0,
+     0.04750000000000004
+    ]
+   ],
+   "K2_closed_form_maxdev": 9.43689570931383e-16
+  }
+ },
+ "reduce": {
+  "SL_checks": {
+   "tuned": {
+    "max_omega": 2.5762814944582925e-17,
+    "phases_real": true
+   },
+   "generic_concurrent": {
+    "max_omega": 1.0375855464460813e-16,
+    "phases_real": true
+   },
+   "toy": {
+    "max_omega": 1.657245369829906e-17,
+    "phases_real": true
+   }
+  },
+  "cohomogeneity": {
+   "tuned_symmetric_triple": {
+    "stabiliser_dim": 4,
+    "generic_orbit_dim": 4,
+    "cohomogeneity": 2
+   },
+   "displaced_one_brane": {
+    "stabiliser_dim": 1,
+    "generic_orbit_dim": 1,
+    "cohomogeneity": 5
+   },
+   "displaced_along_axis": {
+    "stabiliser_dim": 1,
+    "generic_orbit_dim": 1,
+    "cohomogeneity": 5
+   },
+   "generic_concurrent": {
+    "stabiliser_dim": 1,
+    "generic_orbit_dim": 1,
+    "cohomogeneity": 5
+   },
+   "generic_nonconcurrent": {
+    "stabiliser_dim": 0,
+    "generic_orbit_dim": 0,
+    "cohomogeneity": 6
+   },
+   "toy_tuned_triple": {
+    "stabiliser_dim": 1,
+    "generic_orbit_dim": 1,
+    "cohomogeneity": 5
+   },
+   "toy_displaced": {
+    "stabiliser_dim": 0,
+    "generic_orbit_dim": 0,
+    "cohomogeneity": 6
+   }
+  },
+  "random_nonconcurrent_max_stabiliser": 0,
+  "toy_tuned": {
+   "pairwise": [
+    3,
+    3,
+    3
+   ],
+   "distinct_points": 3,
+   "triple_points": 3
+  },
+  "toy_displaced_c": {
+   "pairwise": [
+    3,
+    3,
+    3
+   ],
+   "distinct_points": 9,
+   "triple_points": 0
+  },
+  "chiral_count": {
+   "tuned": 9,
+   "displaced": 9
+  },
+  "kahler_angles": {
+   "symmetric": [
+    [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    [
+     0.3333,
+     0.3333,
+     0.3333
+    ]
+   ],
+   "toy": [
+    [
+     0.1024,
+     0.3976,
+     0.5
+    ],
+    [
+     0.3976,
+     0.6872,
+     0.9152
+    ],
+    [
+     0.5,
+     0.6872,
+     0.8128
+    ]
+   ]
+  },
+  "hexagonal_symmetric_triple_max_min_I_per_torus": 31,
+  "hex_toy": {
+   "stacks": [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      2
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      -2,
+      1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      -1,
+      1
+     ]
+    ]
+   ],
+   "I": [
+    3,
+    3,
+    -3
+   ],
+   "tuned": {
+    "pairwise": [
+     3,
+     3,
+     3
+    ],
+    "distinct_points": 3,
+    "triple_points": 3
+   },
+   "displaced": {
+    "pairwise": [
+     3,
+     3,
+     3
+    ],
+    "distinct_points": 9,
+    "triple_points": 0
+   },
+   "kahler_angles": [
+    [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    [
+     0.3333,
+     0.3333,
+     0.3333
+    ]
+   ],
+   "SL": [
+    7.437084071668725e-18,
+    1.4874168143337463e-17,
+    2.5762814944582876e-17
+   ],
+   "phases_mod_pi": [
+    0.523599,
+    0.523599,
+    0.523599
+   ],
+   "cohomogeneity_tuned": {
+    "stabiliser_dim": 4,
+    "generic_orbit_dim": 4,
+    "cohomogeneity": 2
+   }
+  },
+  "grid_costs": [
+   {
+    "dim": 2,
+    "N": 128,
+    "unknowns": 573440,
+    "state_GB": 0.0,
+    "solver_GB": 0.0
+   },
+   {
+    "dim": 2,
+    "N": 256,
+    "unknowns": 2293760,
+    "state_GB": 0.02,
+    "solver_GB": 0.2
+   },
+   {
+    "dim": 2,
+    "N": 512,
+    "unknowns": 9175040,
+    "state_GB": 0.07,
+    "solver_GB": 0.7
+   },
+   {
+    "dim": 3,
+    "N": 128,
+    "unknowns": 73400320,
+    "state_GB": 0.59,
+    "solver_GB": 5.9
+   },
+   {
+    "dim": 5,
+    "N": 32,
+    "unknowns": 1174405120,
+    "state_GB": 9.4,
+    "solver_GB": 94.0
+   },
+   {
+    "dim": 5,
+    "N": 64,
+    "unknowns": 37580963840,
+    "state_GB": 300.65,
+    "solver_GB": 3006.5
+   },
+   {
+    "dim": 5,
+    "N": 128,
+    "unknowns": 1202590842880,
+    "state_GB": 9620.73,
+    "solver_GB": 96207.3
+   }
+  ]
+ },
+ "pde": {
+  "coefficients": {
+   "aa": "4 - 4*a**2",
+   "ab": "-8*a*b",
+   "bb": "4 - 4*b**2",
+   "a": "-12*a",
+   "b": "-12*b",
+   "c": "-3"
+  },
+  "ellipticity_det": "-16*a**2 - 16*b**2 + 16",
+  "exact_solution_residual": 2.0872192862952943e-14,
+  "rows": [
+   {
+    "N": 128,
+    "h": 0.014173228346456693,
+    "unknowns": 11304,
+    "residual_rel": 3.1975909595841723e-15,
+    "max_error": 0.00027643989724124296,
+    "max_trunc": 0.5670294321753317,
+    "solve_s": 0.05
+   },
+   {
+    "N": 256,
+    "h": 0.007058823529411765,
+    "unknowns": 45524,
+    "residual_rel": 3.4033701841663613e-15,
+    "max_error": 6.556849858396774e-05,
+    "max_trunc": 0.14601345540722832,
+    "solve_s": 0.34
+   },
+   {
+    "N": 512,
+    "h": 0.0035225048923679062,
+    "unknowns": 182932,
+    "residual_rel": 6.0190848367878285e-15,
+    "max_error": 1.5997464992700827e-05,
+    "max_trunc": 0.03587881405837834,
+    "solve_s": 2.71
+   }
+  ],
+  "observed_orders": [
+   2.0641897075149114,
+   2.029424307882968
+  ]
+ },
+ "asym": {
+  "displacement_sector_rows": [
+   {
+    "rep": "(1,1)",
+    "casimir": 12.0,
+    "mu": 12.0,
+    "gamma_mult": 1,
+    "charge0_states": 4,
+    "spin1_charge0": 3,
+    "lam_plus": 0.0,
+    "lam_minus": -7.0
+   },
+   {
+    "rep": "(2,2)",
+    "casimir": 32.0,
+    "mu": 32.0,
+    "gamma_mult": 3,
+    "charge0_states": 9,
+    "spin1_charge0": 3,
+    "lam_plus": 2.1789,
+    "lam_minus": -9.1789
+   }
+  ],
+  "slowest": [
+   -7.0,
+   "(1,1)"
+  ],
+  "any_rate_minus1": false,
+  "rows": [
+   {
+    "rep": "trivial",
+    "casimir": 0.0,
+    "mu": -0.0,
+    "gamma_mult": 2,
+    "charge0_states": 1,
+    "spin1_charge0": 0,
+    "lam_plus": -3.0,
+    "lam_minus": -4.0
+   },
+   {
+    "rep": "trivial",
+    "casimir": 0.0,
+    "mu": 12.0,
+    "gamma_mult": 0,
+    "charge0_states": 1,
+    "spin1_charge0": 0,
+    "lam_plus": 0.0,
+    "lam_minus": -7.0
+   },
+   {
+    "rep": "(1,1)",
+    "casimir": 12.0,
+    "mu": 10.456,
+    "gamma_mult": 0,
+    "charge0_states": 4,
+    "spin1_charge0": 3,
+    "lam_plus": -0.228,
+    "lam_minus": -6.772
+   },
+   {
+    "rep": "(1,1)",
+    "casimir": 12.0,
+    "mu": 12.0,
+    "gamma_mult": 1,
+    "charge0_states": 4,
+    "spin1_charge0": 3,
+    "lam_plus": 0.0,
+    "lam_minus": -7.0
+   },
+   {
+    "rep": "(1,1)",
+    "casimir": 12.0,
+    "mu": 18.0,
+    "gamma_mult": 0,
+    "charge0_states": 4,
+    "spin1_charge0": 3,
+    "lam_plus": 0.772,
+    "lam_minus": -7.772
+   },
+   {
+    "rep": "(1,1)",
+    "casimir": 12.0,
+    "mu": 20.0,
+    "gamma_mult": 0,
+    "charge0_states": 4,
+    "spin1_charge0": 3,
+    "lam_plus": 1.0,
+    "lam_minus": -8.0
+   },
+   {
+    "rep": "(1,1)",
+    "casimir": 12.0,
+    "mu": 27.544,
+    "gamma_mult": 0,
+    "charge0_states": 4,
+    "spin1_charge0": 3,
+    "lam_plus": 1.772,
+    "lam_minus": -8.772
+   },
+   {
+    "rep": "(3,0)",
+    "casimir": 24.0,
+    "mu": 20.0,
+    "gamma_mult": 0,
+    "charge0_states": 3,
+    "spin1_charge0": 3,
+    "lam_plus": 1.0,
+    "lam_minus": -8.0
+   },
+   {
+    "rep": "(3,0)",
+    "casimir": 24.0,
+    "mu": 22.7085,
+    "gamma_mult": 0,
+    "charge0_states": 3,
+    "spin1_charge0": 3,
+    "lam_plus": 1.2915,
+    "lam_minus": -8.2915
+   },
+   {
+    "rep": "(3,0)",
+    "casimir": 24.0,
+    "mu": 30.0,
+    "gamma_mult": 0,
+    "charge0_states": 3,
+    "spin1_charge0": 3,
+    "lam_plus": 2.0,
+    "lam_minus": -9.0
+   },
+   {
+    "rep": "(3,0)",
+    "casimir": 24.0,
+    "mu": 33.2915,
+    "gamma_mult": 0,
+    "charge0_states": 3,
+    "spin1_charge0": 3,
+    "lam_plus": 2.2915,
+    "lam_minus": -9.2915
+   },
+   {
+    "rep": "(2,2)",
+    "casimir": 32.0,
+    "mu": 26.6307,
+    "gamma_mult": 0,
+    "charge0_states": 9,
+    "spin1_charge0": 3,
+    "lam_plus": 1.6847,
+    "lam_minus": -8.6847
+   },
+   {
+    "rep": "(2,2)",
+    "casimir": 32.0,
+    "mu": 30.0,
+    "gamma_mult": 0,
+    "charge0_states": 9,
+    "spin1_charge0": 3,
+    "lam_plus": 2.0,
+    "lam_minus": -9.0
+   },
+   {
+    "rep": "(2,2)",
+    "casimir": 32.0,
+    "mu": 32.0,
+    "gamma_mult": 3,
+    "charge0_states": 9,
+    "spin1_charge0": 3,
+    "lam_plus": 2.1789,
+    "lam_minus": -9.1789
+   },
+   {
+    "rep": "(2,2)",
+    "casimir": 32.0,
+    "mu": 38.0,
+    "gamma_mult": 0,
+    "charge0_states": 9,
+    "spin1_charge0": 3,
+    "lam_plus": 2.6847,
+    "lam_minus": -9.6847
+   }
+  ]
+ },
+ "verdict": {
+  "criteria": {
+   "C1_tuned_lift": true,
+   "C2_pair_lift": true,
+   "C3_chiral_count": true,
+   "C4_reducible_to_3D": false,
+   "C5_numerics": true
+  },
+  "cloud_3D_run": "NO-GO",
+  "reason": "failed: C4_reducible_to_3D",
+  "shape_plausible": true,
+  "displaced_PDE_dimension": 5,
+  "slowest_displacement_rate": [
+   -7.0,
+   "(1,1)"
+  ],
+  "any_rate_minus1": false,
+  "significant": false
+ },
+ "runtime_s": 8.8
+}
