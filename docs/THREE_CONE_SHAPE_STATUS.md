@@ -36,6 +36,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 124 | The two-brane crossing at finite circle size: the far-field kink of 3/16 is reproduced, but matching forces it; the core itself is a hard 3D problem and was not solved within budget. | computed; inconclusive |
 | 125 | Search for a fourth special point: natural ones exist (−1 and e^{iπ/3}), but every one is automatic or just repeats the 60° angle; the +1 ratio is not pinned. | computed; not significant |
 | 126 | What fixes the +1 ratio? In the local model, nothing: it is boundary data. Torsion, volume and charge are flat; the one handle is a triangle 3-sphere of volume 6√3πε\|a\|². Flux on it would pin only the endpoint a = 0. | computed two ways; no interior value found |
+| 127 | Toy compact embedding: the ratio becomes a real modulus, and flux plus an assumed instanton give an interior minimum. A harmonic ½ appears in the simplest treatment but not in a supergravity check; the ratio is not pinned. | computed two ways; conditional; not significant |
 
 ## What was ruled out
 
@@ -187,3 +188,24 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 - a compact embedding with flux plus a pure-moduli instanton or gaugino condensate, which could give an interior value;
 - interaction effects at third order in the circle size;
 - matter vevs acting through the triangle Yukawa.
+
+## Update, doc 127: a toy compact space (December 2026)
+
+**What was asked.** Put the three-brane crossing inside a toy compact space, a six-torus, so the +1 ratio becomes a genuine moving part. Then test whether flux on the triangle 3-sphere, plus an instanton on a different 3-cycle away from the matter, gives the ratio a preferred value.
+
+**What came out** (each result checked two ways):
+- **In the compact toy the ratio is a real modulus.** Its kinetic term is finite.
+- **With assumed ingredients, an interior minimum exists:** flux plus a non-perturbative term on a strip between our brane and a hidden parallel brane.
+- **If the circle size is also allowed to move, the minimum sits where the hidden brane is exactly halfway** between the triple point and our brane. That is a classical "harmonic" cross-ratio of ½, a candidate fourth point.
+- **But this needs the simplest (global-SUSY) treatment.** In a toy supergravity check, the halfway point was not found by two methods. The ratio itself is never fixed to a pure number: it changes with the input strengths.
+
+**Verdict.** Conditional; not significant. The doc 125 fourth point was **reopened conditionally, then parked again**: a dynamically selected point with a special cross-ratio does exist in the simplest treatment, but it has not survived a consistent supergravity check.
+
+## Open doors (updated after doc 127; nothing is closed)
+1. The fully backreacted crossing (doc 124, E1).
+2. The far-region assumption (doc 121).
+3. **The fourth point via dynamics:** the doc 127 harmonic point a* = 2D. It needs a consistent supergravity treatment, plus a justification of the strip instanton (its zero modes) or a hidden gaugino condensate.
+4. Higher orders in the circle size (ε², ε³) and the interactions they bring.
+5. A consistent compact model: tadpoles and the real Kähler potential, which the doc 127 toy skipped.
+6. Matter vevs acting through the triangle Yukawa coupling.
+7. A richer three-zero structure (metric or twistor norm; doc 123).
