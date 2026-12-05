@@ -894,3 +894,19 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 1. The finite-symmetry (S₃/Z₃) classes, a 7D computation (rented memory, needs approval).
 2. Non-compact multi-cone spaces (the argument does not apply there).
 3. A proof of the tip assumption for cones approached at a rate.
+
+## Update, doc 152: the hidden brane in a different volume class (December 2026)
+
+**What was asked.** Doc 128's consistent orientifold has room for exactly one more brane, B, besides ours. Doc 128 put B parallel to ours. Its open door 3 asked what happens if B sits in a different class instead. Questions, controls and rules were committed before any code.
+
+**What came out.**
+- **B can go in 24 other places.** All of them have the same smallest size. A bigger class, or two branes, never fits. Checked two ways, which agree on all 102 classes scanned.
+- **No new push on our brane's position.** In 18 of the 24 classes, B crosses our brane, so triangle-shaped instantons exist. But every one has matter fields at its corners and does nothing unless that matter is switched on, which is item 7. The parallel pieces only shift gauge couplings.
+- **No hidden group can condense.** B is a single brane, so its group is U(1), which never condenses.
+
+**Verdict.** A new force on the brane position was **not found within doc 152's framework**. **Not significant.** The doc 125 fourth point stays **parked, not closed**.
+
+**Open doors after doc 152:**
+1. Matter vevs through the triangle couplings (item 7).
+2. Fluxes, which change the brane budget, and N=2-sector orbifolds (item 4, next).
+3. Non-factorizable branes; K-theory constraints.
