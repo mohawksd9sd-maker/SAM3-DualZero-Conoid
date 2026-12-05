@@ -47,7 +47,8 @@ def test_level5_results_follow_criteria():
     r = json.load(open(os.path.join(_d, "results137f_level5.json")))
     assert r["criteria_commit"] == "cad8660" and r["originator"] == "Shawn Dykes"
     ch = r["checks"]; dS = r["degree"]["dS_way1"]
-    Js = [v["J_min"] for v in r["way2"]["sectors"].values()] and [r["levels"][k] for k in r["levels"]][-1]["sectors"]
+    Js = r["levels"]["5"]["sectors"]
+    assert all(r["way2"]["sectors"][k]["J_min_way2"] == v["J_min"] for k, v in Js.items())      # the two ways agree on every sector
     Jm = [v["J_min"] for v in Js.values()]
     if not all(ch.values()):
         assert r["outcome"] == "UNDETERMINED"
