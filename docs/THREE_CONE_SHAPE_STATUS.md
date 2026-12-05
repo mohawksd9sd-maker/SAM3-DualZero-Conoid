@@ -812,3 +812,19 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 4. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
+
+## Update, doc 149: unequal sizes with the Z₃ broken (December 2026)
+
+**What was asked.** Doc 114 found that three cone points meeting at a junction must have equal sizes, but only inside a toy with the three-fold (Z₃) symmetry. The wording audit kept "unequal sizes with the Z₃ broken" open. Doc 149 dropped the symmetry and checked every way of gluing the arms. Questions, controls and rules were committed before any code.
+
+**What came out.**
+- **In doc 114's own toy, sizes are still forced equal without Z₃.** All 27 type choices were tested with every orientation-preserving gluing. Each one either fails to balance or gives equal sizes, so the balance itself forces equality, not the symmetry. Checked two ways (an exact test and linear programming) on all 46,656 configurations, and they agree on every one.
+- **Unequal sizes appear when the toy is loosened.** This happens in any of three ways: one arm glued in with its orientation reversed, four or more cone points, or a junction core that carries its own flux class.
+- **Unequal sizes cost energy.** In the strict toy, the forced mismatch grows as the square of the size difference.
+
+**Verdict.** Unequal sizes were **not found within doc 114's toy with Z₃ dropped**. They were **found within the three loosened versions**. Whether any real compact model realises those is untested. **Not significant.**
+
+**Open doors after doc 149:**
+1. Whether a reversed arm or a flux-carrying core occurs in an actual compact G₂ model.
+2. The non-invariant sector.
+3. The lower-symmetry classes from doc 113 (next).
