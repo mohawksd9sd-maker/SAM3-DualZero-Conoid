@@ -2,8 +2,19 @@
   "title": "SAM-3 Dual-Zero Conoid: three-cone geometry research (originator: Shawn Dykes)",
   "upload_type": "software",
   "description": "Research code, write-ups and results for the SAM-3 / Dual-Zero three-cone framework, originated by Shawn Dykes. Includes the deformation analysis of the Atiyah-Witten G2 cone (rate-1 squashing mode, unobstructed through third order within the local formal-expansion framework, doc 137d). All work in this repository originates with Shawn Dykes.",
-  "creators": [{"name": "Dykes, Shawn Lee", "affiliation": "Native Metal Fab LLC"}],
+  "creators": [
+    {
+      "name": "Dykes, Shawn Lee"
+    }
+  ],
   "license": "cc-by-sa-4.0",
-  "keywords": ["G2 manifolds", "Atiyah-Witten cone", "deformation theory", "M-theory", "three-cone", "Dual-Zero"],
+  "keywords": [
+    "G2 manifolds",
+    "Atiyah-Witten cone",
+    "deformation theory",
+    "M-theory",
+    "three-cone",
+    "Dual-Zero"
+  ],
   "notes": "Originator: Shawn Dykes. Any use or derivative must credit Shawn Dykes as originator (CC BY-SA 4.0)."
 }
