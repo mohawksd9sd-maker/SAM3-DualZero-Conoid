@@ -1,0 +1,20 @@
+{
+  "doc": 119,
+  "title": "Pre-registered go/no-go criteria for the 3D cloud run (USD 40-200, one A100), fixed BEFORE any doc 119 computation",
+  "question": "Is the paid 3D run worth it as a test of: tuned three-D6 triple point lifts to a cone over SU(3)/T^2, and a generic displacement splits it into CP^3-type cones carrying the same 9 chiral multiplets?",
+  "GO_requires_all": {
+    "C1_tuned_lift": "C(F3)/U(1) (Acharya-Witten circle) has exactly 3 fixed components, each a cone over S^2 (3-dim fixed set in 7D), normal weights |w| = (1,1) (charge-1 D6, smooth quotient), cyclically permuted by a phi-preserving Z3 commuting with the circle; residual symmetry of dimension 3 (SO(3)); fitted exponent of h = 1/|K|^2 versus base distance r_perp within -1 +/- 0.02 near each fixed component; link metric equals -B/12 with Ric = 5g to 1e-10",
+    "C2_pair_lift": "C(CP^3)/U(1) has exactly 2 such components, each charge 1, residual symmetry of dimension 3",
+    "C3_chiral_count": "tuned toy: 3 triple points x 3 chirals = 9; generic displacement: 9 distinct pairwise points x 1 = 9 and no triple point",
+    "C4_reducible_to_3D": "the displaced (generic) configuration has cohomogeneity <= 3 in the 6D IIA base, so that a 128^3 grid can represent the M-theory lift at all",
+    "C5_numerics": "2D solver on the symmetry-reduced problem: max error decreases with observed order >= 1.5 over 128^2 -> 256^2 -> 512^2 and discrete residual <= 1e-8; engine |K|^2 matches the closed form to 1e-10"
+  },
+  "NO_GO_if": [
+    "any of C1-C3 fails: the shape itself is not plausible, do not spend",
+    "C4 fails: a 3D run cannot represent the displaced configuration, so it cannot answer question (b), do not spend on it",
+    "C5 fails: the pipeline is not trustworthy, fix for free first"
+  ],
+  "informational_only": {
+    "I1": "slowest decaying non-gauge indicial rate of C(F3) in the displacement sector (U(1)-charge 0, spin 1 of the residual SU(2)); tells how a displacement must appear at infinity"
+  }
+}
