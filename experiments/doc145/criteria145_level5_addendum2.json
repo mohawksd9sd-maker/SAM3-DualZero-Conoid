@@ -1,0 +1,10 @@
+{
+  "doc": "145 (addendum 2: level 5 rerun with more sample points)",
+  "originator": "Shawn Dykes",
+  "registration_note": "Add-only. Registered and pushed BEFORE the rerun (run L5b). Nothing in criteria145.json or criteria145_level5_addendum.json (86b071b) is changed; this adds one setting change and one rule.",
+  "what_happened": "Run L5a, the registered level-5 run (way 1 with 60 sample points), failed its own control: the pure-gauge control K2 came out 'unsolvable' in every sector (worst residual 0.53), and so did the main mode (worst 0.61). The fit condition number was 4.9e16 (level 4: 8.9e3). Diagnosis (one script, recorded in the write-up): at level 5 the fit has 1860 unknowns (irreps (j,j), j = 0..10); with 60 sample points the sampled-column matrix has rank 1830 < 1860, so the fitted source is not unique and its split into sectors is arbitrary. With 120 points it has full rank 1860, condition number 3.0e3. Run L5a is therefore UNDETERMINED by the method's own control (a sampling limit, not a statement about the geometry). Its files are kept in run_L5a/ and reported.",
+  "change": "Run L5b: way 1 uses 120 sample points (seed 1); way 2 uses 140 independent sample points (seed 2). Everything else as in addendum 1.",
+  "new_rule": "Fit well-posedness: the fit matrix must have full column rank, condition number <= 1e8, in both ways; otherwise the level is UNDETERMINED.",
+  "controls_unchanged": "K1 random sources fail (>= 1e-4); K2 pure-gauge mode solvable at level 5 both ways; K4 scaling solvable at level 5.",
+  "outcomes": ["SURVIVES_ORDER_5", "SURVIVES_WITH_LOG_5", "OBSTRUCTED_5", "UNDETERMINED"]
+}
