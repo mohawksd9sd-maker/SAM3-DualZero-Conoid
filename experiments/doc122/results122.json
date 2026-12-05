@@ -1,0 +1,227 @@
+{
+ "Q1": {
+  "sign": -1,
+  "dF": 5.323519403077626e-09,
+  "prim": 0.0,
+  "monopole": 3.8316727568599163e-10,
+  "scale": 1.8672866876290326,
+  "relative_monopole_residual": 2.0520002537613237e-10,
+  "other_sign_residual": 2.000000000054041
+ },
+ "displaced": {
+  "I": {
+   "1->0": -0.649519052847576,
+   "2->0": 0.6495190529863546,
+   "0->1": 0.6495190529585988,
+   "2->1": -0.6495190529308431,
+   "0->2": -0.6495190530418657,
+   "1->2": 0.6495190528753317
+  },
+  "pairs": {},
+  "Omega0_on_planes": {
+   "0": [
+    1.0,
+    0.0
+   ],
+   "1": [
+    1.0,
+    0.0
+   ],
+   "2": [
+    1.0,
+    -0.0
+   ]
+  },
+  "net_I": {
+   "0": 1.3877854421195934e-10,
+   "1": 2.7755686637931376e-11,
+   "2": -1.665340088052858e-10
+  },
+  "source_closed_form_rel_err": 2.0844845785269043e-14,
+  "laplacian_rel_err": 2.9607992480442e-06,
+  "bending": {
+   "0": {
+    "max_bending_displacement": 0.3459230750114941,
+    "displacement_at_r": [
+     0.005796720875965226,
+     0.0005797099095674512,
+     5.797426821066349e-05
+    ],
+    "fit_exponent": -1.0,
+    "intersection_t": {
+     "1": [
+      0.0,
+      0.0,
+      1.7320508076
+     ],
+     "2": [
+      0.0,
+      0.0,
+      -1.7320508076
+     ]
+    },
+    "dist_ratio_check": 0.8660254037844386
+   },
+   "1": {
+    "max_bending_displacement": 0.14698331937179537,
+    "displacement_at_r": [
+     0.005796722857250769,
+     0.0005797125726078947,
+     5.797426821066349e-05
+    ],
+    "fit_exponent": -1.0,
+    "intersection_t": {
+     "0": [
+      -0.0,
+      0.0,
+      1.7320508076
+     ],
+     "2": [
+      -0.0,
+      0.0,
+      -1.7320508076
+     ]
+    },
+    "dist_ratio_check": 0.8660254037844386
+   },
+   "2": {
+    "max_bending_displacement": 0.19387334329747447,
+    "displacement_at_r": [
+     0.005796720875965226,
+     0.0005797125726078947,
+     5.8007142320561995e-05
+    ],
+    "fit_exponent": -0.9999,
+    "intersection_t": {
+     "0": [
+      0.0,
+      0.0,
+      1.7320508076
+     ],
+     "1": [
+      0.0,
+      0.0,
+      -1.7320508076
+     ]
+    },
+    "dist_ratio_check": 0.8660254037844386
+   }
+  }
+ },
+ "undisplaced": {
+  "I": {
+   "1->0": -0.649519052847576,
+   "2->0": 0.6495190529863546,
+   "0->1": 0.6495190529585988,
+   "2->1": -0.6495190529308431,
+   "0->2": -0.6495190530418657,
+   "1->2": 0.6495190528753317
+  },
+  "pairs": {},
+  "Omega0_on_planes": {
+   "0": [
+    1.0,
+    0.0
+   ],
+   "1": [
+    1.0,
+    0.0
+   ],
+   "2": [
+    1.0,
+    -0.0
+   ]
+  },
+  "net_I": {
+   "0": 1.3877854421195934e-10,
+   "1": 2.7755686637931376e-11,
+   "2": -1.665340088052858e-10
+  },
+  "source_closed_form_rel_err": 1.190880239128752e-05,
+  "laplacian_rel_err": 415.88530690168193,
+  "bending": {
+   "0": {
+    "max_bending_displacement": 3.14018491736755e-10,
+    "displacement_at_r": [
+     2.51214793389404e-09,
+     1.4210854715202004e-08,
+     0.0
+    ],
+    "fit_exponent": -145.7,
+    "intersection_t": {
+     "1": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "2": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "dist_ratio_check": 0.8660254037844387
+   },
+   "1": {
+    "max_bending_displacement": 3.14018491736755e-10,
+    "displacement_at_r": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fit_exponent": null,
+    "intersection_t": {
+     "0": [
+      -0.0,
+      0.0,
+      0.0
+     ],
+     "2": [
+      -0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "dist_ratio_check": 0.8660254037844387
+   },
+   "2": {
+    "max_bending_displacement": 3.8459253727671277e-10,
+    "displacement_at_r": [
+     2.51214793389404e-09,
+     1.4210854715202004e-08,
+     0.0
+    ],
+    "fit_exponent": -145.7,
+    "intersection_t": {
+     "0": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "1": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "dist_ratio_check": 0.8660254037844387
+   }
+  }
+ },
+ "controls": {
+  "I_SU2_angles": 0.0,
+  "I_hexagonal_pair": 0.6495190529585988,
+  "I_parallel": 0.0,
+  "hand_prediction": 0.649519052838329
+ },
+ "verdict": {
+  "Q1": true,
+  "Q2": true,
+  "Q3": true,
+  "Q4": "analytic, see doc 122 section 4 (PASS: reduces to the doc 121 ALC-end extension, obstruction space dim n = 3, all ineffective)",
+  "outcome": "SURVIVES_CONDITIONAL",
+  "strict_reading": "INCONCLUSIVE",
+  "significant": false,
+  "criteria": "Pre-registered criteria for the next-order (order epsilon) adiabatic correction of the displaced three-brane ALC configuration, and for the CP3 cone-point obstructions"
+ }
+}
