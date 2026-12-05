@@ -38,6 +38,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 126 | What fixes the +1 ratio? In the local model, nothing: it is boundary data. Torsion, volume and charge are flat; the one handle is a triangle 3-sphere of volume 6√3πε\|a\|². Flux on it would pin only the endpoint a = 0. | computed two ways; no interior value found |
 | 127 | Toy compact embedding: the ratio becomes a real modulus, and flux plus an assumed instanton give an interior minimum. A harmonic ½ appears in the simplest treatment but not in a supergravity check; the ratio is not pinned. | computed two ways; conditional; not significant |
 | 128 | Consistent orientifold toy (hexagonal Z3 orientifold, tadpole cancelled, real Kähler potential with the brane-position modulus). The tadpole allows exactly our brane plus one hidden brane. The strip instanton gives no superpotential, no hidden group condenses, and supergravity runs away. The halfway point (½) and the other special cross-ratios were not found. | computed two ways; NOT_FOUND by these methods; doc 125 stays parked |
+| 129 | DGKT type IIA fluxes added to the Z3 orientifold. The flux tadpole allows at most one mobile brane (ours), so the hidden brane is excluded. A stable vacuum exists (DGKT spectrum reproduced) and pins our brane on the orientifold plane, a = 0: the symmetric endpoint, not an interior value. No special cross-ratio (½, 2, e^{iπ/3}) found within the BGK/DGKT framework. | computed two ways; ENDPOINT_ONLY within BGK/DGKT; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -233,4 +234,30 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 5. A hidden brane in a different minimal-volume class (not parallel to ours), so that the strip becomes a rigid disk.
 6. Higher orders in the circle size (ε², ε³) and the interactions they bring.
 7. Matter vevs acting through the triangle Yukawa coupling.
+8. A richer three-zero structure (metric or twistor norm; doc 123).
+
+## Update, doc 129: adding fluxes (December 2026)
+
+**What was asked.** Add the type IIA fluxes of DeWolfe–Giryavets–Kachru–Taylor (hep-th/0505160) to the Z3 orientifold. Recheck the tadpole and the number of mobile branes. Include our brane's position, then re-test for a stable vacuum and a special cross-ratio, and compare with the three-zero map.
+
+**What came out** (each result checked two ways):
+- **With flux, the tadpole allows at most one mobile brane: ours.** The hidden brane that doc 127's strip needed is excluded.
+- **A stable vacuum exists** (supersymmetric AdS, all closed-string moduli fixed). Its mass spectrum matches DGKT's own formula, which is an independent check of the setup.
+- **The fluxes do not depend on the brane position directly.** But in this vacuum supersymmetry forces the brane to sit on the orientifold plane, so the triangle size a = 0 and the three branes meet at one point. The position mode is stable (m²L² = −2, above the stability bound). The Wilson line stays flat.
+- **No special interior cross-ratio** (½, 2, e^{iπ/3}) was found within the BGK/DGKT framework. A flipped-sign non-supersymmetric branch also sits at a = 0.
+
+**Three-zero test (our own test, not decided by the borrowed tools).** a = 0 is the fixed point of the doc 123 mirror (the +0 ↔ −0 swap). The vacuum picks the mirror-symmetric configuration, which is an endpoint, not a new number. −1 is automatic (doc 125), so it carries no information.
+
+**Translation and assumptions.** The doc lists exactly how the three-cone / three-zero setup maps into the borrowed framework (checked two ways). It also lists every assumption the framework adds that Shawn's idea does not need: the orientifold, N=1 supersymmetry, the specific flux quanta, smeared sources, type IIA instead of the M-theory lift, the local open-string Kähler potential, and classical W only. Each conclusion is tied to the assumptions it uses.
+
+**Verdict.** ENDPOINT_ONLY within BGK/DGKT. Not significant. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 129; nothing is closed)
+1. **Frameworks without the borrowed assumptions:** the M-theory G2/ALC description directly (no orientifold, no smeared sources), localized-source flux solutions, and non-supersymmetric settings. The doc 129 result does not reach these.
+2. The fully backreacted crossing (doc 124, E1), and the far-region assumption (doc 121).
+3. The periodic / multi-branched open-string Kähler potential (Carta–Marchesano–Staessens–Zoccarato, 1606.00508): other symmetric brane positions on other flux branches.
+4. Position lifting by worldsheet instantons or backreaction (Marchesano–Regalado–Zoccarato, 1410.0209), and matter vevs through the triangle Yukawa coupling.
+5. Orbifolds without DGKT's second Z3, where fluxes couple to the brane position directly.
+6. Orbifolds with N=2 sectors (position-dependent loop corrections).
+7. Higher orders in the circle size (ε², ε³).
 8. A richer three-zero structure (metric or twistor norm; doc 123).
