@@ -46,6 +46,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 134 | Dorey's additive constant fixed in the compact model. With the gauge coupling τ = T0 and S-duality acting on T0 (assumed), modularity forces C = 0. Then W = 0 only at isolated j = 1728 couplings, where the gluino condensate keeps the T0 F-term nonzero. No supersymmetric W = 0 vacuum at finite volumes, so the all-three-masses vacua run away back to the doc 132 situation. | W = 0 vacuum excluded within the framework (S-duality assumed); doc 125 stays parked |
 | 135 | The tuned-coincidence slice. The gauge-coupling torus (T0) and the brane torus (T1) have the same shape on a codimension-1 slice. There, the brane-circle half period lands on Dorey's Higgs point (x = −1) for only 2 of the 6 ways to identify the tori; the other 4 land on the two confining vacua. No orbifold symmetry exchanges the T0 and T1 cycles, and the volumes run through the slice. | shape coincidence only; not a physical selection; doc 125 stays parked |
 | 136 | Doc 124 E1, the fully backreacted two-brane crossing. It is exactly known in the conical regime: Atiyah–Witten's G2 cone on CP³ reduces to two D6-branes crossing at the 60° supersymmetric angles, and its Bryant–Salamon smoothing gives the recombined S²×R brane. The doc 124 probe branches match these: C = 0 is the crossing (the cone), C < 0 is the recombination (the smoothing). The finite-circle (ALC) interpolation is still not built. | conical limit exact; E1 proper open; doc 125 stays parked |
+| 137 | E1 proper, the crossing with a finite circle at infinity. No ODE reduction: the most symmetry possible, U(1)×Sp(1), leaves a 3-variable PDE. As stated, E1 is outside the FHN ALC class, because the branes (where the circle collapses) run to infinity. The 1/R expansion about the Atiyah–Witten cone is set up: the finite circle is a rate-2 mode. Matching needs a U(1)×Sp(1)-invariant rate-2 G2 deformation of C(CP³); that is not decided here, and it is a free next step. Paid compute is not needed yet; only the final full solve is costed (about $20–150 per attempt), and nothing was started. | structure mapped, not decided; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -427,4 +428,25 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 3. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞. Queued.
 4. **E1 proper:** the finite-circle (ALC) interpolation of the crossing; the three-brane analogue (cone on SU(3)/U(1)²) at finite circle.
 5. U-dualities exchanging the T0 and T1 cycles; the S-duality assumption behind C = 0 (doc 134); non-supersymmetric minima.
+6. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
+
+## Update, doc 137: E1 proper, the crossing with a finite circle (December 2026)
+
+**What was asked.** Shawn's top priority: the two-brane crossing with a *finite* M-theory circle at infinity, attacked with free methods only (ODE reduction, the FHN ALC theory, and perturbing the Atiyah–Witten cone).
+
+**What came out** (each result checked two ways):
+- **No shortcut to ODEs.** Keeping the circle allows at most a 4-dimensional symmetry, so the problem stays a PDE in 3 variables.
+- **The standard ALC theory doesn't cover it as stated.** FHN's theory assumes the circle never shrinks far away. Here it shrinks along branes that go out to infinity. It would need extending, or a variant with compact branes.
+- **The small-crossing expansion is set up.** The finite circle shows up as one clean correction of size (r/κ)², checked against Taub-NUT and against our doc 124 probe.
+- **What decides it next (free):** whether the cone on CP³ has the right kind of rate-2 deformation with the reduced symmetry. That is a representation-theory calculation, not a compute job.
+- **Cost if we ever go all the way:** only the final 3-variable nonlinear solve might need paid compute. That is about $20–150 per attempt in the cloud, and only worth it after the free steps. Nothing paid was started.
+
+**Verdict.** Structure mapped; E1 proper is not decided. Not significant. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 137; nothing is closed)
+1. **E1 proper, next free step:** the rate-2 deformation (indicial-root) test on the cone on CP³ with U(1)×Sp(1) symmetry. After that, extend ALC theory to branes reaching infinity, or use a compact-brane variant with net brane charge. The full solve is costed; ask before any paid run.
+2. **A dynamically fixed fourth point** that survives a supergravity check (doc 138, next).
+3. **A smooth, resolved compact G2 version** (Joyce resolution or twisted connected sum). Queued (doc 139).
+4. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞ (doc 140), with an optional hyperreal reading kept separate.
+5. The three-brane analogue (cone on SU(3)/U(1)²) at finite circle; U-dualities exchanging the T0 and T1 cycles; the S-duality assumption behind C = 0 (doc 134); non-supersymmetric minima.
 6. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
