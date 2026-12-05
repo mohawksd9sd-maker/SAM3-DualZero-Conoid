@@ -1,0 +1,291 @@
+{
+ "C0": {
+  "stack_angles_deg": [
+   [
+    90.0,
+    90.0,
+    90.0
+   ],
+   [
+    30.0,
+    30.0,
+    30.0
+   ],
+   [
+    150.0,
+    150.0,
+    150.0
+   ]
+  ],
+  "pair_angle_diffs": [
+   [
+    120.0,
+    120.0,
+    120.0
+   ],
+   [
+    60.0,
+    60.0,
+    60.0
+   ],
+   [
+    120.0,
+    120.0,
+    120.0
+   ]
+  ],
+  "calibration_phases": [
+   270.0,
+   270.0,
+   270.0
+  ],
+  "all_SLag": [
+   true,
+   true,
+   true
+  ],
+  "pass_": true,
+  "note": "same 60-degree pairwise Kahler angles as the doc 119/125 hexagonal triple; DGKT lattice puts the O6 along long lattice vectors in all three tori (BBB), doc 128 used BAA; local triple geometry identical, compact volumes differ"
+ },
+ "C1": {
+  "pullback_of_H_direction": [
+   -1.8369701987210297e-16,
+   -9.992007221626409e-16,
+   -1.5543122344752192e-15
+  ],
+  "sigma_keeps_orientation": true,
+  "pass_": true
+ },
+ "C2": {
+  "rows": [
+   {
+    "f0h3": -2,
+    "N_mobile": 0,
+    "susy_sign_ok": true,
+    "ten_d_minimum": {
+     "D": -0.19652130775945362,
+     "v": 1.290994447172111,
+     "V": -0.23528373828210059
+    }
+   },
+   {
+    "f0h3": -1,
+    "N_mobile": 1,
+    "susy_sign_ok": true,
+    "ten_d_minimum": {
+     "D": -0.8896684936109185,
+     "v": 1.2909944441486279,
+     "V": -0.014705233642631273
+    }
+   },
+   {
+    "f0h3": 0,
+    "N_mobile": 2,
+    "susy_sign_ok": false,
+    "ten_d_minimum": null
+   },
+   {
+    "f0h3": 1,
+    "N_mobile": 3,
+    "susy_sign_ok": false,
+    "ten_d_minimum": null
+   },
+   {
+    "f0h3": 2,
+    "N_mobile": 4,
+    "susy_sign_ok": false,
+    "ten_d_minimum": null
+   },
+   {
+    "f0h3": 3,
+    "N_mobile": 5,
+    "susy_sign_ok": false,
+    "ten_d_minimum": null
+   }
+  ],
+  "allowed_N_mobile_with_vacuum": [
+   0,
+   1
+  ],
+  "hidden_brane_B_allowed": false,
+  "pass_": true
+ },
+ "C3": {
+  "Jc_squared_on_sweep_chain": {
+   "w1w2": 0.0,
+   "w1w3": 0.0,
+   "w2w3": 0.0
+  },
+  "m_ja": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ]
+  ],
+  "mixed_forms_survive": false,
+  "pass_": true
+ },
+ "C4": {
+  "corners": 3,
+  "distinct": true,
+  "sides_on_distinct_covering_branes": true,
+  "area": 0.05196152422706633,
+  "area_over_3sqrt3_y2": 1.0000000000000002,
+  "reading": "three corners at brane intersections: a Yukawa-type disk (needs intersection matter), not a W for the position alone",
+  "pass_": true
+ },
+ "C5": {
+  "n_solutions": 8,
+  "max_abs_u": 5.327689637546158e-14,
+  "analytic": {
+   "v": 2.23606797749979,
+   "n": 8.944271909999161,
+   "ImW": 8.944271909999161
+  },
+  "numeric": {
+   "v": [
+    2.23606797749979,
+    2.23606797749979,
+    2.2360679774997894
+   ],
+   "n": 8.944271909999157,
+   "b": [
+    -9.002534896191869e-20,
+    1.3510722725476922e-17,
+    -1.3623821066800776e-17
+   ],
+   "u": -5.224572556518586e-16,
+   "W": [
+    -1.5395979037290469e-18,
+    8.944271909999156
+   ]
+  },
+  "m2L2": [
+   -2.0,
+   0.0,
+   10.0,
+   10.0,
+   10.0,
+   18.0,
+   18.0,
+   18.0,
+   70.0,
+   88.0
+  ],
+  "V0": -0.0033541019662496827,
+  "u_mode_m2L2_direct": -2.0000226088867508,
+  "w_mode_m2L2_direct": 0.0,
+  "wrong_sign_susy_solutions": 0,
+  "pass_": true
+ },
+ "C6": {
+  "critical_points": [
+   {
+    "start_u": 0.0,
+    "u": 0.0,
+    "v": [
+     2.23606798,
+     2.23606798,
+     2.23606798
+    ],
+    "n": 8.94427191,
+    "V0": -0.0033541019662496735,
+    "m2L2": [
+     -2.0,
+     0.0,
+     10.0,
+     18.0,
+     18.0,
+     18.0,
+     40.0,
+     40.0,
+     40.0,
+     70.0
+    ],
+    "BF_stable": true,
+    "susy": false
+   },
+   {
+    "start_u": 0.0,
+    "u": 0.0,
+    "v": [
+     2.23606798,
+     2.23606798,
+     2.23606798
+    ],
+    "n": 8.94427191,
+    "V0": -0.0033541019662496814,
+    "m2L2": [
+     -2.0,
+     0.0,
+     10.0,
+     18.0,
+     18.0,
+     18.0,
+     40.0,
+     40.0,
+     40.0,
+     70.0
+    ],
+    "BF_stable": true,
+    "susy": false
+   }
+  ],
+  "all_at_u0": true,
+  "pass_": true
+ },
+ "C7": {
+  "susy": {
+   "tracked_to_u": 4.0,
+   "monotone": "decreasing",
+   "n_points": 17,
+   "V_first_last": [
+    -0.0033541019662496883,
+    -0.0039383008594056496
+   ],
+   "other_critical_point_found": false
+  },
+  "non_susy": {
+   "tracked_to_u": 1.7,
+   "monotone": "increasing",
+   "n_points": 35,
+   "V_first_last": [
+    -0.0033541019662496814,
+    -0.0026836506391541247
+   ],
+   "other_critical_point_found": false
+  },
+  "pass_": true,
+  "caveat": "quadratic open-string K is a local form; the true position lives on a circle (multi-branched, Carta-Marchesano-Staessens-Zoccarato); periodic completion not computed"
+ },
+ "readout": {
+  "a_over_scale": -5.224572556518586e-16,
+  "triangle_collapses": true,
+  "cross_ratio_status": "degenerate (three corners coincide; the a/D ratio of doc 127 has no D: the hidden brane is excluded)",
+  "special_hits": [],
+  "specials_tested": [
+   "1/2",
+   "-1",
+   "2",
+   "e^{i pi/3}"
+  ],
+  "three_zero_readout": "a = 0 is the fixed point of the doc 123 mirror (the +0 <-> -0 swap acts as a -> -a); our own test, not decided by BGK/DGKT"
+ },
+ "verdict": {
+  "outcome": "ENDPOINT_ONLY",
+  "all_checks_pass": true,
+  "significant": false,
+  "wording": "special interior cross-ratio not found within the BGK/DGKT framework"
+ }
+}

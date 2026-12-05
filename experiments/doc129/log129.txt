@@ -1,0 +1,10 @@
+doc 129 results (originator: Shawn Dykes)
+C0 translation: stacks [[90.0, 90.0, 90.0], [30.0, 30.0, 30.0], [150.0, 150.0, 150.0]], pair angle diffs [[120.0, 120.0, 120.0], [60.0, 60.0, 60.0], [120.0, 120.0, 120.0]], SLag [True, True, True]: True
+C1 Freed-Witten: H pull-backs [-1.8369701987210297e-16, -9.992007221626409e-16, -1.5543122344752192e-15], sigma keeps orientation True: True
+C2 tadpole: f0h3=-2 N_mob=0 susy_sign=True vacuum=yes; f0h3=-1 N_mob=1 susy_sign=True vacuum=yes; f0h3=0 N_mob=2 susy_sign=False vacuum=no; f0h3=1 N_mob=3 susy_sign=False vacuum=no; f0h3=2 N_mob=4 susy_sign=False vacuum=no; f0h3=3 N_mob=5 susy_sign=False vacuum=no -> allowed N_mob [0, 1]: True
+C3 classical open W: Jc^2 on chain {'w1w2': np.float64(0.0), 'w1w3': np.float64(0.0), 'w2w3': np.float64(0.0)}, m_ja max 0.0, mixed forms survive False: True
+C4 triangle: 3 corners, area/(3 sqrt3 y^2) = 1.000000000000: True
+C5 SUSY AdS: 8 solutions from offset starts, max |u| = 5.33e-14; v = [2.23606797749979, 2.23606797749979, 2.2360679774997894] (analytic 2.2360679775); n = 8.9442719100 (analytic 8.9442719100); ImW = 8.9442719100 (analytic 8.9442719100); m^2L^2 = [-2.0, 0.0, 10.0, 10.0, 10.0, 18.0, 18.0, 18.0, 70.0, 88.0]; position mode -2.00002 (expect -2), Wilson line 0.00e+00 (expect 0); wrong-sign SUSY solutions 0: True
+C6 non-SUSY branch: critical points [{'start_u': 0.0, 'u': 0.0, 'v': [2.23606798, 2.23606798, 2.23606798], 'n': 8.94427191, 'V0': -0.0033541019662496735, 'm2L2': [-2.0, 0.0, 10.0, 18.0, 18.0, 18.0, 40.0, 40.0, 40.0, 70.0], 'BF_stable': True, 'susy': False}, {'start_u': 0.0, 'u': 0.0, 'v': [2.23606798, 2.23606798, 2.23606798], 'n': 8.94427191, 'V0': -0.0033541019662496814, 'm2L2': [-2.0, 0.0, 10.0, 18.0, 18.0, 18.0, 40.0, 40.0, 40.0, 70.0], 'BF_stable': True, 'susy': False}]: True
+C7 reduced V*(u): SUSY branch tracked to u = 4.0 (decreasing), non-SUSY tracked to u = 1.7 (increasing); other critical point found: False: True
+readout: triangle collapses True; special hits none; outcome ENDPOINT_ONLY; all checks pass True
