@@ -34,6 +34,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 122 | The next correction in the small-circle approximation: no obstruction. Hexagonal brane pairs bend (kink) at their meeting point, but in the triangle the bends cancel far away. The three cone-point obstructions are harmless, so the +1 survives (still conditional). | computed / argued under stated assumptions |
 | 123 | Does the three-zero picture force the triple point? It fits it exactly but forces nothing: the three-fold symmetry and the π/3 angles come from standard geometry, it sets no scale, and the 3 is a lattice choice. | computed; not significant |
 | 124 | The two-brane crossing at finite circle size: the far-field kink of 3/16 is reproduced, but matching forces it; the core itself is a hard 3D problem and was not solved within budget. | computed; inconclusive |
+| 125 | Search for a fourth special point: natural ones exist (−1 and e^{iπ/3}), but every one is automatic or just repeats the 60° angle; the +1 ratio is not pinned. | computed; not significant |
 
 ## What was ruled out
 
@@ -138,3 +139,17 @@ Every doc lists its own assumptions and failures. Tests for docs 88–120 run wi
 - **Near the crossing the kink is smoothed out** over about half a circle size: the brane meets the other brane at a right angle, then turns to 60°.
 
 **Verdict.** The crossing exists at probe level. The full version, with both branes pulling on each other, is still open; it needs mathematics (a well-posed formulation of the full 3D equations) that is not yet available. Doc 122 is partly upgraded. Not significant on its own.
+
+## Update, doc 125: the fourth special point (December 2026)
+
+**What was asked.** Three points can always be moved to 0, 1, ∞, so they carry no numbers. Does the geometry single out a *fourth* point whose position (cross-ratio) pins something down?
+
+**What came out.**
+- **Yes, natural fourth points exist.**
+  - The mirror's second fixed point gives the classic value −1.
+  - The three-fold symmetry points give e^{±iπ/3}.
+  - The branch point of the Calabi–Yau phase gives e^{iπ/3} exactly at the 60° angle.
+- **None of them pins anything new.** The first two take the same value for every configuration, so they are automatic. The third just repeats the 60° supersymmetry condition already found in doc 123.
+- **The +1 ratio (displacement over circle size) is not pinned.** Any fourth point that involves it is an arbitrary choice, and nothing computed so far selects a value.
+
+**Verdict.** Not significant. Pinning the +1 would need a new physical ingredient, such as a potential for the modulus, not a new point.

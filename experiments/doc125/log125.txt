@@ -1,0 +1,8 @@
+doc 125 results (three-zero picture: Shawn Dykes)
+F1 mirror fixed point x=-1: CR (-1-0j), j 1728.0; same for all beta (max dev 1.1e-15) -> tautological
+F2 Z3 points: CR ['(0.5-0.866025403784j)', '(0.5+0.866025403784j)'], |j| [3.133398622996358e-44, 1.6420473762394248e-44]; same for all beta (dev 3.2e-15) -> tautological
+F3 CY phase branch point w=0: CR = -exp(-2i beta) (err 1.1e-15); hex CR (0.5+0.866025403784j) (e^{i pi/3}), j=0 iff sin 3beta = 0: True -> re-encodes SL pi/3
+F4 probe core tangent theta=pi/2 = F1 (probe artefact)
+F5 CP3 triangle+centroid CR (0.5+0.866025403784j) (e^{i pi/3}) for every a; radial CR kappa/d free in a/eps; offset/core 8/3 (j=2091.54, not special)
+F6 I = sin^3(pi/3): True
+fourth point exists: yes (canonical F1/F2/F3); pins anything new: no; a/eps pinned: no; significant: no; all checks pass: True
