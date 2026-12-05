@@ -1,0 +1,75 @@
+{
+ "symbolic": {
+  "omega0_pullback": [
+   "0",
+   "0",
+   "0"
+  ],
+  "Omega_equals_pm_AB2": true,
+  "sign": "+",
+  "Re_identity_residual": "0",
+  "pass_": true
+ },
+ "numeric_kappa1": {
+  "kappa": 1.0,
+  "ode_vs_closed_rel_err": 3.44667227176653e-11,
+  "far_offsets": [
+   0.3692092890298255,
+   0.3749391270130218,
+   0.3749993906239979,
+   0.375
+  ],
+  "target": 0.375,
+  "near_core_a_over_b32_times_2sqrtk": [
+   0.9999996000002535,
+   0.9999960000253332,
+   0.999960002533149
+  ],
+  "tangent_angle_deg_at_b": {
+   "1e-6": 89.97135212408993,
+   "1e-3": 89.09451171513174,
+   "1": 69.47337559167485,
+   "1e3": 60.01858082553614,
+   "1e6": 60.00001860732347
+  },
+  "C_minus_0p1_turning_point_b": 0.9099059762495746,
+  "max_offset": 0.375
+ },
+ "numeric_kappa_half": {
+  "kappa": 0.5,
+  "ode_vs_closed_rel_err": 1.686568264914869e-11,
+  "far_offsets": [
+   0.1860207556990261,
+   0.18748477433837252,
+   0.1874998476705514,
+   0.1875
+  ],
+  "target": 0.1875,
+  "near_core_a_over_b32_times_2sqrtk": [
+   0.9999992000010135,
+   0.9999920001013319,
+   0.9999200101318583
+  ],
+  "tangent_angle_deg_at_b": {
+   "1e-6": 89.95948580493663,
+   "1e-3": 88.72006401711418,
+   "1": 66.11975598863732,
+   "1e3": 60.00929701922218,
+   "1e6": 60.00000930366843
+  },
+  "C_minus_0p1_turning_point_b": 0.8215717705174598,
+  "max_offset": 0.1875000074505806
+ },
+ "series": {
+  "order_kappa_offset": "3/8",
+  "far_offset": "3*kappa/8",
+  "pass_": true
+ },
+ "P0": true,
+ "P1": true,
+ "P2": true,
+ "P3": true,
+ "outcome": "PROBE_EXISTS",
+ "E1_full_core": "still open (unchanged)",
+ "significant": false
+}

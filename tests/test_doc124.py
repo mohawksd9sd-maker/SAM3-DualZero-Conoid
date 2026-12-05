@@ -23,3 +23,25 @@ def test_far_field_kink_is_three_sixteenths():
 def test_outcome():
     r = C.run()
     assert r["outcome"] == "INCONCLUSIVE" and not r["significant"]
+
+
+# --- addendum: probe-level core solve (usage limit lifted) ---
+import probe124 as P  # noqa: E402
+
+
+def test_probe_reduction_exact():
+    s = P.symbolic()
+    assert s["pass_"] and s["omega0_pullback"] == ["0", "0", "0"]
+
+
+def test_probe_far_field_and_core():
+    n = P.numeric(0.5)                          # kappa = eps q with eps = 1, q = 1/2
+    assert n["ode_vs_closed_rel_err"] < 1e-8
+    assert abs(n["far_offsets"][-1] - 3 / 16) < 1e-6
+    assert n["tangent_angle_deg_at_b"]["1e-6"] > 89.9 and abs(n["tangent_angle_deg_at_b"]["1e6"] - 60) < 1e-3
+    assert P.series()["pass_"]
+
+
+def test_probe_outcome():
+    r = P.run()
+    assert r["outcome"] == "PROBE_EXISTS" and r["E1_full_core"].startswith("still open")
