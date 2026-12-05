@@ -1,0 +1,32 @@
+{
+  "doc": 138,
+  "title": "Is anything dynamical selecting the T0 = T1 slice and the x = -1-on-Higgs identification?",
+  "originator": "Shawn Dykes",
+  "registered_before_code": true,
+  "note_on_registration": "Committed and pushed before any code for doc 138, including scratch exploration (Shawn's rule after doc 137b). Earlier docs' code was read, not run.",
+  "question": "Doc 135 found no selection of the slice T0 = gamma(T1 L / w) (and of the 2-of-6 identifications sending the brane half period x_knob = -1 to Dorey's Higgs point) within orbifold symmetries plus the doc 134 runaway. Does any dynamical ingredient select them: flux potential, gluino condensate, moduli stabilisation (KKLT / racetrack), supergravity corrections to K, or a non-SUSY uplift? Also: does a dynamically fixed fourth point (value of x = exp(2 pi i Phi / (T1 L))) survive in these supergravity frameworks?",
+  "conventions": "Fields z = (T0, T1, T2, T3, Phi), Im T > 0. L = 1, w = 1 [A, as doc 135]. Base K = -4 log(s0 - u^2/(4 v1)) - log v1 - log v2 - log v3 (doc 130). Slice: T0 = gamma(T1) for some gamma in SL(2,Z); distance to slice measured after reducing T0 and T1 to the SL(2,Z) fundamental domain. Brane half period: Phi = T1 L / 2, i.e. x = -1.",
+  "frameworks": {
+    "FA_flux": "doc 130 W = c + N0 T0 + Na Ta + ND Phi^2/T1, base K",
+    "FB_gluino": "FA plus doc 134 condensate A h(T0) e_k(T0)/(T1 T2 T3), h in {1, eta^-12}, k in {w1, w1+w2, w2}",
+    "FC_racetrack": "FA plus KKLT/racetrack in T0 and T1: A0 exp(2 pi i T0/N1) + B0 exp(2 pi i T0/N2) + A1 exp(2 pi i T1/M1)  [A: illustrative non-perturbative terms, not derived for T7/S3]",
+    "FD_corrected_K": "FB and FC with corrected K: (i) K = -3 log(Vol7 + xi), Vol7 = X^{4/3}(v1 v2 v3)^{1/3}; (ii) loop-like dK = eps * sum_i 1/s_i  [A: illustrative forms]",
+    "FE_uplift": "FB/FC/FD plus non-SUSY uplift dV = D / X^p (p in {2, 3}) [A: illustrative]"
+  },
+  "checks": {
+    "S1_symmetry": "Is the slice the fixed set of a symmetry of (K, W)? A codimension-1 slice T0 = gamma(T1) can only be a fixed set of a map exchanging the T0 and T1 directions. Way 1 (analytic): at Phi = 0 the moduli space is a product of hyperbolic planes with curvature -2/n for weight n; isometries permute only equal-curvature factors (weights 4 vs 1). Way 2 (numeric): finite-difference Gaussian curvatures of the T0 and T1 planes, and ddbar of K(swap z) - K(z) nonzero. Repeat for the corrected K of FD at sample points. Control: a symmetric model (equal weights, W symmetric) must pass as a symmetry.",
+    "S2_normal_gradient": "At >= 20 random slice points per framework with generic random parameters, compute R = |d_n V| / |grad V| for the normal direction to the slice. Selection by the potential = median R < 1e-6 in some framework. Way 1 numpy finite differences (Richardson); way 2 mpmath derivatives. Control: in the symmetric control model, R < 1e-8.",
+    "S3_vacuum_distribution": "For each framework, an ensemble of parameter sets and starts; find critical points of V (grad V = 0, both SUSY and non-SUSY), verified by the second derivative method. Distance to slice d via fundamental-domain reduction (way 1) and via |j(T0) - j(T1)| / (|j(T0)| + |j(T1)| + 1728) (way 2). Selection = fraction with d < 0.05 is >= 5x the permutation null (T0 shuffled among vacua) with >= 5 such vacua. Identification: among vacua near the slice, fraction with |x + 1| < 0.05 and the identification class sending the half period to the Higgs point; selection = >= 5x the null with >= 5 vacua.",
+    "S4_half_period": "Is x = -1 (Phi = T1 L/2) a critical point of V for generic fluxes in FB-FE, i.e. without doc 130's tuning N_D = -k N_0? Directional derivative along the half-period anti-invariant direction (doc 130 M5), two ways (finite differences, mpmath). Selection = zero for generic parameters.",
+    "S5_fourth_point": "Record the distribution of x at all S3 vacua. A dynamically fixed fourth point = a value of x (other than the automatic mirror fixed points +-1 when produced by the Phi -> -Phi symmetry) shared by >= 80% of vacua to 1e-3 while continuous parameters vary. Otherwise not found within the tested frameworks; the doc 125 fourth point stays parked, not closed."
+  },
+  "outcomes": {
+    "SELECTION_FOUND_IN_<framework>": "any of S1, S2, S3, S4 meets its selection criterion in some framework, with both ways agreeing",
+    "SELECTION_NOT_FOUND_WITHIN_TESTED_FRAMEWORKS": "no check meets its criterion in FA-FE; worded as 'selection mechanism not found within frameworks FA-FE', never as 'coincidence proven'",
+    "UNDETERMINED": "the two ways disagree, or controls fail"
+  },
+  "prediction": "SELECTION_NOT_FOUND_WITHIN_TESTED_FRAMEWORKS (expected from the 4:1 Kahler weights), but every framework is run",
+  "untested_and_kept_open": ["U-dualities / non-geometric dualities exchanging the T0 and T1 cycles", "non-geometric fluxes", "derived (not illustrative) quantum corrections for T7/S3", "landscape measures / anthropic weighting", "fully backreacted brane dynamics (door one)"],
+  "assumptions": ["[A] L = w = 1", "[A] doc 130/131 diagonal slice and N=1 supergravity", "[A] illustrative non-perturbative terms, K corrections and uplift (FC-FE)", "[A] S-duality on T0 when h = eta^-12 (doc 134)", "[A] Euclidean coordinate normal in S2 (metric normal reported alongside)"],
+  "compute": "free, local, minutes; if paid compute were needed: estimate and stop"
+}
