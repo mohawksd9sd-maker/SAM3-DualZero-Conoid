@@ -1,0 +1,23 @@
+{
+  "doc": 137,
+  "title": "E1 proper: the two-brane crossing with a finite circle at infinity - symmetry reduction, fit to the FHN ALC framework, the 1/R expansion about the Atiyah-Witten cone, and what a full answer needs",
+  "originator": "Shawn Dykes",
+  "registered_before_code": true,
+  "question": "Can the fully backreacted two-brane crossing with a finite circle at infinity be built or decided with free methods: ODE reduction, FHN ALC theory, or perturbing the Atiyah-Witten cone C(CP3) in 1/R?",
+  "literature": "FHN 1709.04904 (verified: ALC end = principal U(1)-bundle over an exterior region of a cone, Thm 1.1(ii); Dirac-type D6 singularities deferred). FHN 2604.14704 (verified: ALC Fredholm/moduli theory, symmetry extension from the asymptotic model, desingularisation of isolated conical singularities, Example 10.5 the only known CS ALC G2 space, with a C(S3 x S3) point). Atiyah-Witten hep-th/0107177 (doc 136).",
+  "checks": {
+    "R1_no_ODE": "Any metric with the finite circle must keep that circle's Killing field, so its isometries lie in the centraliser U(1) x Sp(1) (doc 136 X2). Its generic orbits on the cone are 4-dimensional, so cohomogeneity is 3 and no ODE reduction exists. Two ways: numeric orbit rank at random points of CP3 and a dimension count.",
+    "R2_FHN_fit": "E1's circle-fixed set (two R3's) is non-compact, so outside every compact set the U(1) action is not free and the end is not a principal bundle: E1 is outside the FHN ALC class as stated. Two ways: topology (unbounded fixed set) and the explicit far-region model (circle length -> 0 near a brane at any distance along it).",
+    "R3_finite_circle_mode": "In the inner region (r << kappa) the finite circle enters as a deformation of relative size (r/kappa)^2: relative rate 2 in M-theory radius (rate 1 in the IIA distance rho). Two ways: exact Taub-NUT vs flat R4, and the doc 124 probe integral G(b) series (relative correction ~ b/kappa ~ r^2/kappa^2).",
+    "R4_necessary_condition": "Matched asymptotics needs a U(1) x Sp(1)-invariant, non-Sp(2)-invariant homogeneous infinitesimal G2 deformation of C(CP3) at relative rate 2. Record whether this is decided here (expected: not decided; it needs the spectrum of the G2 deformation operator on the nearly-Kahler CP3 in that sector).",
+    "R5_cost": "If a full answer needs paid compute, state which part and estimate cost; start nothing paid."
+  },
+  "outcomes": {
+    "E1_BUILT": "a solution or a decisive obstruction found",
+    "E1_STRUCTURE_MAPPED_NOT_DECIDED": "R1-R3 pass; R4 identified but not decided; costed plan given",
+    "UNDETERMINED": "checks disagree"
+  },
+  "prediction": "E1_STRUCTURE_MAPPED_NOT_DECIDED",
+  "assumptions": ["[A] near the crossing the geometry is the Atiyah-Witten cone", "[A] the finite circle is the only deformation sourced at leading order", "[D] FHN statements as verified"],
+  "compute": "free, local, seconds"
+}
