@@ -1,0 +1,44 @@
+{
+ "R1": {
+  "SO3_orbit_dim_generic": 3,
+  "on_L0": 2,
+  "on_L1": 2,
+  "at_origin": 0,
+  "generic_orbit_dim_with_circle": 4,
+  "cohomogeneity_7d": 3,
+  "IIA_base_quotient_dim": 3,
+  "IIA_invariants": [
+   "|x|^2",
+   "|y|^2",
+   "x.y"
+  ],
+  "symmetry": "SO(3)_diag x U(1)_circle (centralizer of the circle in Sp(2) for C(CP3) is U(1) x Sp(1))",
+  "ODE_reduction": false,
+  "pass_": true
+ },
+ "F1": {
+  "general_solution": "C1 + C2/t - sqrt(3)*I*q*t/3",
+  "kink_coefficient": "sqrt(3)*I*q/3",
+  "c_value": "3/16",
+  "c_float": 0.1875,
+  "target": 0.1875,
+  "I_hex_from_doc122": 0.6495190529585988,
+  "I_exact": 0.649519052838329,
+  "integration_constants": [
+   "C1",
+   "C2"
+  ],
+  "ode_residual": "0",
+  "core_can_change": "only the constant A and the decaying B/|t| term (SO(3) forbids translations)",
+  "note": "the 3/16 kink is fixed by the far-field source alone; any core with this symmetry reproduces it",
+  "pass_": true
+ },
+ "E1": {
+  "status": "not decided",
+  "reason": "nonlinear G2 equations of cohomogeneity 3 (R1), with the circle collapsing on two intersecting 3-planes and a C(CP3) cone point at the centre; no known ansatz reduces it to ODEs. The only known CS-ALC G2 example (FHN26 Ex. 10.5) has a C(S3xS3) point. A construction would need an iterative nonlinear 3D solve (Newton on a cohomogeneity-3 grid with singular boundary conditions), which is the long hunt the budget rule excludes.",
+  "core_scale": "epsilon * q (where the single-brane correction eps*h1 = eps*q/rho reaches 1)",
+  "pass_": false
+ },
+ "outcome": "INCONCLUSIVE",
+ "significant": false
+}
