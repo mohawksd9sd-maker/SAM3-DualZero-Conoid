@@ -1,0 +1,14 @@
+T1[m1_translation] face mu: quad 0.0000 closed -0.0000 | main nu: quad -2.0000 closed -2.0000 | quad vs closed max rel 3.33e-15 | pass True
+T1[m2_tilt] face mu: quad 1.0000 closed 1.0000 | main nu: quad -1.0000 closed -1.0000 | quad vs closed max rel 3.35e-15 | pass True
+T1[m3] face mu: quad 2.0000 closed 2.0000 | main nu: quad 0.0000 closed 0.0000 | quad vs closed max rel 3.84e-15 | pass True
+T1[control_nonharmonic_t1^4] face mu: quad 2.8858 closed 3.0000 | main nu: quad 1.0000 closed 1.0000 | quad vs closed max rel 4.20e+01 | pass True
+T1 face roots regular [0, 1, 2, 3, 4], singular [-2, -3, -4, -5]; window mu in (-1.0, 1.0) holds [0]; modes per brane 3, total 9 (doc 121: 9); root-free face weights (-2, 0)
+T2[TN] extended D 100..300 ratio to Gauss law: face [1.0232, 1.0155, 1.0102, 1.0074] transverse [0.9805, 0.9868, 0.991, 0.993]
+T2[TN_V=1+q/r] QV 48.54038; slopes: face_r=0.5 -4.050, face_r=1.5 -4.039, diagonal -3.987, transverse_s=0 -3.957; ratio to Gauss-law amplitude at D=100: face_r=0.5 1.0232, face_r=1.5 1.0225, diagonal 0.9947, transverse_s=0 0.9805 [0.9 s, 142884 unknowns]
+T3[TN_V=1+q/r] f*flux on S_D: tube slope -7.100, rest slope -3.990; tube/rest at D=20,100: 2.95e-03, 1.97e-05; flux/(-QV) 1.0010, 1.0010, 1.0010, 1.0010, 1.0010
+T2[flat_control_V=1] QV 31.03494; slopes: face_r=0.5 -3.999, face_r=1.5 -3.994, diagonal -4.000, transverse_s=0 -4.000; ratio to Gauss-law amplitude at D=100: face_r=0.5 0.9998, face_r=1.5 0.9994, diagonal 0.9998, transverse_s=0 0.9999; flat exact max rel err 7.02e-04 [0.8 s, 142884 unknowns]
+T3[flat_control_V=1] f*flux on S_D: tube slope -6.999, rest slope -3.999; tube/rest at D=20,100: 1.70e-03, 1.36e-05; flux/(-QV) 1.0011, 1.0010, 1.0010, 1.0010, 1.0010
+T2[AC_control_V=q/r] QV 17.50544; slopes: face_r=0.5 -4.997, face_r=1.5 -4.990, diagonal -4.841, transverse_s=0 -2.494; ratio to Gauss-law amplitude at D=100: face_r=0.5 0.0471, face_r=1.5 0.0471, diagonal 0.2486, transverse_s=0 831.0578 [5.1 s, 373321 unknowns]
+T3[AC_control_V=q/r] f*flux on S_D: tube slope -8.998, rest slope -2.523; tube/rest at D=20,100: 1.75e-06, 5.23e-11; flux/(-QV) 1.0009, 1.0009, 1.0009, 1.0009, 1.0009
+T2 pass True | flat control True | AC control differs as required True | T3 pass True
+OUTCOME WINDOW_EXISTS_AND_TUBE_TERMS_VANISH runtime 7.2 s
