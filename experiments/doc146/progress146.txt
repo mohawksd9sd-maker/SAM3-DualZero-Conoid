@@ -1,0 +1,47 @@
+2026-12-05 17:04:25 CST doc146: criteria committed locally 2dbd1c7
+2026-12-05 17:06:13 CST doc146 N1: {'kappa': (-0.9999999999999996+9.707088485596808e-17j), 'residual': 1.1407382711952795e-15, 'n_jets': 24, 'teeth_min_rel_v': 0.02825503225544599}
+2026-12-05 17:06:22 CST doc146 sector (0, 0) cas=0: N2=1.8e-15 Tproj=1.8e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (2, 0) cas=12: N2=1.8e-15 Tproj=2.4e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (4, 0) cas=32: N2=1.9e-15 Tproj=2.5e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (6, 0) cas=60: N2=1.7e-15 Tproj=2.4e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (8, 0) cas=96: N2=1.2e-15 Tproj=2.7e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (10, 0) cas=140: N2=2.1e-15 Tproj=2.4e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (0, 2) cas=20: N2=1.3e-15 Tproj=1.4e-15 H_i=True H_ii=True grey=False excess={'1': 1} m={'1': 1} (0s)
+2026-12-05 17:06:22 CST doc146 sector (2, 2) cas=40: N2=1.9e-15 Tproj=2.8e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (4, 2) cas=68: N2=3.0e-15 Tproj=1.7e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (6, 2) cas=104: N2=2.0e-15 Tproj=1.7e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (8, 2) cas=148: N2=2.9e-15 Tproj=1.6e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (0, 4) cas=56: N2=1.4e-15 Tproj=1.1e-15 H_i=True H_ii=True grey=False excess={'4': 1} m={'4': 1} (0s)
+2026-12-05 17:06:22 CST doc146 sector (2, 4) cas=84: N2=1.6e-15 Tproj=2.5e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:22 CST doc146 sector (4, 4) cas=120: N2=2.4e-15 Tproj=1.5e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:23 CST doc146 sector (6, 4) cas=164: N2=2.3e-15 Tproj=1.4e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:23 CST doc146 sector (0, 6) cas=108: N2=1.6e-15 Tproj=9.0e-16 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:23 CST doc146 sector (2, 6) cas=144: N2=1.5e-15 Tproj=1.5e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:23 CST doc146 sector (4, 6) cas=188: N2=2.6e-15 Tproj=1.3e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:23 CST doc146 sector (0, 8) cas=176: N2=1.6e-15 Tproj=7.7e-16 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:24 CST doc146 sector (2, 8) cas=220: N2=1.6e-15 Tproj=1.4e-15 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:24 CST doc146 sector (0, 10) cas=260: N2=2.0e-15 Tproj=5.4e-16 H_i=True H_ii=True grey=False excess={} m={} (0s)
+2026-12-05 17:06:24 CST doc146 stage sectors complete
+2026-12-05 17:08:24 CST doc146 eigs (0, 0): finite eigenvalues [(-4.0, -0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (2, 0): finite eigenvalues []; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (4, 0): finite eigenvalues [(-9.17890835, -0.0), (2.17890835, -0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (6, 0): finite eigenvalues [(-11.26208735, -0.0), (4.26208735, 0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (8, 0): finite eigenvalues [(-13.31070844, 0.0), (6.31070844, 0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (10, 0): finite eigenvalues [(-15.34271928, -0.0), (8.34271928, -0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (0, 2): finite eigenvalues [(-8.0, 0.0), (1.0, 0.0)]; positive integers [1]
+2026-12-05 17:08:24 CST doc146 eigs (2, 2): finite eigenvalues [(-9.84428877, -0.0), (2.84428877, 0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (4, 2): finite eigenvalues [(-11.76135582, 0.0), (4.76135582, 0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (6, 2): finite eigenvalues [(-13.71028893, 0.0), (6.71028893, 0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (8, 2): finite eigenvalues [(-15.67579566, 0.0), (8.67579566, -0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (0, 4): finite eigenvalues [(-11.0, 0.0), (4.0, -0.0)]; positive integers [4]
+2026-12-05 17:08:24 CST doc146 eigs (2, 4): finite eigenvalues [(-12.67877988, -0.0), (5.67877988, 0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (4, 4): finite eigenvalues [(-14.4658561, 0.0), (7.4658561, -0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (6, 4): finite eigenvalues [(-16.31600562, 0.0), (9.31600562, -0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (0, 6): finite eigenvalues [(-13.90432602, 0.0), (6.90432602, -0.0)]; positive integers []
+2026-12-05 17:08:24 CST doc146 eigs (2, 6): finite eigenvalues [(-15.51041215, -0.0), (8.51041215, 0.0)]; positive integers []
+2026-12-05 17:08:25 CST doc146 eigs (4, 6): finite eigenvalues [(-17.22042273, 0.0), (10.22042273, -0.0)]; positive integers []
+2026-12-05 17:08:25 CST doc146 eigs (0, 8): finite eigenvalues [(-16.77591805, 0.0), (9.77591805, 0.0)]; positive integers []
+2026-12-05 17:08:25 CST doc146 eigs (2, 8): finite eigenvalues [(-18.34082208, 0.0), (11.34082208, 0.0)]; positive integers []
+2026-12-05 17:08:25 CST doc146 eigs (0, 10): finite eigenvalues [(-19.6322658, 0.0), (12.6322658, 0.0)]; positive integers []
+2026-12-05 17:08:25 CST doc146 stage eigs complete
+2026-12-05 17:09:32 CST doc146 assemble: outcome PROVEN_CONDITIONAL_ON_H checks {'N1': True, 'N2': True, 'H': True, 'C1': True, 'C2': True}
