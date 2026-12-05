@@ -1,0 +1,24 @@
+{
+  "doc": "145 (addendum: level 5)",
+  "originator": "Shawn Dykes",
+  "registration_note": "Add-only addendum to criteria145.json (commit 4246b91). Registered and pushed before ANY level-5 code, scratch included. Doc 145 (commits 1290e22, 27c2348, 2b02d74) reached SURVIVES_ORDER_4 and deferred level 5 for memory. Nothing in criteria145.json is changed; the two run-2 settings that were disclosed as not pre-registered (zero-source rule, contour settings) are now pre-registered here for level 5.",
+  "question": "Level 5 of the doc-145 main mode (irrep (2,2), rate lambda1 = (-7+sqrt129)/2, U(2)-invariant, S3-even): is there a rate-5*lambda1 = 10.894545 eta_5 with d eta_5 = 0 and d(Theta'(eta_5) + S_5) = 0, S_5 = t^5 coefficient of Theta(phi_C + sum_{k<=4} t^k eta_k), using the committed-method eta_1..eta_4 (run 2)? Source sectors: irreps (j,j), j = 0..10.",
+  "new_code_only_for_memory": "Irreps (9,9) and (10,10) (dims 1000, 1331) are built inside Sym^j C^3 (x) Sym^j conj(C^3) with sparse generators, as the kernel of the SU(3)-invariant contraction sum_i a_i (x) b_i computed weight block by weight block (no dense 4356x4356 Casimir). Validation BEFORE use: for (j,j), j = 1..6, the new construction must give the same dimension, Casimir 4j^2+8j (to 1e-9), and the same Hom_T dimensions and d-spectrum (eigenvalues of d0^* d0 on Hom_T(V, Lambda^0) and the mu list on coclosed 2-forms, to 1e-8) as the doc-145 construction. Irreps (j,j), j <= 8, are reused from the doc-145 run-2 work files unchanged.",
+  "method": "identical to doc 145 stage B run 2: way 1 = 60 samples (seed 1), exact power series of Hitchin's map, least-squares fit, lstsq + left-null (SVD); way 2 = independent 70 samples (seed 2), separately coded Hitchin map, Cauchy contour with N = 64 vs 128 points, radius rho with sum_k rho^k max|eta_k| = 0.3, QR range test.",
+  "rules": {
+    "zero_source": "a sector whose projected source satisfies |D4 s| <= 1e-9 |D4| |s| is 'already closed' (doc 145 disclosure 1); reported with its relative size, and the gap to the other sectors is reported",
+    "solvable": "both way-1 residuals <= 1e-8; obstructed if both >= 1e-6; in between or ways disagreeing -> UNDETERMINED",
+    "fit": "relative fit residual <= 1e-10 both ways",
+    "two_ways": "projected source coefficients way 1 vs way 2 max relative difference <= 1e-9 (a value in (1e-9, 1e-7] is reported as a precision deviation, not hidden); contour N vs 2N <= 1e-10; identical solvability verdicts in every sector",
+    "log": "if a sector has no homogeneous solution, try r^{5 lambda1}(A + log r B); if it solves: SURVIVES_WITH_LOG_5"
+  },
+  "resonance_check": "report kernel/cokernel dimensions per sector; a genuine closed+coclosed mode at rate 10.894545 in a reached sector would be a resonance; none is predicted (rates (-7+sqrt(1+4mu))/2 with mu = 15.894545*14.894545 = 236.75 would need that exact Laplacian eigenvalue).",
+  "controls": {
+    "K1": "random sources fail in every level-5 sector (min residual >= 1e-4)",
+    "K2": "the doc-145 S3-even pure-gauge mode (rate 1.684658, (2,2)) at level 5: homogeneous-solvable in every sector, way 2 passes",
+    "K4": "exact scaling at level 5: solvable"
+  },
+  "outcomes": ["SURVIVES_ORDER_5", "SURVIVES_WITH_LOG_5", "OBSTRUCTED_5", "UNDETERMINED"],
+  "compute": "free, local, BLAS threads <= 2, detached with nohup, checkpoints to /workspace/sam3-3cone-progress.txt. Memory guard: a stage refuses to start if available memory < 1.5 GB (logged, not a result).",
+  "wording_rules": "A negative means only 'not found within the local formal-expansion framework at the flag-cone tip'; doors stay parked, not closed. Not called significant unless it is."
+}
