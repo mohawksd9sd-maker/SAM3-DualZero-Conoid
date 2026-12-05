@@ -42,6 +42,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 130 | The brane-position test done directly in M-theory (G2/ALC: no orientifold, no smearing). Flux through the triangle 3-sphere fixes a = 0 (supersymmetric, flat space). The doc 129 AdS mechanism does not carry over, because it needs the Romans mass. a = 0 is always a symmetric critical point. The periodic form allows one other symmetric position, the half-period point, but only with tuned flux. | computed two ways; a = 0 selected wherever a vacuum was found; doc 125 stays parked |
 | 131 | The triple placed in an explicit compact G2 orbifold, T⁷/S3 (the M-theory lift of the doc 128 orientifold). Its real periods reproduce the doc 130 model exactly on the diagonal slice. Membrane instantons do not move the vacuum off a = 0. At a = 0 a light SU(2)×SU(2) appears; with the flux mass the leftover SU(2) is asymptotically free, and its strong dynamics is not computed. Tuning for x = −1 makes the brane position flat, so x = −1 is not selected. | computed two ways; a = 0 survives at the level of W; open issue at a = 0; doc 125 stays parked |
 | 132 | Strong dynamics of the leftover SU(2) at a = 0. Exact R and flavour symmetries rule out any generated superpotential (checked two ways: symmetry/holomorphy and Dorey's exact elliptic superpotential, which vanishes with one mass). So ⟨Tr Φ₃²⟩ = 0 exactly: the knob stays at a = 0 in the full quantum theory. The origin is the conformal Leigh–Strassler point, not a runaway. The other two brane moduli stay flat. | a = 0 survives fully (rigid N=1 framework); doc 125 stays parked |
+| 133 | All three adjoint masses (N=1*). Fluxes can give all three masses within the doc 130/131 framework: the same triangle in every torus, no tadpole. Dorey's exact Higgs vacuum at x = −1 lives on the gauge-coupling torus (spacetime-circle holonomy, set by T0), not on our brane circle (set by T1). On the brane circle the vacua sit at or near x = +1 within the valid regime. With three masses a = 0 no longer holds in every vacuum, and vacua with W_eff ≠ 0 run away once the moduli are dynamical. The mirror x ↔ 1/x is the SU(2) Weyl reflection on both tori. | masses allowed; x = −1 not on the brane circle within the framework; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -339,3 +340,26 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 6. Position lifting by worldsheet instantons or backreaction; matter vevs through the triangle Yukawa coupling.
 7. Higher orders in the circle size (ε², ε³).
 8. A richer three-zero structure (metric or twistor norm; doc 123).
+
+## Update, doc 133: all three masses, and Dorey's x = −1 (December 2026)
+
+**What was asked.** Can fluxes on the G2 orbifold give masses to all three brane moduli? If so, the exact theory has a vacuum at x = −1. Is that our brane circle?
+
+**What came out** (each result checked two ways):
+- **Yes, the masses are allowed** within this framework. The same triangle exists in every torus, and there is no flux limit (tadpole). Torus 1 is equivalent to the others by its local geometry, not by a symmetry.
+- **But Dorey's x = −1 is not on our brane circle.** It lives on a different torus: the one set by the gauge coupling (T0) and by a Wilson line around a spacetime circle. Our brane circle is set by T1. The two can only coincide by tuning.
+- **On our brane circle the vacua sit at or near x = +1**, as long as the gauge-theory description is valid. A crude extrapolation reaches x = −1 only at very small volumes, where the description breaks down. That is recorded as an open door, not a result.
+- **A genuine shared structure:** Shawn's mirror x ↔ 1/x is the same SU(2) Weyl reflection on both tori. That is why x = ±1 are special on both.
+- **Two cautions.** With all three masses, a = 0 can no longer hold in every vacuum. And any vacuum with nonzero W runs away once the volumes are dynamical, so the masses shrink back toward the doc 132 situation.
+
+**Verdict.** Masses allowed; x = −1 on the brane circle not found within the T⁷/S3 + N=1 framework. Not significant as new physics. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 133; nothing is closed)
+1. **Polarised-brane / small-volume door:** a full brane (Myers-type) description of the polarised Higgs vacuum at order-one volumes, where it could reach the half period.
+2. **C(τ) door:** an N=1* vacuum with W_eff = 0 that avoids the runaway (needs the compact completion).
+3. **Tuned coincidence:** where the gauge-coupling torus and the brane torus have the same shape.
+4. Stabilising all brane moduli and volumes; gravity-suppressed corrections.
+5. A smooth, resolved holonomy-G2 version (Joyce resolution or twisted connected sum); periods off the diagonal slice; instanton zero modes.
+6. Frameworks without N=1 supersymmetry; the fully backreacted crossing (doc 124, E1); the far-region assumption (doc 121).
+7. Position lifting by worldsheet instantons or backreaction; matter vevs through the triangle Yukawa coupling.
+8. Higher orders in the circle size (ε², ε³); a richer three-zero structure (metric or twistor norm; doc 123).
