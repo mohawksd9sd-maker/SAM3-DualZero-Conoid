@@ -1,0 +1,23 @@
+{
+ "doc": 130,
+ "title": "Brane-position (+1 knob) test directly in the M-theory G2/ALC description: no orientifold, no smeared sources",
+ "originator": "Shawn Dykes",
+ "pre_registered": "before any doc 130 code",
+ "framework": "M-theory on the G2/ALC lift of the hexagonal triple (docs 119-126). Kahler potential K = -3 log Vol7 (Hitchin), Vol7 homogeneous of degree 7/3 in the phi-periods; superpotential W = (1/4) integral (C + i phi) wedge G (Gukov, as in doc 126) plus a real Freund-Rubin constant c. The brane position enters through the triangle associative S^3 period T_D ~ Phi^2/T1 (Vol = 2 pi eps * 3 sqrt3 a^2, doc 126). No O6, no Romans mass (F0 has no 11D origin), no smearing.",
+ "tests": {
+  "M1_translation": "Way 1: K = -3 log Vol7 on the symmetric slice reproduces the IIA weight 7 (homogeneity check). Way 2: the holomorphic triangle period Im(Phi^2/T1) is proportional to the triangle area 3 sqrt3 a^2 (numeric triangle vs holomorphic formula).",
+  "M2_local_no_flux": "Local ALC with no G-flux: W = 0, V = 0 identically, and the knob is non-normalizable (doc 126). Expected: not fixed within the local G2/ALC framework.",
+  "M3_triangle_flux": "G-flux N_D on the triangle S^3 only. Way 1: F-terms analytically (W = N_D Phi^2/T1 gives Phi = 0 and W = 0: SUSY Minkowski at a = 0). Way 2: numeric F-term solve plus V(a) >= 0 scan over one transverse period with a unique zero.",
+  "M4_compact_full_flux": "Compact toy with flux on all periods plus real Freund-Rubin constant c (no Romans mass). Way 1: algebra of D_i W = 0 for K = -sum w_i log s_i (sum w_i = 7): SUSY AdS needs Im c != 0. Way 2: numeric least-squares search with and without N_D. Record whether the doc 129 AdS mechanism survives the lift.",
+  "M5_periodic_kahler_and_symmetric_points": "Heisenberg (periodic) completion: the shift u -> u + v1 L with n -> n + 2kuL + k v1 L^2 leaves X = n - k u^2/v1 invariant. Mirror-fixed positions: y = 0 and y = L/2. Way 1: invariance of K and W under the combined involution (W invariant iff N_D + k N_0 = 0 for the half-period point; always for y = 0). Way 2: numeric directional derivative of V along the anti-invariant direction at both points. Geometry: whether the y = L/2 line contains a Z3 fixed point (triangle degenerate or not).",
+  "M6_framework_comparison_and_three_zero": "Compare with doc 129. Our own three-zero test: map the transverse circle by x = exp(2 pi i y/L); check the mirror becomes x <-> 1/x and where the symmetric points land."
+ },
+ "outcomes": {
+  "A0_FRAMEWORK_INDEPENDENT": "a = 0 is the selected vacuum in M-theory too, by an independent mechanism",
+  "A0_CRITICAL_ONLY": "a = 0 is always a critical point by symmetry but is not shown to be selected in M-theory",
+  "OTHER_POINT": "a stable vacuum elsewhere (e.g. half-period) without tuning",
+  "NOT_FIXED": "the knob stays unfixed in every M-theory setting tried"
+ },
+ "prediction": "Local no-flux: not fixed. Triangle flux: a = 0 SUSY Minkowski (other moduli flat). Compact full flux without Romans mass: no SUSY AdS found (Im c = 0), so the doc 129 AdS mechanism does not lift. Symmetric criticality: a = 0 is critical in any mirror-invariant setting; the half-period point y = L/2 is symmetric only if N_D + k N_0 = 0. Three-zero map: the two symmetric points are x = +1 and x = -1 (the doc 123 mirror's fixed points; -1 is doc 125's automatic value).",
+ "wording_rule": "negatives are 'not found within framework X'; assumptions labelled; a Translation and assumptions section; the three-zero comparison is our own test"
+}
