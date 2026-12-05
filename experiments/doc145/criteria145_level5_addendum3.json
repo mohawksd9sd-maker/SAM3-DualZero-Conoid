@@ -1,0 +1,8 @@
+{
+  "doc": "145 (addendum 3: level-5 way-2 rerun with more contour points)",
+  "originator": "Shawn Dykes",
+  "registration_note": "Add-only. Registered and pushed BEFORE the way-2 rerun (run L5c). Earlier criteria (4246b91, 86b071b, c262f8c) unchanged; no tolerance is loosened.",
+  "what_happened": "Run L5b (120/140 points): way 1 solved every level-5 sector for the main mode (worst residual 6.4e-10) and for the gauge control (6.7e-11), fit condition 3.0e3; scaling control passed. Way 2 agreed on every main-mode sector verdict, but its precision sat just outside the registered tolerances: main coefficient agreement 1.6e-9 (inside the registered 'deviation' band (1e-9, 1e-7]); gauge control: contour N vs 2N 1.6e-10 (> 1e-10), coefficient agreement 6.1e-9, and its (5,5) sector QR residual 1.8e-8 (grey zone, > 1e-8). So by the registered rules run L5b is UNDETERMINED (K2 way 2 failed). These files are kept in run_L5b_way2_N64/ and reported.",
+  "change": "Run L5c: way 2 only, for main and gauge, with N = 128 vs 256 contour points (was 64 vs 128). Same 140 sample points (seed 2), same radius rule, same way-1 results (run L5b). All tolerances unchanged.",
+  "verdict_rule": "If run L5c passes every registered way-2 rule (coefficient agreement <= 1e-9, or in (1e-9, 1e-7] reported as a deviation; contour <= 1e-10; fit <= 1e-10; condition <= 1e8; identical verdicts in every sector) for both main and gauge, the level-5 outcome follows from way 1 of run L5b. Otherwise UNDETERMINED, reported with the numbers."
+}
