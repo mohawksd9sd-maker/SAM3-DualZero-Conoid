@@ -1,0 +1,6 @@
+X1: pass=True {"generator_eigs": [-1.0, -1.0, 1.0, 1.0], "normal_weights": [[-2, -2], [2, 2]], "aw_map_invariance": 5.551115123125783e-16, "image_on_S5": 2.220446049250313e-16, "fixed_A_in_R3plus0": 0.0, "fixed_B_in_0plusR3": 0.0, "cones_span_R6": 6}
+X2: pass=True {"dim_sp2": 10, "generator_in_sp2": true, "centraliser_dim": 4, "centraliser_offblock": 8.481570728397503e-15}
+X3: pass=True {"flat_rays_deg": [0.0, 60.0, 120.0], "probe_far_angle_deg": 60.00000000001861, "kahler_angles_deg": [60, 60, 60], "angle_sum_deg": 180}
+X4: pass=True {"C": -0.0125, "turning_point_b_over_kappa": 0.9099059762505716, "min_distance_to_crossing": 0.4549529886887305, "asymptotic_ends_deg": [60.000930300683144, 119.99906969931685], "topology": "S2 x R (curve avoids the origin, two ends)", "C0_through_crossing_a_at_small_b": 7.07106215501839e-10, "matches": "C=0 <-> cone C(CP3) (crossing); C<0 <-> Bryant-Salamon smoothing, fixed set S2 x R (AW)"}
+X5: pass=True {"open": "CS-ALC interpolation (finite circle at infinity, C(CP3) point, cohomogeneity 3) not built", "scales": {"cone": "none", "ALC end": "epsilon (circle)", "smoothing": "r0 (S4 size)"}}
+outcome CONICAL_LIMIT_EXACT_ALC_OPEN
