@@ -1,0 +1,8 @@
+doc 127 results (originator: Shawn Dykes)
+C0 brane volume 1.732050807569 (sqrt3), lattice vs Eisenstein agree: True
+C1 triangle area/a^2 [5.1961524227, 5.1961524227, 5.1961524227] vs 3 sqrt3: True
+C2 eps fixed (S=0.3): a* Lambert 1.062505588852, root 1.062505588852, grid 1.06250: True
+C3 eps dynamical: analytic a*=1.0, S*=0.3486456886; numeric [(np.float64(1.0), np.float64(0.348645689))]; Hessian [442.421, 147883.9267]; r*=2.868241: True
+C4 SUGRA (K=-3log(2S-k a^2)) SUSY points with a>D: {'0.0': [], '0.1': [], '1.0': []}; k=0 analytic: a* < 0.8 D (two ways agree: True)
+C5 cross-ratio (0,inf;D,a*) = 0.5000000000, j = 1728.0000; degree-3 control: 0.6666666667, j = 2439.11; r* vs A: {'20.0': np.float64(4.5195), '40.0': np.float64(2.8682), '80.0': np.float64(2.1007), '160.0': np.float64(1.6572)}
+outcome INTERIOR_FOUND_CONDITIONAL; |a|/eps pinned to a pure number: False; significant: False; all checks pass: True
