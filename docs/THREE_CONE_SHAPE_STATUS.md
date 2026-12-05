@@ -50,6 +50,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 137b | The rate-2 deformation test for door one. On the Atiyah–Witten cone C(CP³), every rate-2 G2 deformation is pure gauge in every symmetry sector (checked two ways; the scan is provably complete). So doc 137's rate-2 matching condition, as stated, fails, but this does not rule E1 out. The allowed tip modes (invariant under U(2) and even under the brane swap) sit at rates 1, 2.18, 2.62 and 3 (complete below 3.40). That gives the tip boundary condition for any later solve: one free coefficient at rate 1. | no genuine rate 2; doc 137 corrected; doc 125 stays parked |
 | 137c | Second-order check of the rate-1 squashing mode at the crossing (doc 137b's lowest allowed tip mode). It is a true first-order torsion-free deformation (two ways), and a homogeneous rate-2 correction exists in all four sectors the quadratic source reaches, including the critical (2,2) sector. No logs are needed. Pure-gauge controls pass and random sources fail, so the test has teeth. The next possible obstruction is third order (rate 3, resonant with a genuine (2,2) mode), not yet checked. | survives second order; third order open; doc 125 stays parked |
 | 138 | Is anything dynamical selecting the T0 = T1 slice and the x = −1-on-Higgs identification? Five frameworks: flux, gluino condensate, racetrack, corrected K, uplift. No Kähler isometry fixes the slice (curvatures −1/2 vs −2, two ways). The potential pushes off it (normal-gradient share 0.53–0.82). x = −1 is critical only with doc 130's flux tuning. The vacuum census found no interior vacua in 240 starts (all runaway), so it had no data. One exploratory AdS point lies off the slice. Controls pass. | selection mechanism not found within frameworks FA–FE; census uninformative; doors open |
+| 137d | Third-order check of the rate-1 squashing mode at the crossing (the rate-3 resonance with a genuine (2,2) mode). A homogeneous rate-3 correction exists in all six sectors the cubic source reaches, including the resonant (2,2) sector, where the obstruction coefficient is zero to round-off (about 7e-15, against a source of norm 0.18). No logs are needed. Checked with exact and finite-difference derivatives, with a gauge shift, and with pure-gauge controls that pass while random sources fail. Limits: third order only, only the rate-1 mode switched on, local formal expansion at the tip. | survives third order; all-orders and global (ALC) solve open; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -538,5 +539,25 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 4. Doc 139: a smooth resolved G2 (Joyce resolution or TCS).
 5. Doc 140: a metric or twistor norm on the three zeros.
 6. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 137d: the rate-1 squashing mode at third order (December 2026)
+
+**What was asked.** Doc 137c showed the rate-1 squashing mode of the crossing survives at second order. At third order the equations are resonant: a genuine rate-3 mode exists in the same symmetry sector, so the cubic source could in principle have hit an obstruction.
+
+**What came out.**
+- **No obstruction at third order.** A rate-3 correction exists in every sector the cubic source reaches, with no log terms. In the resonant sector the obstruction coefficient is zero to round-off (about 7e-15).
+- **The test has teeth.** The source there is clearly nonzero, pure-gauge controls pass, and random sources fail.
+- **A bug was found and fixed during development** (a stray complex conjugate in the cubic restriction). With it, the controls failed; after the fix, they pass to round-off. This is disclosed in the doc.
+- **Limits.** Third order only (all orders not shown), only the rate-1 mode switched on, and a local expansion at the tip. A finite-difference tolerance in one sub-check was just above the pre-registered value (1.06e-5 vs 1e-5); the exact derivatives were verified independently.
+
+**Verdict.** The rate-1 mode survives through third order within the local formal-expansion framework. Not significant on its own; the global solve is still open.
+
+**Open doors after doc 137d:**
+1. Door one (E1): fourth and higher orders, other tip modes switched on together, and the global ALC solve (paid compute, $20–150 per attempt, not run).
+2. Door two: dualities exchanging the T0 and T1 cycles, and a dedicated vacuum census (doc 138b).
+3. Doc 139: a smooth resolved G2. Doc 140: a metric or twistor norm on the three zeros.
+4. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
