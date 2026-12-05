@@ -1,0 +1,8 @@
+N1 orbit average over Haar SU(3) (200000 samples) of |proj_{m_i} Ad_g^-1 xi|^2 for a random unit xi: [0.2504, 0.2498, 0.25] +- [0.0004, 0.0004, 0.0004] (analytic 1/4 each; z = [0.91, 0.46, 0.02]) -> True; control C3 Cartan part 0.2498 +- 0.0004 (analytic 2/8; z = 0.47) -> True [D]
+N2 boundary flux B(t) = (1/2) Vol_orbit d/dt <|X|^2>: fitted exponent at the apex of the flag cone 7.0000 (MC) / 7.0000 (analytic), sine-cone apex t = 0: 7.0000, t = pi: 7.0000 (predicted 7, so B -> 0) -> True [D]
+N3 |X|/r at the sine-cone apex: [0.866142, 0.866142, 0.866142] (settles to a nonzero constant: linear vanishing) -> True [D]
+C1 Bryant-Salamon at infinity: B grows with exponent 7.000 (B(b = 1e3) = 7.50e+20), so the Bochner flux does not vanish on this non-compact space and its SU(3) Killing fields survive -> control behaves: True [D]
+C2 flat T^7 (compact, Ricci-flat, no apex): X = d/dx1 is Killing with nabla X = 0 and |X| = 1; Bochner gives nabla X = 0 but nothing forces X = 0 -> the apex step is essential: True [D]
+S  side note: the sine-cone is compact with two apexes but has Ric = 6g > 0, so Bochner gives int |nabla X|^2 = 6 int |X|^2 > 0 and its SU(3) Killing fields are allowed; consistent with doc 113 section 3 (it is not torsion-free) [D]
+Q2 discrete (finite-group) classes are genuinely 7D: one 3-form on an N^7 grid needs {8: 0.59, 16: 75.16, 32: 9620.73} GB (35 components, float64; a solver needs several copies). Free memory on this box today is about 7 GB, and N = 8 cannot resolve three cones (doc 113). -> PARKED (heavy) [D]
+V  P1 True P2 True (P3 = the written proof, doc 150 section 1) -> CONTINUOUS_CLASSES_EMPTY_PROVEN_CONDITIONAL_ON_A1; DISCRETE_CLASSES_PARKED_HEAVY. Not significant.
