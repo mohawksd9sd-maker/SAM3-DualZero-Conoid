@@ -1,0 +1,23 @@
+{
+  "doc": 135,
+  "title": "The tuned-coincidence slice: where the gauge-coupling torus (T0) and the brane torus (T1) have the same shape",
+  "originator": "Shawn Dykes",
+  "registered_before_code": true,
+  "question": "Doc 133 found Dorey's x = -1 (Higgs vacuum) lives on the gauge-coupling torus E_D (tau_D = T0), not on the brane torus E_K (tau_K = T1 L / w). On the slice where E_D and E_K are isomorphic, does the Higgs point land on the brane-circle half period, and is the slice physically selected?",
+  "conventions": "E_D = C / (2 pi i Z + 2 pi i T0 Z); E_K = C / (T1 L Z + w Z), w = Wilson-line period ([A] w = 1 in the axion normalisation T -> T + 1). Brane-circle half period = T1 L / 2 (x_knob = -1).",
+  "checks": {
+    "D1_slice": "Coincidence locus T0 = gamma(T1 L / w), gamma in SL(2,Z): complex codimension 1. Two ways: j(T0) = j(tau_K) and an explicit lattice map lambda Lambda_K = Lambda_D.",
+    "D2_where_x_minus1_goes": "Every isomorphism maps half periods to half periods. Over the 6 classes of SL(2,Z)/Gamma(2) = S3, count how many send Dorey's Higgs point X = w1 to the brane-circle half period T1 L/2. Two ways: explicit numeric lattice maps and the permutation action of S3 on the 3 half periods (expect 2 of 6).",
+    "D3_selected": "Is the slice dynamically or symmetrically selected? Two ways: (a) normaliser elements of Gamma (doc 133) preserve each diagonal-slice form, so no orbifold symmetry exchanges the T0 and T1 cycles; (b) the doc 133/134 F-terms push T1 (runaway), so nothing stabilises the slice.",
+    "D4_identification": "Even on the slice, is the isomorphism a physical identification? Dorey's X = spacetime-circle Wilson line + dual photon (not a 4d field); the knob is a 4d field. Record (no numeric claim).",
+    "D5_three_zero": "Our own test: record the S3 = SL(2,Z)/Gamma(2) permutation of the three half periods next to the orbifold S3 and the three zeros; parallel only, no identification claimed."
+  },
+  "outcomes": {
+    "SHAPE_COINCIDENCE_ONLY": "slice exists, the Higgs point reaches the brane half period only for a choice of isomorphism (2 of 6) and nothing selects the slice or the choice",
+    "PHYSICAL_IDENTIFICATION": "a symmetry or dynamics selects the slice and the map",
+    "UNDETERMINED": "checks disagree"
+  },
+  "prediction": "SHAPE_COINCIDENCE_ONLY",
+  "assumptions": ["[A] tau_D = T0 and tau_K = T1 L / w with w = 1", "[A] doc 130/131 diagonal slice and N=1 SUGRA", "[A] Dorey's torus as derived"],
+  "compute": "free, local, seconds"
+}
