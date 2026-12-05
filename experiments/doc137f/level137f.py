@@ -219,6 +219,112 @@ def stage_w2solve(N):
                + " ".join(f"{k}:J{v['J_min_way2']}" for k, v in sec.items()))
 
 
+# ---------- assembly ----------
+def _solv(r): return r["residual_lstsq"] < 1e-8 and r["residual_leftnull"] < 1e-8
+def _grey(r): return 1e-8 <= max(r["residual_lstsq"], r["residual_leftnull"]) <= 1e-6
+
+
+def assemble(N=5):
+    L = lambda tag, n: pickle.load(open(wp(f"{tag}_level{n}.pkl"), "rb"))
+    res = {"originator": "Shawn Dykes", "criteria_commit": "cad8660", "level": N,
+           "framework": "local formal polyhomogeneous expansion at the tip of C(CP3): eta_k = r^k sum_j (log r)^j eta_{k,j}; U(2)-invariant sections; holomorphically extended Hitchin map; rate-1 (2,0) mode only"}
+    tol_ref = 1e-10
+    # validation (i): level 4 against doc 137e
+    e137 = json.load(open(os.path.join(HERE, "..", "doc137e", "results137e_level4.json")))["main_level"]["sectors"]
+    m4 = L("main", 4)["sectors"]; v4 = []
+    for k, r in e137.items():
+        n = m4.get(k)
+        v4.append(dict(sector=k, ref_source_norm=r["source_norm"], new_source_norm=n["J0"]["source_norm"] if n else None,
+                       ref_homog=bool(r["residual_lstsq"] < 1e-8 and r["residual_leftnull"] < 1e-8), new_J_min=n["J_min"] if n else None,
+                       ref_log=(r.get("log_residual_lstsq"), r.get("log_residual_leftnull")), new_J1=n["J1"] if n else None))
+    rel = lambda a, b: abs(a - b) / abs(a) if b is not None else 1.0
+    ok_i = (len(v4) == len(m4) and all(rel(x["ref_source_norm"], x["new_source_norm"]) < tol_ref for x in v4)
+            and all((x["new_J_min"] == 0) == x["ref_homog"] for x in v4) and all(x["new_J_min"] in (0, 1) for x in v4))
+    # validation (ii): levels 2, 3
+    vx = json.load(open(os.path.join(HERE, "..", "doc137e", "val137c_exact.json")))
+    j137d = json.load(open(os.path.join(HERE, "..", "doc137d", "results137d.json")))["D4"]["sectors"]
+    caslab = {"(0, 0)": 0.0, "(2, 0)": 20.0, "(2, 2)": 32.0, "(4, 0)": 56.0, "(4, 2)": 68.0, "(6, 0)": 108.0}
+    m2, m3 = L("main", 2)["sectors"], L("main", 3)["sectors"]
+    pick = lambda m, cas: [v for v in m.values() if abs(v["casimir"] - cas) < 1e-6]
+    v2 = [dict(lab137c=k, ref=r["weighted_source_norm"], new=(pick(m2, r["casimir"]) or [{"J0": {"source_norm": None}}])[0]["J0"]["source_norm"]) for k, r in vx.items()]
+    v3 = [dict(lab137d=k, ref=r["dirs"][0]["source_norm"], new=(pick(m3, caslab[k]) or [{"J0": {"source_norm": None}}])[0]["J0"]["source_norm"]) for k, r in j137d.items()]
+    ok_ii = all(rel(x["ref"], x["new"]) < tol_ref for x in v2 + v3) and len(v2) == len(m2) and len(v3) == len(m3) \
+        and all(r["J_min"] == 0 for r in list(m2.values()) + list(m3.values()))
+    kern = [r.get("top_log_part_in_kernel") for r in m4.values() if r.get("top_log_part_in_kernel") is not None]
+    ok_iii = bool(kern) and max(kern) < 1e-10
+    fits = {n: max(L("main", n)["fit_residuals"]) for n in range(2, N + 1)}
+    res["validation"] = dict(level4_vs_137e=v4, level2_vs_137c_exact=v2, level3_vs_137d=v3, B4_in_kernel=kern, fit_residuals=fits,
+                             tolerance=f"{tol_ref} (references built with exact derivatives)", pass_=bool(ok_i and ok_ii and ok_iii and max(fits.values()) < 1e-10),
+                             parts=dict(i=bool(ok_i), ii=bool(ok_ii), iii=bool(ok_iii)))
+    r0 = {}
+    for p, q in SE.cand_pqs(N):
+        fn = os.path.join(SE.WORK, f"r0_{N}_{p}_{q}.json")
+        if os.path.exists(fn): r0[str((p, q))] = json.load(open(fn))
+    res["R0"] = dict(rate=N, irreps=r0, genuine=[k for k, v in r0.items() if v["genuine_w1"] > 0 or v["genuine_w2"] > 0])
+    main = L("main", N); sec = main["sectors"]
+    w2 = pickle.load(open(wp(f"main_way2_level{N}.pkl"), "rb"))
+    thr = w2["agreement_threshold"]
+    agree = (w2["dS"] == main["dS"] and all(w2["sectors"][k]["J_min_way2"] == sec[k]["J_min"] for k in sec)
+             and max(v["coef_rel_diff"] for v in w2["sectors"].values()) < thr and max(w2["fit_residuals"]) < 1e-10
+             and all(v < 1e-8 for v in w2["unreached_sector_norms"].values()))
+    res["way2"] = dict(w2, agree=bool(agree))
+    ctrl = {}
+    for tag in ("ctrlA", "ctrlB"):
+        runs = {n: L(tag, n) for n in range(2, N + 1)}
+        ctrl[tag] = dict(lam1=runs[2]["lam1"], levels={n: dict(dS=r["dS"], J_min={k: v["J_min"] for k, v in r["sectors"].items()},
+                                                            ok=all(v["J_min"] == r["dS"] for v in r["sectors"].values())) for n, r in runs.items()})
+    res["controls_gauge_modes"] = dict(runs=ctrl, pass_=all(l["ok"] for c in ctrl.values() for l in c["levels"].values()))
+    teeth = {k: min(r["random_L0_source_J0"]) for k, r in sec.items()}
+    res["control_random_sources"] = dict(min_residual=teeth, pass_=bool(all(v > 1e-6 for v in teeth.values())))
+    # log teeth: (a) doc-137e (4,0) sector J=0 fails, J=1 passes (from main level 4); (b) synthetic L^1 source in a non-resonant level-5 sector
+    k40 = [k for k, r in m4.items() if r["J_min"] == 1]
+    a_ok = len(k40) == 1 and not _solv(m4[k40[0]]["J0"]) and _solv(m4[k40[0]]["J1"])
+    D1 = SE.derivs(); SE.cands(N); rng = np.random.default_rng(11)
+    nonres = [k for k, r in sec.items() if r["J_min"] == main["dS"] and r["cokernel_dim"] == min(v["cokernel_dim"] for v in sec.values())]
+    syn = {}
+    for k in nonres[:3]:
+        pq = tuple(int(x) for x in k.split("#")[0].strip("()").split(",")); op = operators(pq, float(N), D1)
+        # synthetic L^1-carrying source built from a known log solution (x0, x1): closedness rows hold by construction
+        b, d = K._OPS[pq]; nb2, nb3 = op["n2"], op["n3"]
+        D3 = S2.d_cone(d, 3, float(N), nb2, nb3); D3p = S2.d_cone_dlam(d, 3, nb2, nb3); Tp = C.theta_prime_hom(b, D1)
+        Z3 = R.null(D3); x1 = Z3 @ (rng.normal(size=Z3.shape[1]) + 1j * rng.normal(size=Z3.shape[1]))
+        x0, *_ = np.linalg.lstsq(D3, -D3p @ x1, rcond=None); cons = float(np.linalg.norm(D3 @ x0 + D3p @ x1) / max(np.linalg.norm(D3p @ x1), 1e-300))
+        sv = [-Tp @ x0, -Tp @ x1]
+        syn[k] = dict(J0=solve_log(op, sv, 0)[0], J1=solve_log(op, sv, 1)[0], construction_residual=cons)
+    res["control_log_teeth"] = dict(level4_resonant=dict(sector=k40, J0=m4[k40[0]]["J0"] if k40 else None, J1=m4[k40[0]]["J1"] if k40 else None, pass_=bool(a_ok)),
+                                    synthetic=syn, pass_=bool(a_ok and syn and all(not _solv(v["J0"]) and _solv(v["J1"]) and v["construction_residual"] < 1e-10 for v in syn.values())))
+    gs = L("shift", N)["sectors"]
+    res["control_gauge_shift"] = dict(J_min_main={k: v["J_min"] for k, v in sec.items()}, J_min_shift={k: v["J_min"] for k, v in gs.items()},
+                                      shifted=gs, pass_=bool(all(gs.get(k, {}).get("J_min") == v["J_min"] for k, v in sec.items())))
+    res["degree"] = dict(dS_way1=main["dS"], dS_way2=w2["dS"], consistency_way1=main["degree_consistency"], L_coef_rel_way1=main["L_coef_rel"], L_coef_rel_way2=w2["L_coef_rel"],
+                         pass_=bool(main["dS"] == w2["dS"] and main["degree_consistency"] < 1e-10))
+    res["levels"] = {n: dict(dS=L("main", n)["dS"], sectors=L("main", n)["sectors"]) for n in range(2, N + 1)}
+    grey = any(_grey(r[f"J{J}"]) for r in sec.values() for J in (main["dS"], main["dS"] + 1))
+    two_internal = all((r[f"J{J}"]["residual_lstsq"] < 1e-8) == (r[f"J{J}"]["residual_leftnull"] < 1e-8) for r in sec.values() for J in (main["dS"], main["dS"] + 1))
+    checks = dict(validation=res["validation"]["pass_"], way2=res["way2"]["agree"], gauge_modes=res["controls_gauge_modes"]["pass_"],
+                  random=res["control_random_sources"]["pass_"], log_teeth=res["control_log_teeth"]["pass_"], shift=res["control_gauge_shift"]["pass_"],
+                  degree=res["degree"]["pass_"], no_grey=not grey, two_internal=two_internal)
+    res["checks"] = checks
+    Js = [r["J_min"] for r in sec.values()]
+    if not all(checks.values()): out = "UNDETERMINED"
+    elif all(j == main["dS"] for j in Js): out = f"SURVIVES_ORDER_{N}"
+    elif all(j is not None for j in Js): out = f"SURVIVES_ORDER_{N}_WITH_NEW_LOG"
+    else: out = f"OBSTRUCTION_FOUND_AT_ORDER_{N}"
+    res["outcome"] = out
+    json.dump(res, open(os.path.join(HERE, f"results137f_level{N}.json"), "w"), indent=1, default=str)
+    lines = [f"{k}: {v}" for k, v in checks.items()]
+    lines.append(f"d_S way1={main['dS']} way2={w2['dS']}; eps_fd={w2['eps_fd']:.1e}; agreement threshold {thr:.1e}")
+    lines.append("R0 genuine rate-%d modes among reached irreps: %s" % (N, res["R0"]["genuine"]))
+    for k, r in sec.items():
+        lines.append(f"  sector {k} cas={r['casimir']:.0f} ker/coker={r['kernel_dim']}/{r['cokernel_dim']} src|L^j|={['%.2e' % x for x in r['src_coef_norms']]} "
+                     + " ".join(f"J{J}={r[f'J{J}']['residual_lstsq']:.1e}/{r[f'J{J}']['residual_leftnull']:.1e}" for J in (main['dS'], main['dS'] + 1, main['dS'] + 2))
+                     + f" J_min={r['J_min']} | way2 diff={w2['sectors'][k]['coef_rel_diff']:.1e} J_min={w2['sectors'][k]['J_min_way2']}")
+    lines.append(f"outcome {out}")
+    open(os.path.join(HERE, f"log137f_level{N}.txt"), "w").write("\n".join(lines) + "\n")
+    checkpoint(f"doc137f assemble level {N}: outcome {out}; checks {checks}")
+    print("\n".join(lines))
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1]; a = sys.argv[2:]
     if cmd == "src": stage_src(a[0], float(a[1]), int(a[2]), int(a[3]), int(a[4]))
@@ -227,4 +333,5 @@ if __name__ == "__main__":
     elif cmd == "list": print(" ".join(f"{p},{q}" for p, q in SE.cand_pqs(int(a[0]))))
     elif cmd == "w2src": stage_w2src(int(a[0]), int(a[1]))
     elif cmd == "w2solve": stage_w2solve(int(a[0]))
+    elif cmd == "assemble": assemble(int(a[0]) if a else 5)
     elif cmd == "solve": stage_solve(a[0], float(a[1]), int(a[2]), int(a[3]), shift=float(a[4]) if len(a) > 4 else 0.0)
