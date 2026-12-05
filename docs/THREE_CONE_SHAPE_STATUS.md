@@ -43,6 +43,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 131 | The triple placed in an explicit compact G2 orbifold, T⁷/S3 (the M-theory lift of the doc 128 orientifold). Its real periods reproduce the doc 130 model exactly on the diagonal slice. Membrane instantons do not move the vacuum off a = 0. At a = 0 a light SU(2)×SU(2) appears; with the flux mass the leftover SU(2) is asymptotically free, and its strong dynamics is not computed. Tuning for x = −1 makes the brane position flat, so x = −1 is not selected. | computed two ways; a = 0 survives at the level of W; open issue at a = 0; doc 125 stays parked |
 | 132 | Strong dynamics of the leftover SU(2) at a = 0. Exact R and flavour symmetries rule out any generated superpotential (checked two ways: symmetry/holomorphy and Dorey's exact elliptic superpotential, which vanishes with one mass). So ⟨Tr Φ₃²⟩ = 0 exactly: the knob stays at a = 0 in the full quantum theory. The origin is the conformal Leigh–Strassler point, not a runaway. The other two brane moduli stay flat. | a = 0 survives fully (rigid N=1 framework); doc 125 stays parked |
 | 133 | All three adjoint masses (N=1*). Fluxes can give all three masses within the doc 130/131 framework: the same triangle in every torus, no tadpole. Dorey's exact Higgs vacuum at x = −1 lives on the gauge-coupling torus (spacetime-circle holonomy, set by T0), not on our brane circle (set by T1). On the brane circle the vacua sit at or near x = +1 within the valid regime. With three masses a = 0 no longer holds in every vacuum, and vacua with W_eff ≠ 0 run away once the moduli are dynamical. The mirror x ↔ 1/x is the SU(2) Weyl reflection on both tori. | masses allowed; x = −1 not on the brane circle within the framework; doc 125 stays parked |
+| 134 | Dorey's additive constant fixed in the compact model. With the gauge coupling τ = T0 and S-duality acting on T0 (assumed), modularity forces C = 0. Then W = 0 only at isolated j = 1728 couplings, where the gluino condensate keeps the T0 F-term nonzero. No supersymmetric W = 0 vacuum at finite volumes, so the all-three-masses vacua run away back to the doc 132 situation. | W = 0 vacuum excluded within the framework (S-duality assumed); doc 125 stays parked |
 
 ## What was ruled out
 
@@ -363,3 +364,24 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 6. Frameworks without N=1 supersymmetry; the fully backreacted crossing (doc 124, E1); the far-region assumption (doc 121).
 7. Position lifting by worldsheet instantons or backreaction; matter vevs through the triangle Yukawa coupling.
 8. Higher orders in the circle size (ε², ε³); a richer three-zero structure (metric or twistor norm; doc 123).
+
+## Update, doc 134: is there an all-three-masses vacuum with W = 0? (December 2026)
+
+**What was asked.** Doc 133 left one escape from the runaway: a vacuum with zero superpotential, which depends on an undetermined constant in Dorey's exact result.
+
+**What came out** (each result checked two ways):
+- **The constant is fixed to zero** if the S-duality of the gauge sector (which acts on the volume T0 of the fixed 3-torus) is a symmetry of the compact model.
+- **With that, W vanishes only at special couplings** (the j = 1728 points). The Higgs vacuum, the one at x = −1 on Dorey's torus, has W = 0 only at strong coupling, τ = (±1 + i)/2.
+- **At every such point the gluino condensate keeps the T0 F-term nonzero,** so none of them is a supersymmetric vacuum. The all-three-masses vacua run away, and the masses flow back to zero, where doc 132's a = 0 holds.
+
+**Verdict.** No supersymmetric W = 0 vacuum within the T⁷/S3 + N=1 supergravity framework, assuming S-duality on T0. Not significant as new physics. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 134; nothing is closed)
+1. **S-duality assumption:** if the compact model breaks it, the constant is free, and a tuned double zero is still possible.
+2. Non-supersymmetric minima near the W = 0 points; a wider bulk-flux AdS search with three masses.
+3. **Tuned-coincidence slice** (doc 135, next).
+4. **Fully backreacted two-brane crossing** (doc 124, E1; queued).
+5. **A dynamically fixed fourth point** that survives a supergravity check (queued).
+6. **A smooth, resolved compact G2 version** (Joyce resolution or twisted connected sum; queued).
+7. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞ (queued).
+8. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
