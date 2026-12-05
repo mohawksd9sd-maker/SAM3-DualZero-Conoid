@@ -39,6 +39,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 127 | Toy compact embedding: the ratio becomes a real modulus, and flux plus an assumed instanton give an interior minimum. A harmonic ½ appears in the simplest treatment but not in a supergravity check; the ratio is not pinned. | computed two ways; conditional; not significant |
 | 128 | Consistent orientifold toy (hexagonal Z3 orientifold, tadpole cancelled, real Kähler potential with the brane-position modulus). The tadpole allows exactly our brane plus one hidden brane. The strip instanton gives no superpotential, no hidden group condenses, and supergravity runs away. The halfway point (½) and the other special cross-ratios were not found. | computed two ways; NOT_FOUND by these methods; doc 125 stays parked |
 | 129 | DGKT type IIA fluxes added to the Z3 orientifold. The flux tadpole allows at most one mobile brane (ours), so the hidden brane is excluded. A stable vacuum exists (DGKT spectrum reproduced) and pins our brane on the orientifold plane, a = 0: the symmetric endpoint, not an interior value. No special cross-ratio (½, 2, e^{iπ/3}) found within the BGK/DGKT framework. | computed two ways; ENDPOINT_ONLY within BGK/DGKT; doc 125 stays parked |
+| 130 | The brane-position test done directly in M-theory (G2/ALC: no orientifold, no smearing). Flux through the triangle 3-sphere fixes a = 0 (supersymmetric, flat space). The doc 129 AdS mechanism does not carry over, because it needs the Romans mass. a = 0 is always a symmetric critical point. The periodic form allows one other symmetric position, the half-period point, but only with tuned flux. | computed two ways; a = 0 selected wherever a vacuum was found; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -259,5 +260,32 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 4. Position lifting by worldsheet instantons or backreaction (Marchesano–Regalado–Zoccarato, 1410.0209), and matter vevs through the triangle Yukawa coupling.
 5. Orbifolds without DGKT's second Z3, where fluxes couple to the brane position directly.
 6. Orbifolds with N=2 sectors (position-dependent loop corrections).
+7. Higher orders in the circle size (ε², ε³).
+8. A richer three-zero structure (metric or twistor norm; doc 123).
+
+## Update, doc 130: the brane position in M-theory itself (December 2026)
+
+**What was asked.** Redo the brane-position test directly in the M-theory G2/ALC description (no orientifold, no smeared sources). Does the +1 knob get fixed, and where? Is doc 129's a = 0 point also preferred here? Does the periodic form of the position's Kähler potential allow other symmetric positions?
+
+**What came out** (each result checked two ways):
+- **Without flux, the knob is not fixed** (local G2/ALC: no potential at all).
+- **With M-theory flux through the triangle 3-sphere, the knob is fixed at a = 0.** This is supersymmetric flat space with the other moduli left free. It is a second, independent route to the same point as doc 129.
+- **Doc 129's AdS mechanism does not carry over.** It relies on the Romans mass, which M-theory does not have. With flux on every cycle and a real Freund–Rubin constant, no supersymmetric vacuum was found within this toy framework. A control run with a complex constant finds one, again at a = 0, which confirms the solver works.
+- **a = 0 is always a critical point by symmetry**, because it is the mirror's fixed point. Whether it is the actual vacuum depends on the setting; so far it is in every case where a vacuum exists.
+- **The periodic form gives exactly one other symmetric position:** the half-period point, where the brane is halfway around its circle and the triangle is non-degenerate. It is symmetric only if the fluxes are tuned (N_Δ = −kN₀). Without tuning it is not even a critical point.
+
+**Three-zero test (our own test).** Mapping the brane's circle by x = e^{2πiy/L} turns the mirror into Shawn's x ↔ 1/x. The two symmetric positions land at its fixed points: x = +1 (a = 0) and x = −1 (the half-period point, doc 125's automatic harmonic value). This follows from the symmetry and gives no new number. The physics is which point a vacuum picks: x = +1 every time so far.
+
+**Translation and assumptions.** The doc lists the mapping (checked two ways) and the assumptions this framework still adds: N=1 supergravity, the toy period space instead of an explicit compact G2, illustrative fluxes and normalisations, the Heisenberg periodic form, and no membrane instantons or light states at the singular a = 0 point. Each conclusion is tied to what it needs.
+
+**Verdict.** a = 0 is selected wherever a vacuum was found (DGKT AdS; M-theory with triangle flux), by different mechanisms. It is a symmetric critical point in any mirror-invariant setting. Not significant as new physics. The doc 125 fourth point stays **parked, not closed**.
+
+## Open doors (updated after doc 130; nothing is closed)
+1. **An explicit compact G2** (Joyce or twisted connected sum) containing the hexagonal triple, with true periods instead of a toy, and frameworks without N=1 supersymmetry.
+2. Membrane instantons, and light states at the singular a = 0 point (where the triangle 3-sphere collapses).
+3. The tuned half-period point x = −1 (N_Δ = −kN₀): does a full vacuum sit there?
+4. The fully backreacted crossing (doc 124, E1), and the far-region assumption (doc 121).
+5. Position lifting by worldsheet instantons or backreaction, and matter vevs through the triangle Yukawa coupling.
+6. Orbifolds without DGKT's second Z3, and orbifolds with N=2 sectors.
 7. Higher orders in the circle size (ε², ε³).
 8. A richer three-zero structure (metric or twistor norm; doc 123).
