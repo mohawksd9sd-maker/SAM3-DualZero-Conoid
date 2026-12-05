@@ -61,6 +61,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 145 | The three-brane analogue (doc 136 door 2): the Atiyah–Witten flag cone C(SU(3)/T²), three branes. Full mode list for rates in (−3, 4] (complete below 4.33). The one tip mode that keeps the circle's U(2) and all three-brane permutations is at rate (−7+√129)/2 ≈ 2.179 in (2,2); it survives orders 2, 3 and 4 with pure powers (no logs), two ways, plus a third route at order 2. The same code reproduces Foscolo's known obstruction (control). Also records that doc 115's "1.772 is gauge" mixed a function rate with a form rate (the gauge modes are at 0.772). Finite-circle version not run (paid; needs Shawn's approval). | computed two ways; not significant on its own |
 | 137f | Fifth-order (level 5) check of the rate-1 squashing mode with a log-carrying (polyhomogeneous) ansatz, pre-registered (cad8660) before any code. The level-5 source carries one power of log r (d_S = 1, measured two ways). All 12 reached sectors are solvable with J = d_S = 1, so no additional log power is needed (residuals ≤ 4.3e-12; mpmath way 2 agrees on every sector's minimal J, coefficient difference ≤ 4.4e-12). The only genuine rate-5 mode among the 21 reached irreps is the swap-odd U(2)-invariant one, which swap-even sources cannot reach. Controls pass: gauge modes (levels 2–5), random sources, log teeth (real level-4 resonance and a synthetic L¹ source), gauge shift. Outcome **SURVIVES_ORDER_5**: an obstruction was not found within the tested log-polynomial framework. Not significant on its own. | not constructed, not disproven |
 | 146 | All-levels argument for the rate-1 squashing mode, pre-registered (2dbd1c7) before any code. Proven: a Kronecker log lemma (any level is solvable with log degree ≤ d_S + m iff the source meets every polynomial compatibility condition) and source compatibility from d∘d = 0 and the G₂ identity (ι_Xφ)∧dψ = −(ι_Xψ)∧dφ (fitted constant −1, residual 1e-15). The remaining hypothesis H (no other compatibility conditions) holds numerically in all 21 built sectors at rates 1–12 with no grey call, which re-derives levels 2–5 with log degree ≤ floor(k/4). Outcome **PROVEN_CONDITIONAL_ON_H**: continuation to every order holds if H holds in the larger sectors reached from level 6 on, which is not proven within the tested approach. Side finding: doc 137b's rate-5 (6,0) 'genuine' mode is not a torsion-free mode (d(Θ′x) relative 8.0). In all 21 sectors the true roots obey (λ+3)(λ+4) = Casimir (integer roots only at 1 and 4). | not constructed, not disproven |
+| 148 | The far-region assumption of docs 121–122 (doc 137 door 2), pre-registered (818e506) before any code. (a) No theorem covering circle actions whose fixed set (branes) reaches infinity was found in the sources searched; FHN17 defers even compact fixed sets to "a future paper", and FHN26's ALC ends are circle bundles. (b) Doc 121's brane translations decay at rate −2 off the branes (reproduced two ways), but along each brane they do not decay (rate 0); after removing that brane's rigid shift the rest decays at rate −3. The tube error decays at rate −2, and the collapse set is a fraction ~R⁻³ of each sphere. So the steps hold only in a two-weight (quasi-fibred-boundary-type) framework, which has no G₂ theorem yet. (c) Flat C³ has no compact special Lagrangian (two ways); compact branes move only by b₁ (McLean), and the known compact example has none, so the +1 is not reproduced within the tested framework. Goal 2: the doc 97 n_s tension was not found in the literature searched. | SHARPENED_CONDITIONAL: docs 121–122 unchanged; door parked; not significant |
 
 ## What was ruled out
 
@@ -828,3 +829,33 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 1. Whether a reversed arm or a flux-carrying core occurs in an actual compact G₂ model.
 2. The non-invariant sector.
 3. The lower-symmetry classes from doc 113 (next).
+
+
+## Update, doc 148: the far-region assumption, branes that reach infinity (December 2026)
+
+**What was asked.** Docs 121–122 (the "+1" and its survival at the next order) rest on one unproven step: that the Foscolo–Haskins–Nordström theory of spaces with a finite circle far out still works when the circle shrinks along branes running off to infinity. Is that already a theorem? If not, do the specific steps hold? Does a compact-brane version give the same +1? Criteria committed before any code (818e506); code and results 9aedb2e; write-up e44d3d2.
+
+**What was found.**
+- **No covering theorem was found in the sources searched.** FHN's own 2017 paper defers even the *compact* brane case to "a future paper", and nothing newer from them treats it, through their 2026 papers.
+- **The steps hold, but only in a two-weight sense.**
+  - Away from the branes, doc 121's rate −2 for brane shifts is reproduced exactly, two ways.
+  - Along each brane, shifting that brane never fades out (rate 0), because its core moves rigidly all the way to infinity. Once that rigid shift is removed, the rest fades fast (rate −3).
+  - The same pattern appears in a hyperkähler control (rate −2 there), and a compact control fades everywhere, so the test tells the cases apart.
+  - The geometry far out is the ordinary kind except in thin tubes around the branes (a shrinking fraction ~R⁻³ of each sphere). Inside the tubes the small-circle error fades at rate −2.
+  - So docs 121–122 need a two-weight theory (the "quasi-fibred boundary" kind studied by Kottke and Rochon), which does not yet exist for G₂.
+- **Compact branes do not reproduce the +1 within the tested framework.**
+  - Flat space has no compact branes of the needed kind (checked two ways).
+  - Compact branes move only through their loops (McLean's theorem), and the known example, a 3-sphere, has none.
+- **Goal 2 (doc 97).** Whether the n_s tension of the Boyle–Turok mechanism was already discussed: not found in the sources searched (19 citing papers, 5 full texts, the ACT DR6 paper, 2 reviews).
+- **Disclosed.** Several numerical checks were adjusted after the first runs: a threshold, a finite-size correction, a tolerance, and a faster-than-predicted remainder rate (−3 vs −2). All are listed in doc 148.
+
+**Verdict.** SHARPENED_CONDITIONAL: the far-region assumption is now stated precisely; docs 121–122 keep their conditional status; nothing found contradicts the +1. Not significant.
+
+**Open doors after doc 148:**
+1. The two-weight linear test on the brane-tube model R³ × Taub-NUT (free, next).
+2. Watch for FHN's promised paper on Dirac-type fixed loci, and any G₂ result in the quasi-fibred-boundary class.
+3. A compact variant with branes crossing at the hexagonal angle and b₁ ≥ 1; doc 122's boundary terms on the brane tubes.
+4. Everything listed after docs 146 and 149 stays open; door one's global solve is paid (ask first); doc 139 stays reserved.
+5. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
