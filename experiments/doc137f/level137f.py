@@ -3,6 +3,8 @@
 Criteria: experiments/doc137f/criteria137f.json (commit cad8660, pushed before any code). Originator: Shawn Dykes. Free, local.
 Every stage is a short separate process that saves to WORK137F and logs to /workspace/sam3-137f-progress.txt."""
 import sys, os, json, math, time, pickle
+for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+    os.environ.setdefault(_v, "3")                                     # avoid BLAS oversubscription on the shared box
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "doc137e"))
@@ -33,12 +35,20 @@ def save_ls(ls, fn): pickle.dump({j: [(irr["pq"], Am, c) for irr, Am, c in s.ter
 def load_ls(fn): return LogSection({j: C.Section([(SE.load_irr(*pq), Am, c) for pq, Am, c in t]) for j, t in pickle.load(open(fn, "rb")).items()})
 
 
-def eta1_ls(lam1):
-    e1, _ = K.eta1(lam1); return LogSection({0: e1})
+def eta1_ls(lam1, tag):
+    """rate-lam1 first-order mode in the SAVED (0,2) basis, computed once per tag and stored: null-vector phases from SVD depend on BLAS
+    threading, so recomputing eta1 in another process could change its phase relative to the stored eta2, eta3 (found and fixed, see log)"""
+    fn = wp(f"{tag}_eta1.pkl")
+    if not os.path.exists(fn):
+        irr = SE.load_irr(0, 2); b, d = K._OPS[(0, 2)]
+        Ahat = S2.mode(irr["V"], b, d, lam1)
+        pickle.dump({0: [((0, 2), Ahat, np.ones(1, complex))]}, open(fn, "wb"))
+        checkpoint(f"doc137f: eta1 for [{tag}] (lam1={lam1:.6f}) computed in the saved (0,2) basis and stored")
+    return load_ls(fn)
 
 
 def etas_for(tag, lam1, N):
-    return [eta1_ls(lam1)] + [load_ls(wp(f"{tag}_eta{k}.pkl")) for k in range(2, N)]
+    return [eta1_ls(lam1, tag)] + [load_ls(wp(f"{tag}_eta{k}.pkl")) for k in range(2, N)]
 
 
 # ---------- the stacked log system ----------
