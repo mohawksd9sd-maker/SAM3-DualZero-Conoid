@@ -1,0 +1,140 @@
+2026-12-05 13:31:48 CST doc137f: started (level 5 with log-carrying ansatz). Writing pre-registration before any code.
+2026-12-05 13:32:23 CST doc137f: criteria pushed cad8660 [1/4]
+2026-12-05 13:33:24 CST doc137f: level137f.py (log sections, stacked log solver, src/solve stages) written
+2026-12-05 13:33:38 CST doc137f stage src [main] level 2 node L=-1.0: ns=60 (2s)
+2026-12-05 13:33:41 CST doc137f stage src [main] level 2 node L=+0.0: ns=60 (2s)
+2026-12-05 13:33:44 CST doc137f stage src [main] level 2 node L=+1.0: ns=60 (2s)
+2026-12-05 13:33:47 CST doc137f stage src [main] level 2 node L=+2.0: ns=60 (3s)
+2026-12-05 13:34:34 CST doc137f stage solve [main] level 2: d_S=0 degcons=0.0e+00 fit=1.7e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (0, 2)#0:0 (0, 4)#0:0 eta2 log degree=0
+2026-12-05 13:35:31 CST doc137f stage src [main] level 3 node L=-1.0: ns=60 (33s)
+2026-12-05 13:35:35 CST doc137e stage irr (10, 0) dim=286 cas=140.000 u2inv=1 swap(u2,even)=(1, 0) homs=[1, 4, 9, 12, 9, 4] (108s)
+2026-12-05 13:35:49 CST doc137f: way-2 stages added; local commit 0973216
+2026-12-05 13:36:04 CST doc137f: run2.sh launched detached (waits for run1 + irreps)
+2026-12-05 13:36:05 CST doc137f stage src [main] level 3 node L=+0.0: ns=60 (29s)
+2026-12-05 13:36:56 CST doc137f stage src [main] level 3 node L=+1.0: ns=60 (29s)
+2026-12-05 13:37:05 CST doc137f: assembly code; local commit 9cb098c
+2026-12-05 13:37:50 CST doc137f stage src [main] level 3 node L=+2.0: ns=60 (33s)
+2026-12-05 13:45:10 CST doc137e stage irr (8, 1) dim=429 cas=120.000 u2inv=0 swap(u2,even)=(0, 0) homs=- (573s)
+2026-12-05 13:45:10 CST doc137f stage solve [main] level 3: d_S=0 degcons=0.0e+00 fit=1.8e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (0, 4)#0:0 (0, 6)#0:0 eta3 log degree=0
+2026-12-05 13:48:38 CST doc137f stage src [main] level 4 node L=-1.0: ns=60 (162s)
+2026-12-05 13:54:52 CST doc137f: capped BLAS threads at 3 per stage process (shared box, load ~21) - affects speed only
+2026-12-05 13:55:56 CST doc137f stage src [main] level 4 node L=+0.0: ns=60 (393s)
+2026-12-05 13:56:33 CST doc137f stage src [main] level 4 node L=+1.0: ns=60 (18s)
+2026-12-05 13:56:58 CST doc137f stage src [main] level 4 node L=+2.0: ns=60 (13s)
+2026-12-05 13:57:59 CST doc137e stage irr (8, 2) dim=810 cas=148.000 u2inv=1 swap(u2,even)=(1, 1) homs=[1, 6, 15, 20, 15, 6] (768s)
+2026-12-05 13:58:30 CST doc137e stage irr (6, 3) dim=770 cas=132.000 u2inv=0 swap(u2,even)=(0, 0) homs=- (30s)
+2026-12-05 13:58:38 CST doc137f stage solve [main] level 4: d_S=3 degcons=0.0e+00 fit=2.2e-14 J_min per sector=(0, 0)#0:None (4, 0)#0:None (8, 0)#0:None (0, 2)#0:None (4, 2)#0:None (0, 4)#0:None (4, 4)#0:None (0, 6)#0:None (0, 8)#0:None eta4 log degree=4
+2026-12-05 14:00:33 CST doc137e stage irr (6, 4) dim=1190 cas=164.000 u2inv=1 swap(u2,even)=(1, 0) homs=[1, 6, 15, 20, 15, 6] (123s)
+2026-12-05 14:07:09 CST doc137e stage irr (4, 5) dim=935 cas=152.000 u2inv=0 swap(u2,even)=(0, 0) homs=- (396s)
+2026-12-05 14:07:47 CST doc137f: BUG found and fixed: eta1 was recomputed in every stage process; its SVD null-vector phase changed after the BLAS-thread cap, so level-4 nodes L=1,2 used an eta1 with a different phase from the stored eta2/eta3 (spurious d_S=3, nothing solvable). Fix: eta1 computed once per tag in the saved (0,2) basis and stored. Killed run1/run2 (run2 had not started), moved all main_* outputs to discarded_phase_bug/, rerunning.
+2026-12-05 14:08:01 CST doc137f: run3.sh launched detached; local commit faef49a
+2026-12-05 14:08:02 CST doc137f: eta1 for [main] (lam1=1.000000) computed in the saved (0,2) basis and stored
+2026-12-05 14:08:04 CST doc137f stage src [main] level 2 node L=-1.0: ns=60 (2s)
+2026-12-05 14:08:06 CST doc137f stage src [main] level 2 node L=+0.0: ns=60 (2s)
+2026-12-05 14:08:09 CST doc137f stage src [main] level 2 node L=+1.0: ns=60 (3s)
+2026-12-05 14:08:13 CST doc137f stage src [main] level 2 node L=+2.0: ns=60 (2s)
+2026-12-05 14:08:14 CST doc137f stage solve [main] level 2: d_S=0 degcons=0.0e+00 fit=1.8e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (0, 2)#0:0 (0, 4)#0:0 eta2 log degree=0
+2026-12-05 14:08:19 CST doc137f stage src [main] level 3 node L=-1.0: ns=60 (4s)
+2026-12-05 14:08:25 CST doc137f stage src [main] level 3 node L=+0.0: ns=60 (4s)
+2026-12-05 14:08:30 CST doc137f stage src [main] level 3 node L=+1.0: ns=60 (4s)
+2026-12-05 14:08:35 CST doc137f stage src [main] level 3 node L=+2.0: ns=60 (4s)
+2026-12-05 14:08:40 CST doc137f stage solve [main] level 3: d_S=0 degcons=0.0e+00 fit=2.4e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (0, 4)#0:0 (0, 6)#0:0 eta3 log degree=0
+2026-12-05 14:09:01 CST doc137f stage src [main] level 4 node L=-1.0: ns=60 (9s)
+2026-12-05 14:09:23 CST doc137f stage src [main] level 4 node L=+0.0: ns=60 (9s)
+2026-12-05 14:09:45 CST doc137f stage src [main] level 4 node L=+1.0: ns=60 (9s)
+2026-12-05 14:10:06 CST doc137f stage src [main] level 4 node L=+2.0: ns=60 (9s)
+2026-12-05 14:10:57 CST doc137e stage irr (4, 6) dim=1330 cas=188.000 u2inv=1 swap(u2,even)=(1, 1) homs=[1, 6, 15, 20, 15, 6] (227s)
+2026-12-05 14:11:21 CST doc137f stage solve [main] level 4: d_S=0 degcons=0.0e+00 fit=2.2e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (8, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (0, 4)#0:1 (4, 4)#0:0 (0, 6)#0:0 (0, 8)#0:0 eta4 log degree=1
+2026-12-05 14:11:21 CST doc137f: main levels 2-4 redone
+2026-12-05 14:12:04 CST doc137e stage irr (2, 7) dim=836 cas=180.000 u2inv=0 swap(u2,even)=(0, 0) homs=- (66s)
+2026-12-05 14:20:15 CST doc137e stage irr (2, 8) dim=1134 cas=220.000 u2inv=1 swap(u2,even)=(1, 0) homs=[1, 6, 13, 16, 13, 6] (490s)
+2026-12-05 14:20:19 CST doc137e stage irr (0, 9) dim=385 cas=216.000 u2inv=0 swap(u2,even)=(0, 0) homs=- (3s)
+2026-12-05 14:20:26 CST doc137e stage irr (0, 10) dim=506 cas=260.000 u2inv=1 swap(u2,even)=(1, 1) homs=[1, 2, 5, 8, 5, 2] (7s)
+2026-12-05 14:20:26 CST doc137f stage: all level-5 candidate irreps built
+2026-12-05 14:20:35 CST doc137e stage R0 rate 5 (0, 0): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:20:36 CST doc137e stage R0 rate 5 (2, 0): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 0)
+2026-12-05 14:20:36 CST doc137e stage R0 rate 5 (4, 0): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:20:37 CST doc137e stage R0 rate 5 (6, 0): genuine (w1,w2)=(1,1) S_sys=1 swap(u2,even)=(1, 0)
+2026-12-05 14:20:37 CST doc137e stage R0 rate 5 (8, 0): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:20:38 CST doc137e stage R0 rate 5 (10, 0): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 0)
+2026-12-05 14:20:42 CST doc137e stage R0 rate 5 (0, 2): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:20:43 CST doc137e stage R0 rate 5 (2, 2): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 0)
+2026-12-05 14:20:43 CST doc137e stage R0 rate 5 (4, 2): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:20:45 CST doc137e stage R0 rate 5 (6, 2): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 0)
+2026-12-05 14:20:52 CST doc137e stage R0 rate 5 (8, 2): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:21:01 CST doc137e stage R0 rate 5 (0, 4): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:21:02 CST doc137e stage R0 rate 5 (2, 4): genuine (w1,w2)=(0,0) S_sys=1 swap(u2,even)=(1, 0)
+2026-12-05 14:21:06 CST doc137e stage R0 rate 5 (4, 4): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:21:32 CST doc137e stage R0 rate 5 (6, 4): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 0)
+2026-12-05 14:21:48 CST doc137e stage R0 rate 5 (0, 6): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:21:53 CST doc137e stage R0 rate 5 (2, 6): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 0)
+2026-12-05 14:22:43 CST doc137e stage R0 rate 5 (4, 6): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:23:01 CST doc137e stage R0 rate 5 (0, 8): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:23:53 CST doc137e stage R0 rate 5 (2, 8): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 0)
+2026-12-05 14:23:54 CST doc137e stage R0 rate 5 (0, 10): genuine (w1,w2)=(0,0) S_sys=0 swap(u2,even)=(1, 1)
+2026-12-05 14:23:54 CST doc137f stage R0 rate 5 complete
+2026-12-05 14:27:30 CST doc137f stage src [main] level 5 node L=-1.0: ns=60 (36s)
+2026-12-05 14:31:03 CST doc137f stage src [main] level 5 node L=+0.0: ns=60 (35s)
+2026-12-05 14:34:35 CST doc137f stage src [main] level 5 node L=+1.0: ns=60 (35s)
+2026-12-05 14:41:11 CST doc137f stage src [main] level 5 node L=+2.0: ns=60 (40s)
+2026-12-05 15:02:54 CST doc137f stage solve [main] level 5: d_S=1 degcons=1.2e-15 fit=2.7e-14 J_min per sector=(0, 0)#0:1 (4, 0)#0:1 (8, 0)#0:1 (0, 2)#0:1 (4, 2)#0:1 (8, 2)#0:1 (0, 4)#0:1 (4, 4)#0:1 (0, 6)#0:1 (4, 6)#0:1 (0, 8)#0:1 (0, 10)#0:1 eta5 log degree=1
+2026-12-05 15:10:24 CST doc137f stage w2src level 5 node L=-2.0: done, FD error estimate (h vs 2h) 0.0e+00
+2026-12-05 15:11:06 CST doc137f: run4_ctrl (gauge-mode controls) started in parallel
+2026-12-05 15:11:06 CST doc137f: eta1 for [ctrlA] (lam1=0.623475) computed in the saved (0,2) basis and stored
+2026-12-05 15:11:08 CST doc137f stage src [ctrlA] level 2 node L=-1.0: ns=60 (2s)
+2026-12-05 15:11:10 CST doc137f stage src [ctrlA] level 2 node L=+0.0: ns=60 (2s)
+2026-12-05 15:11:13 CST doc137f stage src [ctrlA] level 2 node L=+1.0: ns=60 (2s)
+2026-12-05 15:11:15 CST doc137f stage src [ctrlA] level 2 node L=+2.0: ns=60 (2s)
+2026-12-05 15:11:16 CST doc137f stage solve [ctrlA] level 2: d_S=0 degcons=0.0e+00 fit=1.0e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (0, 2)#0:0 (0, 4)#0:0 eta2 log degree=0
+2026-12-05 15:11:21 CST doc137f stage src [ctrlA] level 3 node L=-1.0: ns=60 (4s)
+2026-12-05 15:11:26 CST doc137f stage src [ctrlA] level 3 node L=+0.0: ns=60 (4s)
+2026-12-05 15:11:32 CST doc137f stage src [ctrlA] level 3 node L=+1.0: ns=60 (4s)
+2026-12-05 15:11:37 CST doc137f stage src [ctrlA] level 3 node L=+2.0: ns=60 (4s)
+2026-12-05 15:11:42 CST doc137f stage solve [ctrlA] level 3: d_S=0 degcons=0.0e+00 fit=1.1e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (0, 4)#0:0 (0, 6)#0:0 eta3 log degree=0
+2026-12-05 15:12:04 CST doc137f stage src [ctrlA] level 4 node L=-1.0: ns=60 (9s)
+2026-12-05 15:12:27 CST doc137f stage src [ctrlA] level 4 node L=+0.0: ns=60 (9s)
+2026-12-05 15:12:49 CST doc137f stage src [ctrlA] level 4 node L=+1.0: ns=60 (9s)
+2026-12-05 15:13:10 CST doc137f stage src [ctrlA] level 4 node L=+2.0: ns=60 (9s)
+2026-12-05 15:14:26 CST doc137f stage solve [ctrlA] level 4: d_S=0 degcons=0.0e+00 fit=1.5e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (8, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (0, 4)#0:0 (4, 4)#0:0 (0, 6)#0:0 (0, 8)#0:0 eta4 log degree=0
+2026-12-05 15:14:59 CST doc137f stage w2src level 5 node L=-0.5: done, FD error estimate (h vs 2h) 0.0e+00
+2026-12-05 15:18:04 CST doc137f stage src [ctrlA] level 5 node L=-1.0: ns=60 (36s)
+2026-12-05 15:19:31 CST doc137f stage w2src level 5 node L=+0.5: done, FD error estimate (h vs 2h) 0.0e+00
+2026-12-05 15:21:40 CST doc137f stage src [ctrlA] level 5 node L=+0.0: ns=60 (36s)
+2026-12-05 15:27:00 CST doc137f stage w2src level 5 node L=+1.5: done, FD error estimate (h vs 2h) 0.0e+00
+2026-12-05 15:28:19 CST doc137f stage src [ctrlA] level 5 node L=+1.0: ns=60 (39s)
+2026-12-05 15:32:03 CST doc137f stage src [ctrlA] level 5 node L=+2.0: ns=60 (38s)
+2026-12-05 15:50:36 CST doc137f stage solve [ctrlA] level 5: d_S=0 degcons=0.0e+00 fit=2.2e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (8, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (8, 2)#0:0 (0, 4)#0:0 (4, 4)#0:0 (0, 6)#0:0 (4, 6)#0:0 (0, 8)#0:0 (0, 10)#0:0 eta5 log degree=0
+2026-12-05 15:50:37 CST doc137f: eta1 for [ctrlB] (lam1=1.623475) computed in the saved (0,2) basis and stored
+2026-12-05 15:50:38 CST doc137f stage src [ctrlB] level 2 node L=-1.0: ns=60 (2s)
+2026-12-05 15:50:40 CST doc137f stage src [ctrlB] level 2 node L=+0.0: ns=60 (2s)
+2026-12-05 15:50:43 CST doc137f stage src [ctrlB] level 2 node L=+1.0: ns=60 (2s)
+2026-12-05 15:50:45 CST doc137f stage src [ctrlB] level 2 node L=+2.0: ns=60 (2s)
+2026-12-05 15:50:46 CST doc137f stage solve [ctrlB] level 2: d_S=0 degcons=0.0e+00 fit=1.8e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (0, 2)#0:0 (0, 4)#0:0 eta2 log degree=0
+2026-12-05 15:50:52 CST doc137f stage src [ctrlB] level 3 node L=-1.0: ns=60 (5s)
+2026-12-05 15:50:58 CST doc137f stage src [ctrlB] level 3 node L=+0.0: ns=60 (6s)
+2026-12-05 15:51:04 CST doc137f stage src [ctrlB] level 3 node L=+1.0: ns=60 (4s)
+2026-12-05 15:51:09 CST doc137f stage src [ctrlB] level 3 node L=+2.0: ns=60 (4s)
+2026-12-05 15:51:14 CST doc137f stage solve [ctrlB] level 3: d_S=0 degcons=0.0e+00 fit=1.7e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (0, 4)#0:0 (0, 6)#0:0 eta3 log degree=0
+2026-12-05 15:51:34 CST doc137f stage src [ctrlB] level 4 node L=-1.0: ns=60 (8s)
+2026-12-05 15:51:45 CST doc137f stage w2solve level 5: d_S=1 eps_fd=0.0e+00 fit=3.1e-14 max coef diff=4.4e-12 (0, 0)#0:J1 (4, 0)#0:J1 (8, 0)#0:J1 (0, 2)#0:J1 (4, 2)#0:J1 (8, 2)#0:J1 (0, 4)#0:J1 (4, 4)#0:J1 (0, 6)#0:J1 (4, 6)#0:J1 (0, 8)#0:J1 (0, 10)#0:J1
+2026-12-05 15:51:55 CST doc137f stage src [ctrlB] level 4 node L=+0.0: ns=60 (8s)
+2026-12-05 15:52:16 CST doc137f stage src [ctrlB] level 4 node L=+1.0: ns=60 (8s)
+2026-12-05 15:52:36 CST doc137f stage src [ctrlB] level 4 node L=+2.0: ns=60 (8s)
+2026-12-05 15:52:59 CST doc137f stage solve [shift] level 4: d_S=0 degcons=0.0e+00 fit=2.2e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (8, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (0, 4)#0:1 (4, 4)#0:0 (0, 6)#0:0 (0, 8)#0:0 eta4 log degree=1
+2026-12-05 15:53:51 CST doc137f stage solve [ctrlB] level 4: d_S=0 degcons=0.0e+00 fit=2.6e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (8, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (0, 4)#0:0 (4, 4)#0:0 (0, 6)#0:0 (0, 8)#0:0 eta4 log degree=0
+2026-12-05 15:56:32 CST doc137f stage src [shift] level 5 node L=-1.0: ns=60 (36s)
+2026-12-05 15:59:02 CST doc137f stage src [ctrlB] level 5 node L=-1.0: ns=60 (129s)
+2026-12-05 16:01:57 CST doc137f: tests draft committed locally; waiting on run3 shift/level 5 and run4 ctrlB level 5
+2026-12-05 16:03:16 CST doc137f stage src [shift] level 5 node L=+0.0: ns=60 (82s)
+2026-12-05 16:05:20 CST doc137f stage src [ctrlB] level 5 node L=+0.0: ns=60 (47s)
+2026-12-05 16:08:29 CST doc137f stage src [shift] level 5 node L=+1.0: ns=60 (72s)
+2026-12-05 16:10:58 CST doc137f stage src [ctrlB] level 5 node L=+1.0: ns=60 (123s)
+2026-12-05 16:13:21 CST doc137f stage src [shift] level 5 node L=+2.0: ns=60 (38s)
+2026-12-05 16:14:41 CST doc137f stage src [ctrlB] level 5 node L=+2.0: ns=60 (39s)
+2026-12-05 16:30:28 CST doc137f stage solve [shift] level 5: d_S=1 degcons=3.1e-15 fit=2.9e-14 J_min per sector=(0, 0)#0:1 (4, 0)#0:1 (8, 0)#0:1 (0, 2)#0:1 (4, 2)#0:1 (8, 2)#0:1 (0, 4)#0:1 (4, 4)#0:1 (0, 6)#0:1 (4, 6)#0:1 (0, 8)#0:1 (0, 10)#0:1 eta5 log degree=1
+2026-12-05 16:31:45 CST doc137f stage solve [ctrlB] level 5: d_S=0 degcons=0.0e+00 fit=2.3e-14 J_min per sector=(0, 0)#0:0 (4, 0)#0:0 (8, 0)#0:0 (0, 2)#0:0 (4, 2)#0:0 (8, 2)#0:0 (0, 4)#0:0 (4, 4)#0:0 (0, 6)#0:0 (4, 6)#0:0 (0, 8)#0:0 (0, 10)#0:0 eta5 log degree=0
+2026-12-05 16:31:45 CST doc137f: run4_ctrl finished
+2026-12-05 16:51:25 CST FAIL solve ctrlB 5
+2026-12-05 16:51:25 CST doc137f: run3 (main 2-5, R0, way 2, shift, controls) finished
+2026-12-05 16:51:30 CST doc137f: killed redundant duplicate ctrlB level-5 solve (output already saved by run4_ctrl at 16:31:45)
+2026-12-05 16:54:39 CST doc137f assemble level 5: outcome SURVIVES_ORDER_5; checks {'validation': True, 'way2': True, 'gauge_modes': True, 'random': True, 'log_teeth': True, 'shift': True, 'degree': True, 'no_grey': True, 'two_internal': True}
