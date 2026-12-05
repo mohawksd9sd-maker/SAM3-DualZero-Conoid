@@ -1,0 +1,111 @@
+{
+ "M1": {
+  "K_weight": [
+   6.999999999999998,
+   6.999999999999999
+  ],
+  "period_over_area": [
+   0.32716515254078793,
+   0.32716515254078793,
+   0.32716515254078793
+  ],
+  "pass_": true
+ },
+ "M2": {
+  "W": 0,
+  "V": "identically 0",
+  "knob": "non-normalizable locally (doc 126: L2 norm ~ R^3)",
+  "reading": "not fixed within the local G2/ALC framework",
+  "pass_": true
+ },
+ "M3": {
+  "n_solutions": 8,
+  "max_abs_Phi": 1.038492833708494e-08,
+  "V_min": 0.0,
+  "V_scan_positive_off_zero": true,
+  "pass_": true,
+  "reading": "flux on the triangle S^3 fixes a = 0 (SUSY Minkowski, W = 0); the other moduli stay flat"
+ },
+ "M4": {
+  "real_c": {
+   "n_solutions": 0
+  },
+  "real_c_with_ND": {
+   "n_solutions": 0
+  },
+  "control_complex_c": {
+   "n_solutions": 6,
+   "s": [
+    4.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "analytic_s": [
+    4.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "u": -2.9394704609217646e-24
+  },
+  "algebra": "D_i W = 0 with K = -sum w_i log s_i (sum w_i = 7) gives Im W = Im c + (7/2) Im W, so Im W = -Im c / 2.5; a real Freund-Rubin constant forces W = 0 and s_i = 0",
+  "pass_": true
+ },
+ "M5": {
+  "Z3_fixed_point_transverse_coords": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "half_period_line_contains_Z3_point": false,
+  "half_period_triangle_area_over_3sqrt3": 0.25,
+  "K_invariance_max": 0.0,
+  "rows": [
+   {
+    "N0": 1.0,
+    "ND": -0.25,
+    "condition_ND_plus_kN0_zero": true,
+    "max_deriv_y0": 0.0,
+    "max_deriv_half": 3.469446951953614e-11,
+    "W_change_under_half_mirror": 1.7763568394002505e-15
+   },
+   {
+    "N0": 1.0,
+    "ND": 0.7,
+    "condition_ND_plus_kN0_zero": false,
+    "max_deriv_y0": 0.0,
+    "max_deriv_half": 0.023847549875805063,
+    "W_change_under_half_mirror": 1.552502154549328
+   },
+   {
+    "N0": 2.0,
+    "ND": -0.5,
+    "condition_ND_plus_kN0_zero": true,
+    "max_deriv_y0": 0.0,
+    "max_deriv_half": 6.245004513516506e-11,
+    "W_change_under_half_mirror": 2.220446049250313e-16
+   },
+   {
+    "N0": 1.0,
+    "ND": 0.0,
+    "condition_ND_plus_kN0_zero": false,
+    "max_deriv_y0": 0.0,
+    "max_deriv_half": 0.0035239700948985764,
+    "W_change_under_half_mirror": 0.35144568619396654
+   }
+  ],
+  "three_zero_map": {
+   "mirror_is_x_to_1_over_x": true,
+   "y0_maps_to": 1.0,
+   "half_period_maps_to": -1.0
+  },
+  "pass_": true
+ },
+ "verdict": {
+  "outcome": "A0_CRITICAL_ONLY",
+  "all_checks_pass": true,
+  "significant": false,
+  "summary": "a = 0 is the vacuum when G-flux threads the triangle S^3 (SUSY Minkowski) and is a symmetric critical point in every mirror-invariant setting; the doc 129 AdS mechanism does not lift (no Romans mass); the half-period point is symmetric only for tuned flux N_D = -k N_0"
+ }
+}

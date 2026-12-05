@@ -1,0 +1,7 @@
+doc 130 results (originator: Shawn Dykes)
+M1 K weight [np.float64(6.999999999999998), np.float64(6.999999999999999)] (expect 7); triangle period/area [np.float64(0.32716515254078793), np.float64(0.32716515254078793), np.float64(0.32716515254078793)]: True
+M2 local, no flux: W = 0, V = 0, knob non-normalizable -> not fixed within local G2/ALC
+M3 triangle flux: 8 SUSY solutions from random starts, max |Phi| 1.04e-08; V >= 0 with unique zero at a = 0 over one period: True: True
+M4 compact full flux: real c -> 0 SUSY solutions; real c + N_D -> 0; control complex c -> 6 (s = [4.0, 1.0, 1.0, 1.0] vs analytic [4.0, 1.0, 1.0, 1.0]): True
+M5 Z3 fixed points transverse [0.0, 0.0, 0.0] (half-period line has one: False); K invariance 0.0e+00; N0=1.0 ND=-0.250: cond=True d0=0.0e+00 dhalf=3.5e-11 dW=1.8e-15; N0=1.0 ND=0.700: cond=False d0=0.0e+00 dhalf=2.4e-02 dW=1.6e+00; N0=2.0 ND=-0.500: cond=True d0=0.0e+00 dhalf=6.2e-11 dW=2.2e-16; N0=1.0 ND=0.000: cond=False d0=0.0e+00 dhalf=3.5e-03 dW=3.5e-01; three-zero map mirror x<->1/x True: True
+outcome A0_CRITICAL_ONLY; all checks pass True
