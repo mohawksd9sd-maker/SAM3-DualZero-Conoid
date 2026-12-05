@@ -1,0 +1,29 @@
+{
+ "doc": "154",
+ "title": "Doc 116's untested frameworks: symmetry-breaking deformations, and ALC (finite-circle) matching for the second-order block",
+ "originator": "Shawn Dykes",
+ "source": "wording-audit row 'bending the cones is blocked at second order (docs 115-116): blocked within Foscolo's second-order framework for the homogeneous flag link with Z3 symmetry; untested: symmetry-breaking deformations; ALC (finite-circle) matching instead of conical gluing'",
+ "questions": {
+  "Q1": "Symmetry-breaking deformations: (a) is the second-order obstruction nonzero for generic link deformations xi in su(3) that break every symmetry (not only the doc 116 tau-survivors), and for independent deformations of the three cones (Z3/S3 tie dropped)? (b) using doc 145's complete rate list, is there any other genuine rate-0 deformation direction (any irrep) that could act as a symmetry-breaking partner?",
+  "Q2": "ALC matching, rate-and-representation selection rule [heuristic, I]: on the matching annulus of a finite-circle geometry both roots of each indicial pair (lambda_plus, lambda_minus = -7 - lambda_plus) are allowed. A second-order term can cancel the rate-0 (1,1) obstruction only if it comes from a product of a genuine mode at rate lambda_a and one at rate lambda_b with lambda_a + lambda_b = 0 and (1,1) contained in R_a x R_b. Do such pairs exist with lambda_plus up to 11 (Casimir cap 330)? Variant: require the outer (lambda_minus) mode to be U(2)-invariant (circle-symmetric background)."
+ },
+ "methods_two_ways": {
+  "Q1a": "way 1 doc 116's numerical obstruction tensor Ob on 2000 random generic xi and on random per-cone triples; way 2 the equivariance formula |Ob| = kappa |(xi^2)_0| with |(xi^2)_0|^2 = |xi|^4 / 6, kappa from doc 116",
+  "Q1b": "doc 145 stage-A table (genuine counts two ways: eigenvalue count and first-order system), re-read and re-run",
+  "Q2": "mode counts two ways (doc 145 analyse: genuine_w1 vs genuine_w2) at both roots; rate sums exact in rationals (1 + 4 mu must be a perfect square for an integer pair) and numerically; (1,1) in R_a x R_b two ways (weight multiset subtraction and the known SU(3) tensor rule via characters at random torus points)"
+ },
+ "controls": {
+  "C1": "Q1a: xi = 0 gives Ob = 0; doc 116's value 44.3405 per unit xi reproduced",
+  "C2": "Q2 conical (CS) case: only lambda_plus allowed at the apex, so the only rate-0 products are rate 0 x rate 0 - the finder must return no cancelling pair (reproducing doc 116)",
+  "C3": "Q2 planted list: a fake genuine mode at rate 7 in (1,1) must produce a pair with the rate-0 mode's partner at -7"
+ },
+ "pass_rules": {
+  "P1": "controls pass",
+  "P2": "ways agree for every count and containment used",
+  "P3": "Q2 is a necessary-condition heuristic: a found pair means only 'not excluded by rates and representations' (door stays open, no claim of cancellation); no pair up to the cutoff means 'not found within the selection rule up to rate 11'"
+ },
+ "verdict_labels": ["Q1: OBSTRUCTED_FOR_ALL_TESTED / UNOBSTRUCTED_DIRECTION_FOUND / UNDETERMINED", "Q2: PAIRS_ALLOWED (door open, list them) / NOT_FOUND_WITHIN_SELECTION_RULE_UP_TO_CUTOFF / UNDETERMINED / PARKED (if the scan exceeds light memory)"],
+ "assumptions": ["[R] Foscolo arXiv:1601.04400 Thm 5.10 (reproduced in doc 116)", "[D] doc 145 mode machinery", "[I] the ALC matching heuristic: rate sums on an annulus; amplitudes and the actual ALC metric are not computed", "[A] U(2)-invariant outer background for the variant"],
+ "wording_rule": "negatives are 'not found within F'; nothing closed; not significant unless it is",
+ "compute": "free, local; Q2 scan expected minutes, detached with checkpoints if longer"
+}
