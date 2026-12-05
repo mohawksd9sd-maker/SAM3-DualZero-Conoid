@@ -1,0 +1,15 @@
+A1 three zeros on CP3 (Sigma = -i GEN): pass=True max errors {'U2': 1.84297022087776e-14, 'w': 2.498001805406602e-16, 'j': 2.498001805406602e-16, 'brane_pm1': 0.0, 'horiz': 0.0, 'same_S2': 1.1064640966989828e-16, 'antipodal': 4.440892098500626e-16, 'equator': 4.163336342344337e-16, 'spread': 8.881784197001252e-16, 'PN_fiber': 2.1692731407682864e-16, 'notfiber': 0.0}
+A2 squash content Q (way1 Schur / way2 Monte Carlo): rate1: 0.285714 / 0.3036+-0.0125; rate2.17891: 0.031568 / 0.0332+-0.0027; rate4: 0.336000 / 0.3207+-0.0153; gauge0.6235: 0.151413 / 0.1560+-0.0077; gauge1.6235: 0.000000 / 0.0000+-0.0000
+A2 rate-1 fractions {'rr': 1.7106882757924977e-31, 'rV': 9.775641233093192e-31, 'rH': 2.204249497582366e-30, 'VV_tr': 0.19047619047619063, 'VV_0': 2.257039946020885e-31, 'VH': 0.4761904761904762, 'HH_tr': 0.09523809523809525, 'HH_0': 0.23809523809523797, 'Q': 0.28571428571428586}
+A2 rate-1 profile: VV amplitude = c F14 (resid 4.8e-15), H amp = -V/2 (rel 5.6e-16), fiber-constant (worst 2.1e-12); symmetry forcing dim 1
+A2 gauge range rate-1 {'Q_min': -1.1102230246251568e-16, 'Q_max': 0.6344266461193654, 'eta_weight_in_Qmax_vector': 0.8796397525927783, 'n_gauge': 3}
+A2 two ways (registered 400-sample MC): all within 3 SE = False; misses {'rate2.17891': ['HH_0']}; disclosed follow-up {'mode': 'rate2.17891', 'n': 3000, 'z': {'VV_tr': -1.3158420617587196, 'VV_0': -0.11728651916670425, 'VH': 0.31997012251637935, 'HH_tr': -1.3158420617586601, 'HH_0': 0.021628086837758635, 'Q': -1.3158420617586957}, 'agree_3se_all': True}
+controls: positive {'max_recovery_err': 3.3818503553106893e-12, 'Q_min': 0.9999999999999999, 'pass_': True}; negative {'n': 200, 'n_homs': 13, 'Q_mean': 0.223498154485551, 'Q_std': 0.12859279596549392, 'Q_min': 0.00463516376907205, 'Q_max': 0.6099676440688249}
+VERDICT A: NOT_FOUND_WITHIN_FRAMEWORK; three zeros distinguished: YES, but forced by the U(2) circle symmetry, not by light-first
+B1 size: not fixable by Sigma + cone: dilation r -> c r preserves Sigma and phi_C and maps t -> c t (level-4 log term absorbed by A -> A + log(c) B; residuals [1.15e-14, 1.02e-14, 1.18e-14, 1.57e-14])
+B2 sign: {'meaningful': True, 'conj_phi_sign': -0.9999999999999994, 'conj_eta_ratio': '(-0.9999999999999997+2.2182451787779944e-16j)', 'w_on_v0': '(1-4.163336342344337e-17j)', 'meaning': 't > 0 (real form with positive fiber amplitude on the brane locus): twistor fibers over the brane locus (Sigma = +-1 poles) grow, the base shrinks there (H amplitude = -1/2 of V), fibers over the PN circle shrink', 'fixed_by_Sigma': False}
+B3 fourth point: s0 = sqrt(3/5) = 0.774596669241; cross-ratios [-6.872983346207, -0.145497224368, 0.127016653793, 0.872983346207, 1.145497224368, 7.872983346207]; exact match with candidates: False
+VERDICT B: NOT_FOUND_WITHIN_FRAMEWORK
+C1 beta (genuine log coefficient): way1 0.0357406659932-0.0473674350982j; residue rel diff 1.3e-15; Laurent rel diff 9.9e-16; detuned Richardson rel diff 4.8e-10 (detuned exactly solvable: False; Laurent 3rd-order residual 2.59e-01)
+C2 tip direction error at log(delta) = -1e8: 2.0e-11
+VERDICT C: CLEAN_RESTATEMENT (predicts: False)
