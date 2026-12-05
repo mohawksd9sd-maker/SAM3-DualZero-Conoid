@@ -31,6 +31,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 119 | The tuned collision point is exactly three D6-branes through a point. Its split pieces are CP³ cones (two D6-branes each). The chiral count is 9 before and after. Moving a brane makes the problem **5-dimensional** (proven), so a 3D cloud run cannot answer the question. A hexagonal toy has exactly symmetric triple points. | proven / computed |
 | 120 | Analytic count for the moved-brane family asymptotic to the flag cone: constraints outnumber parameters by at least 9 (circle-symmetric count). This rests on an unproven mixed version of the Karigiannis–Lotay theory, so strictly it is inconclusive. | computed under stated assumptions |
 | 121 | The same count with a *finite* M-theory circle at infinity: the parameters exceed the constraints by +1, the brane displacement relative to the circle size. This rests on an unproven extension of the Foscolo–Haskins–Nordström theory. | computed under stated assumptions |
+| 122 | The next correction in the small-circle approximation: no obstruction. Hexagonal brane pairs bend (kink) at their meeting point, but in the triangle the bends cancel far away. The three cone-point obstructions are harmless, so the +1 survives (still conditional). | computed / argued under stated assumptions |
 
 ## What was ruled out
 
@@ -78,5 +79,24 @@ Every doc lists its own assumptions and failures. Tests for docs 88–120 run wi
 **What it would cost to go further.** A first, conditional estimate for actually computing the shape numerically on rented GPUs is about **$3,000–$8,300** (order of magnitude; details in doc 121).
 
 **Next step (free).** Before spending anything, compute the next correction in the small-circle approximation on the box. It is one linear equation on flat space. If it shows no obstruction, the paid step becomes worth considering.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 122: the next correction (December 2026)
+
+**What was asked.** Does the +1 from doc 121 survive the next level of approximation? And are the cone-point obstructions really harmless?
+
+**What came out.**
+- **The first approximation is exact.** Adding up the three branes' fields solves the leading equations exactly (checked to 2·10⁻¹⁰).
+- **At the next level, branes that cross at the hexagonal angle push on each other.** Each brane gets a small kink where it meets another, about 3/16 of the circle size, and must bend.
+  - The bending can always be solved for, it stays bounded, and in the triangle the kinks from the two meeting points on each brane cancel far away (the bend fades like 1/distance).
+  - The sliding freedom is untouched, so the +1 is unchanged.
+  - With the brane not moved, the bends cancel exactly, as the symmetry requires.
+  - Branes at the more symmetric "SU(2)" angle do not bend at all, which is the known check.
+- **The cone-point obstructions are harmless.** With a finite circle there are three of them (one more than doc 121 said), but the standard argument shows none of them actually restricts anything. The argument needs nothing beyond the assumption already made in doc 121.
+
+**Verdict.** The +1 survives this order: **survives, still conditional**. Not significant, since no sign changed and nothing was constructed.
+
+**Next free target.** The local solution around one crossing point: two branes at finite coupling, whose far field must show exactly this kink. It is a 3-dimensional problem.
 
 *Still: not constructed, not disproven.*
