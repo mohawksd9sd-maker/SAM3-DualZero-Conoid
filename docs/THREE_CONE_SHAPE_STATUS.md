@@ -54,6 +54,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 141 | Literature search for the exact combination in docs 137c–137d: a rate-1 squashing mode of the Atiyah–Witten cone, unobstructed through third order, used as a brane-crossing boundary condition. The ingredients (the cone and its two-D6 picture, linear conifold deformation theory, flag-cone rigidity at second order, ALC G₂ families, circle quotients) are in the standard literature. The specific combination was not found in the sources searched (arXiv, INSPIRE, Semantic Scholar, Google Scholar, and the fetched papers listed in the doc). Closest prior work: Karigiannis–Lotay; Atiyah–Witten; Foscolo 2016; Foscolo–Haskins–Nordström; Cvetič–Gibbons–Lü–Pope. | ingredients known; exact combination not found in the sources searched; doc 125 stays parked |
 | 142 | The cohomogeneity-one "symmetric cousin" of the rate-1 squashing mode. The mode is **not** in the Sp(2)-invariant (ODE) sector: it sits in a 14-dimensional irrep (Casimir 20) and its symmetry is exactly the circle's U(2) (dimension 4, checked two ways). No cohomogeneity-one ansatz containing both the cone and the mode was found within this framework (the only group transitive on CP³ that preserves the cone is Sp(2)). The largest symmetric ansatz is U(2), cohomogeneity three on the cone. Controls: the Sp(2) ODE was derived from the repo forms, matches Bryant–Salamon/CGLP exactly, reproduces Bryant–Salamon to 1e-12 with two integrators, is torsion-free directly to 3e-10, and a wrong ODE fails (0.14–0.42). | not in any ODE sector within this framework; the honest reduced problem is cohomogeneity three; doc 125 stays parked |
 | 138b | Door two, both halves. (U) Duality search on the 7-dimensional untwisted period space of T⁷/S3 with the exact Hitchin volume. The continuous automorphisms form a 10-dimensional algebra (gl(3)+gl(1), two ways), and all of them keep the T0 line fixed. 96 of 645,120 signed permutations preserve the volume (numeric and exact Q(√3)), and 0 send T0 to T1. Doc 135's 48 normaliser maps (24 tori-2/3 swaps, the control) are all among them. A direction-degree invariant (T0: 12, T1: 3, two ways) separates T0 from T1 under every linear volume automorphism. (V) Dedicated census: 280 parameter sets and 1,400 starts with a scale-invariant search. It found 34 vacua (mpmath-verified), so it is powered. 0 lie within 0.05 of the slice by both distance measures (nearest 0.076); identification hits 0; 32 of 34 sit at the Φ = 0 mirror point. The doc 138 AdS control is re-found. | selection mechanism not found within untwisted linear dualities and the FB–FE census; doors open |
+| 143 | Low-resolution U(2)-invariant (cohomogeneity-3) trial continuation of the rate-1 squashing mode from the cone (Hitchin flow, Casimir ≤ 60 and ≤ 110, order-7 log-aware series as inner data). Up to t ≈ 0.5 the two resolutions agree to ≤ 1% and the solution equals the formal series; beyond that, compatibility drift and resolution-dependent breakdown (end radii 132% / 57% apart). Bryant–Salamon control fails at C ≤ 110 with Radau; must-fail controls pass. Correction: doc 137b's rate-2.6235 and rate-3 modes are not torsion-free. Evidence only, not proof | UNDETERMINED (pre-registered) and RESOLUTION_LIMITED; settling, ALC end or singularity not found within this framework; paid boundary-value solve ($20–150) needs approval |
 
 ## What was ruled out
 
@@ -614,5 +615,24 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 2. Door two, still untested: twisted-sector (blow-up) moduli and their dualities, non-linear or non-perturbative U-dualities (E7(ℤ)-type, T → γ(T)), IIA and heterotic dual frames, non-geometric fluxes, landscape measures, and a larger census in the frameworks where this census found zero vacua (FC, FD_loop, FE_uplift_race).
 3. Doc 139: a smooth resolved G2. Doc 140: a metric or twistor norm on the three zeros.
 4. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 143: a cheap three-variable trial of the crossing mode (December 2026)
+
+**What was asked.** Start on the cone, push off along the rate-1 squashing mode (using the formal series from docs 137c–137d, now taken to seventh order), and march outward in the three-variable U(2)-symmetric class on the box. Does the shape settle down (AC), look like it has a fixed-size circle at infinity (ALC), or break?
+
+**What came out.**
+- **Out to t ≈ 0.5 (in units where the mode reaches order one at t ≈ 1) the computation is trustworthy.** Two resolutions agree to about 1%, and the result is the formal series itself: the cheap trial adds nothing the series did not already give.
+- **Past that, it breaks down in a way that depends on resolution.** The runs stop at t ≈ 2.7 / 2.0 at the low resolution and t ≈ 1.2 / 1.3 at the higher one, and the stopping point moves inward as resolution rises. That is the method failing, not evidence of a real singularity.
+- **Controls.** The Bryant–Salamon control passes at the low resolution and with one integrator at the higher one, but fails with the second integrator at the higher one (marching outward amplifies tiny errors like a growing power of t). The deliberately broken runs are caught.
+- **Side finding.** Two of doc 137b's growing modes (rates 2.62 and 3) turn out not to be genuine torsion-free modes; doc 137d's conclusion is unaffected. A δ⁴ log δ term appears at fourth order (a log, not an obstruction; relevant to doc 137e).
+
+**Verdict.** UNDETERMINED / RESOLUTION_LIMITED by the pre-registered rules. Settling, an ALC end, or a singularity: not found within this framework. Evidence only, not proof; not a setback for door one, but it shows that free marching on the box cannot go further.
+
+**Open doors after doc 143:**
+1. Door one: the real solve needs a boundary-value (not marching) method at higher resolution, on rented compute ($20–150) and only with approval; higher orders (doc 137e), now with the order-4 log term.
+2. Door two's untested parts after doc 138b; docs 139 and 140.
+3. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
