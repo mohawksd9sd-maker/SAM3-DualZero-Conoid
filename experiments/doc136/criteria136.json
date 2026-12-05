@@ -1,0 +1,23 @@
+{
+  "doc": 136,
+  "title": "Doc 124 E1, the fully backreacted two-brane crossing: what is exactly known, what the probe already matches, and what stays open",
+  "originator": "Shawn Dykes",
+  "registered_before_code": true,
+  "question": "E1 asks for the fully backreacted core where two D6-branes (the circle-collapse loci) cross. Is there an exact backreacted crossing in any limit, does it agree with the doc 124 probe, and what exactly remains open?",
+  "literature": "Atiyah-Witten hep-th/0107177 (verified): the G2 cone on CP3 (Sp(2)-invariant), quotient by the U(1) of eq. (2.26) is R6 with fixed set two R3's meeting at the origin at supersymmetric angles; the smooth Bryant-Salamon G2 manifold on the anti-self-dual 2-forms of S4 has fixed set S2 x R (the smoothed, recombined special Lagrangian).",
+  "checks": {
+    "X1_fixed_set": "AW U(1): lambda(z1,z2,z3,z4) = (lambda z1, lambda z2, lambda^-1 z3, lambda^-1 z4) on CP3. Two fixed CP1's with normal weights +-2; the AW map CP3/U(1) -> S5 sends them to two S2's, whose cones are two R3's meeting only at the origin. Two ways: eigen-decomposition of the generator and numeric sampling of the AW map (U(1)-invariance, image of fixed sets).",
+    "X2_symmetry": "The centraliser of this U(1) in Sp(2) is U(1) x Sp(1) (dimension 4) and Sp(1) acts on both fixed CP1's: the SO(3)_diag x U(1) symmetry of doc 124. Two ways: numeric commutant in sp(2) and the action on the fixed CP1's.",
+    "X3_angles": "The two planes meet at the SU(3)-symmetric supersymmetric angles (pi/3, pi/3, pi/3) used in docs 122-124. Two ways: Harvey-Lawson SO(3) family Im(gamma^3) = const (flat) and the kappa -> 0 limit of the doc 124 probe integral (a = b / sqrt3, 60 degrees).",
+    "X4_probe_branches": "The doc 124 probe branches match the exact conical picture: C = 0 (through the crossing) <-> the cone C(CP3); C < 0 (recombination, avoids the crossing) has topology S2 x R <-> the Bryant-Salamon smoothing's fixed set S2 x R. Two ways: probe integral (turning point b* > 0 and two asymptotic ends) and the AW statement.",
+    "X5_what_remains": "Record: the ALC interpolation (finite circle at infinity, CS-ALC with a C(CP3) point, cohomogeneity 3) is not built; scale counting: cone has no scale, the ALC end has epsilon, the smoothing has r0."
+  },
+  "outcomes": {
+    "CONICAL_LIMIT_EXACT_ALC_OPEN": "X1-X4 pass: the fully backreacted crossing is exact in the conical regime (AW cone, BS smoothing) and the probe branches match it; the finite-circle interpolation stays open",
+    "MISMATCH": "the probe branches or angles disagree with the exact conical picture",
+    "UNDETERMINED": "checks disagree"
+  },
+  "prediction": "CONICAL_LIMIT_EXACT_ALC_OPEN",
+  "assumptions": ["[A] the doc 124 circle U(1) is AW's U(1) (both have centraliser U(1) x Sp(1))", "[A] near the crossing, r << epsilon, the geometry is conical", "[D] AW statements as verified"],
+  "compute": "free, local, seconds"
+}
