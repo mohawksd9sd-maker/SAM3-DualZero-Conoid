@@ -1,0 +1,19 @@
+== 0. Foscolo's homogeneous NK structure in my frame == {'M_orthogonal': 0.0, 'd_om0_minus_3ReOm': 0.0, 'd_ImOm_plus_2om2': 0.0, 'vol': 1.0, 'ReO_wedge_ImO_over_vol': 4.0}
+== 1. MS deformation shat_xi: equivariant, coclosed, primitive (1,1), Delta = 12 == {'T_equivariance': 0.0, 'coclosed': 1.0222141767115025e-15, 'rayleigh_mu': 12.000000000000005, 'laplace_resid': 4.596565506429792e-15, 'primitive': 0.0, 'type11_resid': 0.0}
+== 2. Hitchin duals == {'dual_sign': -1.0, 'dual_ReOm_err': 0.0, 'dual_phase_err': 0.0, 'rhat_plus_star_rho': 1.1725425075326257e-09}
+== 3. pointwise f_xi([e]) decomposition (first 3) ==
+   {'f': 406.77221458049775, 'Q4part': 21.72982806857417, 'Q3part': 385.0423865119236, 'v1v2v3': -0.3018031676190857, 'Re_z1z3zb2': -1.5040718223407263, 'Re_z1z2z3': -0.6950583912398072}
+   {'f': 381.3532001880792, 'Q4part': 277.69614278527695, 'Q3part': 103.6570574028022, 'v1v2v3': -3.8568908720177357, 'Re_z1z3zb2': -0.40491038048737493, 'Re_z1z2z3': -0.5082651697736263}
+   {'f': -1006.8687117960025, 'Q4part': -417.77802510948766, 'Q3part': -589.0906866865147, 'v1v2v3': 5.802472570965106, 'Re_z1z3zb2': 2.3011354949128395, 'Re_z1z2z3': -1.5157352146544414}
+pointwise P = -72.000000 v1v2v3 + -256.000000 Re(z1 z3 zb2)   (fit residual 2.3e-13); Q4 part / v1v2v3 = -72.000000 (spread 4.3e-14), Q3 part / Re(.) = -256.000000 (spread 2.0e-13)
+|true d v_i| / |Foscolo printed d v_i| = 4.000000  -> his Q3 term scales as ratio^3 = 64.000; 256/4 = 64
+dim of Ad-invariant trilinear forms on su(3): 2
+<f_xi> = kappa * d(xi,xi,xi'), kappa = 19.20000000 (Q4 part 9.600000, Q3 part 9.600000); f-tensor component 1.8e-16; residual 1.2e-13
+Monte-Carlo mean over 40000 Haar points 1023.2777 +- 7.2420 vs exact 1023.6317;  Phi(xi,xi)/(i det xi) = [-115.2, -115.2, -115.2, -115.2, -115.2]
+full su(3): |Ob(xi)| on the unit sphere: min 44.34050067 max 44.34050067 (2000 samples) -> obstructed for every xi != 0 (Foscolo Thm 5.10 reproduced)
+dim W5 (tau-even, K = -1): 5  dim W3 (so(3), tau-odd): 3
+W5: |Ob restricted to W5| min 44.34050067 max 44.34050067; optimiser min 44.34050067; |component on tau-odd W3| max 1.4e-14
+alignment of Ob(xi) with i (xi^2)_0: 1.000000000000
+SO(3) Casimir on W5: [6.0] (spin 2 -> 6);  Sym^2 W5 Casimir multiplicities {np.float64(-0.0): 1, np.float64(6.0): 5, np.float64(20.0): 9} (spin 0,2,4 -> 0,6,20)
+dim Hom_SO(3)(Sym^2 W5, W5) = 1;  dim Hom_SO(3)(Sym^2 W5, W3) = 0;  dim Hom_<tau>(Sym^2 W5, W5) = 75 (tau acts trivially: no constraint)
+verdict: {'foscolo_reproduced': True, 'W5_vanishing_dim': 0, 'W5_obstructed_everywhere': True, 'survives_second_order': False, 'significant': False}
