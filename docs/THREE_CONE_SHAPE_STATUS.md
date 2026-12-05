@@ -52,6 +52,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 138 | Is anything dynamical selecting the T0 = T1 slice and the x = −1-on-Higgs identification? Five frameworks: flux, gluino condensate, racetrack, corrected K, uplift. No Kähler isometry fixes the slice (curvatures −1/2 vs −2, two ways). The potential pushes off it (normal-gradient share 0.53–0.82). x = −1 is critical only with doc 130's flux tuning. The vacuum census found no interior vacua in 240 starts (all runaway), so it had no data. One exploratory AdS point lies off the slice. Controls pass. | selection mechanism not found within frameworks FA–FE; census uninformative; doors open |
 | 137d | Third-order check of the rate-1 squashing mode at the crossing (the rate-3 resonance with a genuine (2,2) mode). A homogeneous rate-3 correction exists in all six sectors the cubic source reaches, including the resonant (2,2) sector, where the obstruction coefficient is zero to round-off (about 7e-15, against a source of norm 0.18). No logs are needed. Checked with exact and finite-difference derivatives, with a gauge shift, and with pure-gauge controls that pass while random sources fail. Limits: third order only, only the rate-1 mode switched on, local formal expansion at the tip. | survives third order; all-orders and global (ALC) solve open; doc 125 stays parked |
 | 141 | Literature search for the exact combination in docs 137c–137d: a rate-1 squashing mode of the Atiyah–Witten cone, unobstructed through third order, used as a brane-crossing boundary condition. The ingredients (the cone and its two-D6 picture, linear conifold deformation theory, flag-cone rigidity at second order, ALC G₂ families, circle quotients) are in the standard literature. The specific combination was not found in the sources searched (arXiv, INSPIRE, Semantic Scholar, Google Scholar, and the fetched papers listed in the doc). Closest prior work: Karigiannis–Lotay; Atiyah–Witten; Foscolo 2016; Foscolo–Haskins–Nordström; Cvetič–Gibbons–Lü–Pope. | ingredients known; exact combination not found in the sources searched; doc 125 stays parked |
+| 142 | The cohomogeneity-one "symmetric cousin" of the rate-1 squashing mode. The mode is **not** in the Sp(2)-invariant (ODE) sector: it sits in a 14-dimensional irrep (Casimir 20) and its symmetry is exactly the circle's U(2) (dimension 4, checked two ways). No cohomogeneity-one ansatz containing both the cone and the mode was found within this framework (the only group transitive on CP³ that preserves the cone is Sp(2)). The largest symmetric ansatz is U(2), cohomogeneity three on the cone. Controls: the Sp(2) ODE was derived from the repo forms, matches Bryant–Salamon/CGLP exactly, reproduces Bryant–Salamon to 1e-12 with two integrators, is torsion-free directly to 3e-10, and a wrong ODE fails (0.14–0.42). | not in any ODE sector within this framework; the honest reduced problem is cohomogeneity three; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -575,5 +576,23 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 **Verdict.** Ingredients known; exact combination not found in the sources searched. Not a significance claim.
 
 **Open doors after doc 141:** the mathematical doors after doc 137d are unchanged (higher orders, other tip modes, the global ALC solve, doc 138b, docs 139–140). A paper not among those fetched could still be relevant.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 142: is there a simpler, symmetric version of the crossing mode? (December 2026)
+
+**What was asked.** The full shape is a hard three-variable problem. Very symmetric versions of G₂ spaces reduce to one-variable equations (ODEs) that can be solved completely on the box, as for the Bryant–Salamon space. Does the rate-1 squashing mode from docs 137b–137d live inside such a symmetric version? If so, its ODE would give a real preview of the full shape.
+
+**What came out.**
+- **No.** The mode is not symmetric under the big Sp(2) symmetry that the ODE needs. Its own symmetry is exactly the U(2) of the M-theory circle (checked two independent ways).
+- **No smaller one-variable shortcut either, within this framework.** The only symmetry that keeps the cone and gives ODEs is Sp(2) itself. The largest symmetry the mode keeps, U(2), leaves a three-variable problem, the same size doc 137 estimated for the global solve.
+- **The controls work.** The Sp(2) equations were derived from scratch, match the literature exactly, and reproduce the Bryant–Salamon space to about 1e-12 with two different solvers and a direct torsion check. A deliberately wrong equation fails. That sector contains only known things (the cone, Bryant–Salamon at every size, and singular solutions), and the squashing mode is not among them.
+
+**Verdict.** Not in any ODE sector within this framework. Not significant on its own and not a setback for door one: it says the cheap shortcut does not exist, so the real preview has to be a (low-resolution) three-variable U(2) computation.
+
+**Open doors after doc 142:**
+1. Door one: a free low-resolution U(2)-invariant three-variable trial on the box (Bryant–Salamon as the exact control); the full solve on rented compute ($20–150) only with approval; higher orders (doc 137e).
+2. Doors two to four (docs 138b, 139, 140).
+3. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
