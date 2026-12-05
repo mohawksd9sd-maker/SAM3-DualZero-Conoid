@@ -174,3 +174,12 @@ The natural setting for that theory is QFB-type analysis (Kottke–Rochon), whic
 6. **Unchanged:** door one's global ALC solve (paid, $20–150 per attempt, only with approval); doc 125's fourth point stays **parked, not closed**; doc 139 stays reserved.
 
 Negatives here mean **not found within the tested framework** or **not found in the sources searched**, never "impossible".
+
+---
+
+## Addendum (doc 151, add-only)
+
+Open doors 1 and 4 were tested in doc 151.
+- **Door 1.** On the model around one brane, a two-weight window exists. The rate along the brane is μ = m − 1, the rate away from it is ν = μ − 2, and no root lies in (−2, 0). The window holds exactly the 3 rigid shifts per brane, 9 in all, as doc 121 counted.
+- **Door 4.** On R³ × Taub-NUT, decaying harmonic functions fade at the bulk rate −4 along the brane too, and the tube boundary terms fade at rate −7. So doc 122's integration-by-parts step picks up nothing from the tubes.
+- **Still open.** The form sectors and a G₂ theorem.

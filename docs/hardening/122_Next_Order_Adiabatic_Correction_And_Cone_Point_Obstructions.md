@@ -98,3 +98,7 @@
 ## Addendum (doc 148, add-only)
 
 Doc 148 checked the order-ε step inside the brane tubes. There the other branes' field decays at rate −1 and its gradient at rate −2, so the gluing error in each tube decays at rate −2 (checked two ways). The §4 integration-by-parts boundary terms on the brane tubes were **not** checked. The doc 121 extension is still unproven, and SURVIVES-CONDITIONAL is unchanged. See doc 148.
+
+## Addendum (doc 151, add-only)
+
+The §4 boundary terms on the brane tubes were checked in doc 151 on the exact face model R³ × Taub-NUT, for the representative term f·∂f of a decaying harmonic function. The tube part fades at rate −7.1 against −4.0 for the rest, and the Gauss law holds to 0.1 %. So no extra boundary contribution arises from the tubes in that model. SURVIVES-CONDITIONAL is unchanged, because no G₂ theorem exists yet.
