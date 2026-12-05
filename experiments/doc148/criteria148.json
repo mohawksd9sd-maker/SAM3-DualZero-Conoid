@@ -1,0 +1,30 @@
+{
+  "doc": 148,
+  "title": "The far-region assumption of docs 121-122: does FHN-type ALC theory cover circle actions whose fixed loci (branes) reach infinity? Plus the doc 97 n_s literature check.",
+  "originator": "Shawn Dykes (doc 121 caveat 2; doc 137 open door 2; t1553u 'Other tests can we run before the thirteen?')",
+  "committed_before_any_doc148_code": true,
+  "rules": {
+    "two_ways": "Every computed PASS/FAIL is checked two independent ways (analytic and numerical) where possible; otherwise it is labelled single-method.",
+    "negative_wording": "A negative means only 'not found within the tested framework' (or 'not found in the sources searched'); the door stays parked, never closed.",
+    "citations": "Only sources whose abstract or text was actually fetched this session are cited, with links. No citation from memory.",
+    "compute": "Light numerics only (shared box); no paid compute; no public posts.",
+    "add_only": "Docs 121, 122, 97 and the status page are edited add-only."
+  },
+  "setup": "[A] The doc 121/122 IIA model: three special Lagrangian planes L_k = e^{i theta_k} R^3 (theta = 0, pi/3, 2pi/3) in C^3, optionally displaced by n_k = i e^{i phi_k} a; harmonic function h = 1 + eps * sum_k q/rho_k (q = 1/2), rho_k = distance to L_k; M-theory circle length 2 pi h^{-1/2} (eps-units as doc 137 R2).",
+  "tests": {
+    "A_literature": "Is the needed extension (ALC / circle-invariant G2 deformation and adiabatic theory when the circle's fixed locus is a non-compact special Lagrangian reaching infinity, with C(CP3) cone points) already covered by a theorem? Sources: FHN17 (1709.04904), FHN26 (2604.14704) incl. Definition 1.3, Section 4.5 (Seifert), Theorems D/E, Section 10; KL (1212.6457); arXiv listings of Foscolo, Haskins, Nordstrom through Dec 2026; arXiv abstract searches; the quasi-fibred-boundary (QFB) analytic literature (Kottke-Rochon) as the candidate framework. PASS(covered) only if a stated theorem with proof covers it.",
+    "B1_end_geometry": "Is the brane end FHN-ALC? Measure on spheres S_R: (i) min circle length -> 0 for every R (not a principal bundle outside a compact set); (ii) the fraction of S_R where the circle is shorter than half its generic length scales like R^-3 (codimension-3 collapse locus in the link; tangent cone still flat R^6). Way 1 analytic tube-volume formula; way 2 Monte Carlo on S^5.",
+    "B2_translation_mode_rates": "Decay rate of the relative brane-translation mode delta h = eps q n.grad(1/rho_k): along a generic ray (doc 121 found -2) and along a brane ray at fixed transverse distance d (predicted 0). Also: after subtracting the exact translation of brane k's own Taub-NUT core (a face isometry), the remainder in brane k's tube decays at rate -2. Way 1 closed form; way 2 finite differences of the superposed h. Controls: SU(2)-angle pair (hyperkahler lift; same rates expected) and a compact source (h ~ 1/|x|^4; uniform fast decay, no rate-0 face).",
+    "B3_adiabatic_tube_error": "In brane k's tube, the other branes' field (value and gradient) along the brane ray: predicted rates -1 and -2, i.e. locally Taub-NUT with a slowly varying asymptotic parameter; gluing error rate -2. Way 1 doc 122 distance formula (sqrt3/2)|t - t_jk|; way 2 numeric distances and finite-difference gradients.",
+    "B_reading": "STEPS_HOLD if every doc 121-122 step holds with FHN's single weight; STEPS_HOLD_ONLY_WITH_MULTI_WEIGHT if a step holds away from the branes but along the brane faces needs a separate weight (QFB-type); STEP_FAILS if a step is contradicted.",
+    "C_compact_brane_variant": "Does a compact-brane variant with net D6 charge give the same '+1 survives'? C1: no compact special Lagrangian exists in flat C^3 (Re Omega0 exact; sympy check of an explicit primitive, plus numeric Stokes check). C2: net D6 charge is visible at infinity only if H^2 of the base's link is nonzero (S^5: no; conifold link S^2 x S^3: yes) [P, single-method]. C3: compact SL moduli = b1(L) (McLean) so brane translations (degree-1 harmonic functions) are absent; the known compact example (S^3 in the Stenzel/deformed conifold, quoted from FHN17) has b1 = 0 and no crossing. Outcome SAME_PLUS_ONE / NOT_REPRODUCED_WITHIN_TESTED_FRAMEWORK / UNDETERMINED.",
+    "D_doc97_ns_literature": "Is the n_s tension of the Boyle-Turok dimension-zero mechanism (0.958 vs 2025 CMB) already discussed in the literature? Sources: INSPIRE list of papers citing arXiv:2302.00344 (abstracts), full texts of the closest ones, ACT DR6 extended-models paper, recent n_s reviews. Outcome FOUND / NOT_FOUND_IN_SOURCES_SEARCHED."
+  },
+  "outcomes": {
+    "UPGRADE": "A finds a covering theorem: docs 121-122 move from conditional to proven inputs for that step.",
+    "SHARPENED_CONDITIONAL": "A not found; B identifies exactly which step needs which extension; docs 121-122 stay SURVIVES-CONDITIONAL with a sharper statement of the assumption.",
+    "DOWNGRADE": "B finds a step that fails; docs 121-122 '+1 survives' is withdrawn as stated."
+  },
+  "prediction": "A: NOT_FOUND_IN_SOURCES_SEARCHED (FHN17 defers even compact Dirac-type fixed loci to 'a future paper'). B1: min circle length -> 0, fraction ~ R^-3. B2: generic rate -2, brane-face rate 0, remainder after face translation -2; so STEPS_HOLD_ONLY_WITH_MULTI_WEIGHT. B3: rates -1 and -2. C: NOT_REPRODUCED_WITHIN_TESTED_FRAMEWORK (no compact SL in C^3; the known compact example has b1 = 0). D: likely NOT_FOUND_IN_SOURCES_SEARCHED. Overall SHARPENED_CONDITIONAL.",
+  "significance_rule": "Significant only for UPGRADE (a covering theorem) or DOWNGRADE checked two ways. SHARPENED_CONDITIONAL is not significant."
+}
