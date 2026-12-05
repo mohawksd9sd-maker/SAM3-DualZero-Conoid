@@ -1,0 +1,17 @@
+{
+  "doc": 120,
+  "title": "Pre-registered criteria for the analytic (Karigiannis-Lotay style) count, fixed BEFORE any doc 120 computation",
+  "question": "Can a circle-invariant torsion-free G2 conifold exist that is asymptotically conical to C(SU(3)/T^2) at rate -7+eps (leading displacement term at rate -7) and has three conical singularities modelled on C(CP^3), starting from the hexagonal (3,3,-3) toy's symmetric triple point with one stack displaced?",
+  "definitions": {
+    "required_dimension": "a displaced solution automatically comes in a family of dimension 3 = 1 (dilation, KL Remark 5.37) + 2 (rotating the displacement direction by the residual SO(3) of the asymptotic cone, which the solution breaks to SO(2)); in the SO(2)xU(1)-equivariant count the required dimension is 1 (dilation only)",
+    "vdim": "virtual dimension = (deformation dimension) - (obstruction dimension) from the KL index-change bookkeeping: base count at AC rate in (-4,-3) with good CS points, minus the critical rates crossed at the AC end down to -7+eps; computed U(1)-equivariantly (circle-invariant family) and SO(2)xU(1)-equivariantly"
+  },
+  "POSITIVE_requires_all": [
+    "P1: vdim - required_dimension >= 0 in BOTH the U(1) and the SO(2)xU(1) equivariant counts, using only computed or proven inputs (no unproven mixed CS/AC term and no framing term whose geometric meaning is unproven)",
+    "P2: the rate -7 displacement sector (U(1)-charge 0, spin 1 of the residual SU(2)) has real dimension exactly 3 (a real spin-1 representation, matching the 3 displacement directions)"
+  ],
+  "NEGATIVE_if": "vdim - required_dimension < 0 in the U(1) or SO(2)xU(1) count with ALL inputs computed or proven (no unproven term able to change the sign); meaning a solution would have to be obstructed (non-generic), not that it is impossible",
+  "INCONCLUSIVE_if": "the sign of vdim - required_dimension depends on any unproven ingredient (mixed CS/AC analogue of KL, topology inputs resting on stated assumptions, or the geometric status of framing terms)",
+  "cost_estimate_rule": "a fresh cost estimate for a paid 5D or neural step is produced only if the verdict is POSITIVE",
+  "significance_rule": "significant only if POSITIVE with all inputs proven"
+}
