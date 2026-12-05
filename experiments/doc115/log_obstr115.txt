@@ -1,0 +1,120 @@
+== 1. coexact 2-form spectrum and indicial rates, per isotypic component V_(p,q) ==
+V(0, 0) dim 1 nu -0.000  Hom dims k=0..3: [1, 0, 3, 2]
+   mu=  -0.0000  lam+= -3.0000 lam-=  -4.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=   0.0000  lam+= -3.0000 lam-=  -4.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  12.0000  lam+=  0.0000 lam-=  -7.0000  type(om,(2,0),(1,1)_0)=[1.0, 0.0, 0.0]
+V(1, 1) dim 8 nu 12.000  Hom dims k=0..3: [2, 6, 12, 16]
+   mu=  10.4560  lam+= -0.2280 lam-=  -6.7720  type(om,(2,0),(1,1)_0)=[0.039, 0.221, 0.741]
+   mu=  10.4560  lam+= -0.2280 lam-=  -6.7720  type(om,(2,0),(1,1)_0)=[0.039, 0.221, 0.741]
+   mu=  12.0000  lam+=  0.0000 lam-=  -7.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  18.0000  lam+=  0.7720 lam-=  -7.7720  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  18.0000  lam+=  0.7720 lam-=  -7.7720  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  20.0000  lam+=  1.0000 lam-=  -8.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.8, 0.2]
+   mu=  27.5440  lam+=  1.7720 lam-=  -8.7720  type(om,(2,0),(1,1)_0)=[0.711, 0.279, 0.009]
+   mu=  27.5440  lam+=  1.7720 lam-=  -8.7720  type(om,(2,0),(1,1)_0)=[0.711, 0.279, 0.009]
+V(3, 0) dim 10 nu 24.000  Hom dims k=0..3: [1, 6, 12, 14]
+   mu=  20.0000  lam+=  1.0000 lam-=  -8.0000  type(om,(2,0),(1,1)_0)=[0.091, 0.364, 0.545]
+   mu=  22.7085  lam+=  1.2915 lam-=  -8.2915  type(om,(2,0),(1,1)_0)=[0.0, 0.15, 0.85]
+   mu=  22.7085  lam+=  1.2915 lam-=  -8.2915  type(om,(2,0),(1,1)_0)=[0.0, 0.15, 0.85]
+   mu=  30.0000  lam+=  2.0000 lam-=  -9.0000  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  33.2915  lam+=  2.2915 lam-=  -9.2915  type(om,(2,0),(1,1)_0)=[0.0, 0.738, 0.262]
+   mu=  33.2915  lam+=  2.2915 lam-=  -9.2915  type(om,(2,0),(1,1)_0)=[0.0, 0.738, 0.262]
+   mu=  42.0000  lam+=  3.0000 lam-= -10.0000  type(om,(2,0),(1,1)_0)=[0.623, 0.351, 0.026]
+V(2, 2) dim 27 nu 32.000  Hom dims k=0..3: [3, 12, 27, 36]
+   mu=  26.6307  lam+=  1.6847 lam-=  -8.6847  type(om,(2,0),(1,1)_0)=[0.114, 0.402, 0.484]
+   mu=  26.6307  lam+=  1.6847 lam-=  -8.6847  type(om,(2,0),(1,1)_0)=[0.114, 0.402, 0.484]
+   mu=  26.6307  lam+=  1.6847 lam-=  -8.6847  type(om,(2,0),(1,1)_0)=[0.114, 0.402, 0.484]
+   mu=  30.0000  lam+=  2.0000 lam-=  -9.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.2, 0.8]
+   mu=  30.0000  lam+=  2.0000 lam-=  -9.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.2, 0.8]
+   mu=  30.0000  lam+=  2.0000 lam-=  -9.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.2, 0.8]
+   mu=  32.0000  lam+=  2.1789 lam-=  -9.1789  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  32.0000  lam+=  2.1789 lam-=  -9.1789  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  32.0000  lam+=  2.1789 lam-=  -9.1789  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  38.0000  lam+=  2.6847 lam-=  -9.6847  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  38.0000  lam+=  2.6847 lam-=  -9.6847  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  38.0000  lam+=  2.6847 lam-=  -9.6847  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  42.0000  lam+=  3.0000 lam-= -10.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.714, 0.286]
+   mu=  42.0000  lam+=  3.0000 lam-= -10.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.714, 0.286]
+   mu=  42.0000  lam+=  3.0000 lam-= -10.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.714, 0.286]
+   mu=  51.3693  lam+=  3.6847 lam-= -10.6847  type(om,(2,0),(1,1)_0)=[0.59, 0.375, 0.035]
+   mu=  51.3693  lam+=  3.6847 lam-= -10.6847  type(om,(2,0),(1,1)_0)=[0.59, 0.375, 0.035]
+   mu=  51.3693  lam+=  3.6847 lam-= -10.6847  type(om,(2,0),(1,1)_0)=[0.59, 0.375, 0.035]
+V(4, 1) dim 35 nu 48.000  Hom dims k=0..3: [2, 12, 27, 34]
+   mu=  40.2691  lam+=  2.8655 lam-=  -9.8655  type(om,(2,0),(1,1)_0)=[0.145, 0.441, 0.414]
+   mu=  40.2691  lam+=  2.8655 lam-=  -9.8655  type(om,(2,0),(1,1)_0)=[0.145, 0.441, 0.414]
+   mu=  44.7889  lam+=  3.2111 lam-= -10.2111  type(om,(2,0),(1,1)_0)=[0.0, 0.258, 0.742]
+   mu=  44.7889  lam+=  3.2111 lam-= -10.2111  type(om,(2,0),(1,1)_0)=[0.0, 0.258, 0.742]
+   mu=  44.7889  lam+=  3.2111 lam-= -10.2111  type(om,(2,0),(1,1)_0)=[0.0, 0.258, 0.742]
+   mu=  44.7889  lam+=  3.2111 lam-= -10.2111  type(om,(2,0),(1,1)_0)=[0.0, 0.258, 0.742]
+   mu=  48.0000  lam+=  3.4462 lam-= -10.4462  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  48.0000  lam+=  3.4462 lam-= -10.4462  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  48.0000  lam+=  3.4462 lam-= -10.4462  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  54.0000  lam+=  3.8655 lam-= -10.8655  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  54.0000  lam+=  3.8655 lam-= -10.8655  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  59.2111  lam+=  4.2111 lam-= -11.2111  type(om,(2,0),(1,1)_0)=[0.0, 0.683, 0.317]
+   mu=  59.2111  lam+=  4.2111 lam-= -11.2111  type(om,(2,0),(1,1)_0)=[0.0, 0.683, 0.317]
+   mu=  59.2111  lam+=  4.2111 lam-= -11.2111  type(om,(2,0),(1,1)_0)=[0.0, 0.683, 0.317]
+   mu=  59.2111  lam+=  4.2111 lam-= -11.2111  type(om,(2,0),(1,1)_0)=[0.0, 0.683, 0.317]
+   mu=  69.7309  lam+=  4.8655 lam-= -11.8655  type(om,(2,0),(1,1)_0)=[0.547, 0.405, 0.048]
+   mu=  69.7309  lam+=  4.8655 lam-= -11.8655  type(om,(2,0),(1,1)_0)=[0.547, 0.405, 0.048]
+V(3, 3) dim 64 nu 60.000  Hom dims k=0..3: [4, 18, 42, 56]
+   mu=  50.7212  lam+=  3.6394 lam-= -10.6394  type(om,(2,0),(1,1)_0)=[0.161, 0.457, 0.382]
+   mu=  50.7212  lam+=  3.6394 lam-= -10.6394  type(om,(2,0),(1,1)_0)=[0.161, 0.457, 0.382]
+   mu=  50.7212  lam+=  3.6394 lam-= -10.6394  type(om,(2,0),(1,1)_0)=[0.161, 0.457, 0.382]
+   mu=  50.7212  lam+=  3.6394 lam-= -10.6394  type(om,(2,0),(1,1)_0)=[0.161, 0.457, 0.382]
+   mu=  56.0000  lam+=  4.0000 lam-= -11.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.286, 0.714]
+   mu=  56.0000  lam+=  4.0000 lam-= -11.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.286, 0.714]
+   mu=  56.0000  lam+=  4.0000 lam-= -11.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.286, 0.714]
+   mu=  56.0000  lam+=  4.0000 lam-= -11.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.286, 0.714]
+   mu=  56.0000  lam+=  4.0000 lam-= -11.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.286, 0.714]
+   mu=  60.0000  lam+=  4.2621 lam-= -11.2621  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  60.0000  lam+=  4.2621 lam-= -11.2621  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  60.0000  lam+=  4.2621 lam-= -11.2621  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  60.0000  lam+=  4.2621 lam-= -11.2621  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  60.0000  lam+=  4.2621 lam-= -11.2621  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  60.0000  lam+=  4.2621 lam-= -11.2621  type(om,(2,0),(1,1)_0)=[0.0, 0.0, 1.0]
+   mu=  66.0000  lam+=  4.6394 lam-= -11.6394  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  66.0000  lam+=  4.6394 lam-= -11.6394  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  66.0000  lam+=  4.6394 lam-= -11.6394  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  66.0000  lam+=  4.6394 lam-= -11.6394  type(om,(2,0),(1,1)_0)=[0.0, 1.0, 0.0]
+   mu=  72.0000  lam+=  5.0000 lam-= -12.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.667, 0.333]
+   mu=  72.0000  lam+=  5.0000 lam-= -12.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.667, 0.333]
+   mu=  72.0000  lam+=  5.0000 lam-= -12.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.667, 0.333]
+   mu=  72.0000  lam+=  5.0000 lam-= -12.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.667, 0.333]
+   mu=  72.0000  lam+=  5.0000 lam-= -12.0000  type(om,(2,0),(1,1)_0)=[0.0, 0.667, 0.333]
+   mu=  83.2788  lam+=  5.6394 lam-= -12.6394  type(om,(2,0),(1,1)_0)=[0.526, 0.418, 0.056]
+   mu=  83.2788  lam+=  5.6394 lam-= -12.6394  type(om,(2,0),(1,1)_0)=[0.526, 0.418, 0.056]
+   mu=  83.2788  lam+=  5.6394 lam-= -12.6394  type(om,(2,0),(1,1)_0)=[0.526, 0.418, 0.056]
+   mu=  83.2788  lam+=  5.6394 lam-= -12.6394  type(om,(2,0),(1,1)_0)=[0.526, 0.418, 0.056]
+rates in (-3,0]: [('(0, 0)', 12.0, 0.0, 1), ('(1, 1)', 10.455996, -0.227998, 8), ('(1, 1)', 10.455996, -0.227998, 8), ('(1, 1)', 12.0, 0.0, 8)]
+rates in [-4,-3]: [('(0, 0)', -0.0, -3.0, 1), ('(0, 0)', -0.0, -4.0, 1), ('(0, 0)', 0.0, -3.0, 1), ('(0, 0)', 0.0, -4.0, 1)]
+== 2. symmetry actions (adjoint sector, real form) ==
+real adjoint coexact spectrum [10.456, 10.456, 12.0, 18.0, 18.0, 20.0, 27.544, 27.544]  NK (mu=12) multiplicity 1
+R_e: sign on phi_C (omega, Im Omega) = +1,+1; scalar on NK line = +1.000000 (resid 3.4e-16); trace on 2-dim rate -0.228 gauge line = +2.000
+R_s01: sign on phi_C (omega, Im Omega) = -1,-1; scalar on NK line = -1.000000 (resid 1.7e-15); trace on 2-dim rate -0.228 gauge line = -0.000
+R_s12: sign on phi_C (omega, Im Omega) = -1,-1; scalar on NK line = -1.000000 (resid 3.9e-15); trace on 2-dim rate -0.228 gauge line = +0.000
+R_s20: sign on phi_C (omega, Im Omega) = -1,-1; scalar on NK line = -1.000000 (resid 2.5e-15); trace on 2-dim rate -0.228 gauge line = +0.000
+R_c: sign on phi_C (omega, Im Omega) = +1,+1; scalar on NK line = +1.000000 (resid 3.4e-15); trace on 2-dim rate -0.228 gauge line = -1.000
+R_c2: sign on phi_C (omega, Im Omega) = +1,+1; scalar on NK line = +1.000000 (resid 3.4e-15); trace on 2-dim rate -0.228 gauge line = -1.000
+sigma (complex conjugation): sign on phi_C = -1,-1; scalar on NK line = +1.000000; K on su(3) eigenvalues [-1.0, -1.0, -1.0, -1.0, -1.0, 1.0, 1.0, 1.0]
+commutation [d, symmetry] max errors: {'R_s01': 8.881784197001252e-16, 'R_c': 1.5700924586837751e-15, 'sigma': 8.881784197001252e-16}
+== 3. V-trivial sector: harmonic 2-forms = Bryant-Salamon/H^4 flux directions ==
+harmonic 2-forms in (omega_1,omega_2,omega_3) coordinates: [[-0.3094, -0.4996, 0.8091], [0.7556, -0.6458, -0.1098]]
+R_c maps omega_i -> [(2, 1.0), (0, 1.0), (1, 1.0)]
+doc 114 fluxes sum: [0, 0]
+== 4. stabiliser groups at a flag point and the surviving rate-0 obstruction directions ==
+  <R_s sigma> (doc 114 S3-twisted stabiliser at cone k)                  preserves phi_C: True   surviving NK directions: 5
+  <R_s> alone                                                            preserves phi_C: False  surviving NK directions: 0
+  <sigma> alone                                                          preserves phi_C: False  surviving NK directions: 3
+  <R_s sigma, L_diag(1,-1,-1)>                                           preserves phi_C: True   surviving NK directions: 3
+  <L_T3>, T3=diag(1,w,w^2)                                               preserves phi_C: True   surviving NK directions: 2
+  <R_s sigma, L_T3>                                                      preserves phi_C: True   surviving NK directions: 2
+  <L_T3, L_Pc> (Heisenberg group of order 27, irreducible on C^3)        preserves phi_C: True   surviving NK directions: 0
+  <R_s sigma, L_T3, L_Pc>                                                preserves phi_C: True   surviving NK directions: 0
+fixed dim of every phi-preserving involution L_h R_s sigma (20 random h with h hbar = 1): [5]
+== 5. projections of gluing errors onto the obstruction space ==
+(b) 1000 random tau-invariant backgrounds: max |projection on tau-odd obstructions| = 8.91e-16; mean |projection on tau-even| = 2.130 (dim even 5, odd 3)
+(a) Monte-Carlo <SU(3)-invariant error, NK mode> over 20000 Haar points: -0.0013 +- 0.0035 (exact value 0 by Schur)
+KL-type counts: {'nonequivariant_bound': 26, 'equivariant_Z3_x_tau': 5, 'heisenberg': 0}
+validation: {'nu_values': [12.0, 24.0, 32.0], 'nk_mu12_pure_110': 1.0, 'nk_real_dim': 8, 'gauge_rate': -0.227998, 'kl_f_rate': -0.2279981273412348, 'root_1772': 1.772002, 'scaling_mode': 1.0, 'nu24_min_rate': 1.0}
+verdict: {'schur_doc114_zero': True, 'stabiliser_surviving': 5, 'tau_odd_killed': 3, 'symmetry_blocks_all': False, 'blocks_all_needs': 'left stabiliser H in SU(3) with su(3)^H = 0 (e.g. Heisenberg 27)', 'significant': False}
