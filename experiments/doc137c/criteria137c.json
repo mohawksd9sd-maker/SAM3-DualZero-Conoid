@@ -1,0 +1,24 @@
+{
+  "doc": "137c",
+  "title": "Second-order survival of the allowed tip modes of the Atiyah-Witten cone (above all the rate-1 squashing mode in the 14)",
+  "originator": "Shawn Dykes",
+  "registration_note": "Registered before ANY code for this doc, including scratch exploration (rule set by Shawn after doc 137b). No computation for 137c has been run.",
+  "question": "Take phi = phi_C + t eta1 + t^2 eta2 + ..., with eta1 the genuine rate-1, U(2)-invariant, swap-even mode found in doc 137b (irrep (2,0)). Does a rate-2 correction eta2 exist with d eta2 = 0 and d(Theta'(eta2) + 1/2 Theta''(eta1,eta1)) = 0 (Theta(phi) = *_phi phi, Hitchin's map)? If not homogeneous, does a log ansatz r^2 (A + log r B) work? Or is the mode obstructed?",
+  "method": "Everything in the cone's orthonormal frame (dr, r theta^i), where phi_C = ReOmega - e0 ^ omega is constant, so Theta, Theta' and Theta'' are constant H-equivariant tensors. Theta' and Theta'' come from Hitchin's map on Lambda^3 R^7 (metric from B_ij = (e_i _| phi)^(e_j _| phi)^phi). The source is Theta''(eta1, eta1). Its sections lie in V(x)V for V = (2,0); split Sym^2 V into irreps U and use the doc 137b Sp(2) harmonic analysis on each U at rate 2 (cone d_C from Karigiannis-Lotay Lemma 4.38 conventions).",
+  "checks": {
+    "C0_first_order": "eta1 is a true infinitesimal torsion-free deformation, d eta1 = 0 and d Theta'(eta1) = 0. Two ways: finite-difference Theta' directly; and the type decomposition (pi_1 and pi_7 parts of eta1 vanish, so Theta' eta1 = -* eta1 and coclosure suffices). Tolerance 1e-6.",
+    "C1_Theta_derivatives": "Theta(phi_C) = psi_C = -e0 ^ ImOmega - omega^2/2 (KL convention, frame form); Theta' on Lambda^3_1, Lambda^3_7, Lambda^3_27 has eigenvalues 4/3, 1, -1 after *; Theta'' is symmetric. Two finite-difference steps agree to 1e-6.",
+    "C2_control": "Run the same second-order solve on a pure-gauge first-order mode (L_X phi_C, from doc 137b) and on scaling (phi_C itself). Both must be solvable, because diffeomorphisms and scalings are exact symmetries.",
+    "C3_second_order": "In each irrep U of Sym^2 V carrying the U(2)-invariant, swap-even source: is the source in the image of the rate-2 operator? Two ways: least-squares relative residual (< 1e-8 means solvable) and projection onto the left null space (norm < 1e-8 means solvable). If not solvable, test the log ansatz the same two ways.",
+    "C4_scope": "Third order (rate 3, where doc 137b found a genuine swap-even mode in (2,2)) is attempted only if C3 passes and it is cheap; otherwise it is left as an open door. The other allowed modes (2.18, 2.62, 3) at second order are an open door unless cheap."
+  },
+  "outcomes": {
+    "SURVIVES_SECOND_ORDER": "homogeneous eta2 exists",
+    "SURVIVES_WITH_LOG": "only a log-corrected eta2 exists (changes the tip asymptotics but is not an obstruction)",
+    "OBSTRUCTED_SECOND_ORDER": "no eta2 even with logs: the rate-1 mode cannot be turned on alone",
+    "UNDETERMINED": "controls fail or the two ways disagree"
+  },
+  "prediction": "none registered (genuinely unknown)",
+  "assumptions": ["[D] doc 137b mode list and machinery", "[D] Hitchin/Bryant description of torsion-free G2 as d phi = 0 = d Theta(phi)", "[A] a local formal expansion at the tip; global obstructions (cokernel on the whole ALC space) are not addressed", "[AN] finite differences for Theta', Theta''"],
+  "compute": "free, local; minutes"
+}
