@@ -1,0 +1,98 @@
+{
+ "1": {
+  "x": 0.500001652444586,
+  "null": 3.304889171947939e-06
+ },
+ "2": {
+  "beam splitter cos^2(theta)": {
+   "x(theta)": [
+    1.0,
+    0.933,
+    0.75,
+    0.5,
+    0.25,
+    0.067,
+    0.0
+   ],
+   "Koide only at": "theta = pi/4 (50/50)"
+  },
+  "entropy": {
+   "max entropy over (singlet, doublet)": 0.5,
+   "max entropy over 3 Z3 characters (1/3 each)": 0.3333333333333333,
+   "equipartition per real dof (1 vs 2)": 0.3333333333333333,
+   "Haar-average singlet fraction of a random v": 0.3331046400254493
+  },
+  "koide_potential_Q": 0.666666652776201,
+  "koide_potential_x_pos": 1.152710046636566e-14,
+  "extrema": {
+   "max polarisation |<S>| (coherent)": 0.49999999999999994,
+   "min concurrence (separable / unentangled)": 0.49999999999999994,
+   "max concurrence (maximally entangled)": [
+    0.0,
+    1.0
+   ],
+   "min polarisation (anticoherent)": [
+    0.0,
+    1.0
+   ],
+   "max entropy over (singlet, doublet)": 0.5,
+   "max entropy over 3 characters": 0.3333333333333333
+  },
+  "pots": {
+   "n_koide": 201,
+   "maxdev": 2.541084764828838e-08,
+   "kappa_med": 0.03676598309839138,
+   "inphase_spread": [
+    1.7140430642912503e-05,
+    0.9957256194974735
+   ]
+  }
+ },
+ "2h": {
+  "K": {
+   "1776.93": 0.6678063390996446,
+   "91187.6": 0.6677909347135517,
+   "1000000.0": 0.6677817687633346
+  },
+  "dK": 0.0011264712990516346
+ },
+ "3": {
+  "range": [
+   0,
+   0.2617993877991494
+  ],
+  "mt_pole": 1776.9690270830142,
+  "mt_s": 3.4983429625523126e-05,
+  "mt_run": 1757.1837407114708,
+  "nus": {
+   "NO (1, 1, 1)": [],
+   "NO (-1, 1, 1)": [
+    {
+     "m_light": 0.00036036405321036147,
+     "sum": 0.05909301587905845
+    }
+   ],
+   "NO (1, -1, 1)": [],
+   "NO (1, 1, -1)": [],
+   "IO (1, 1, 1)": [],
+   "IO (-1, 1, 1)": [
+    {
+     "m_light": 0.002925323766533512,
+     "sum": 0.10230979273264007
+    }
+   ],
+   "IO (1, -1, 1)": [],
+   "IO (1, 1, -1)": []
+  }
+ },
+ "4": {
+  "choices": [
+   "A1 generations = spin-1 of an SU(2) of the AW sphere (structural, not from docs 95-105)",
+   "A2 SU(2)xU(1)-invariant potential",
+   "A3 quadrature embedding (1 of 2)",
+   "A4 mirror-respecting (real) vacuum",
+   "sign g1 > 0 (inequality: half of coupling space)"
+  ],
+  "significant": false
+ }
+}
