@@ -37,7 +37,7 @@ Start on the Atiyah–Witten cone C(CP³), leave it along the rate-1 squashing m
 | Angular convergence | two highest levels agree to < 5% | t ≤ 0.5: ≤ 0.55% (+1), ≤ 1.03% (−1); > 5% from t ≈ 0.8; end radii 132% / 57% apart | **Fails → RESOLUTION_LIMITED** |
 | Inner radius | δ0 ∈ {0.02, 0.04} | ≤ 6.7e-4 for t ≤ 0.5; end radii within 0.15% | Pass |
 | Samples | doubled Ns changes numbers < 1e-3 | C ≤ 60, a1 = +1: 3.3e-4 (t ≤ 0.5), end 1e-4. a1 = −1: 7.1e-3 (t ≤ 0.5), end 3.3% | Fails for a1 = −1 |
-| C ≤ 170 | if within budget | Basis built (irreps through (6,4), largest irrep 810-dimensional, 2156 s for it alone). Series and shots not run: see Limits | Not run (stated limit) |
+| C ≤ 170 | if within budget | Basis construction reached irrep (6,4) (810-dimensional; 2156 s cumulative), but the build process ended without writing its basis (no error in its log; cause not established). A rebuild alone exceeds the 10-minute chunk. Spectrum, series and shots not run: see Limits | Not run (stated limit) |
 
 ## Correction to doc 137b (disclosed)
 Doc 137b's U(2)-invariant swap-even rate-2.6235 (2,0) mode and rate-3 (2,2) mode are closed and coclosed **but not torsion-free** (checked two ways, see K0). The genuine growing rates on the closed subspace are the ones listed in K0. Docs 137c–137d's verdict (rate-1 mode unobstructed through third order) stands. This doc extends it through 7th order in Hitchin gauge, with one δ⁴ log δ term in (4,0). The log term is an indication only, from a least-squares projection with about 4% aliasing across sample counts. It is relevant to doc 137e (a log term is not an obstruction).
@@ -61,7 +61,7 @@ Doc 137b's U(2)-invariant swap-even rate-2.6235 (2,0) mode and rate-3 (2,2) mode
 7. **Earlier progress-file values** for the order-4 log coefficient (0.131, 0.159) are raw coefficient norms, which are basis-dependent. The Schur norms above replace them.
 
 ## Limits
-- Two angular levels only (C ≤ 60 and C ≤ 110). **C ≤ 170 was not feasible within the free budget and the 10-minute chunk rule.** Building its basis took about 45 min CPU on the shared box (load about 25 on 8 cores). A single C ≤ 170 shot is projected at well over 10 minutes. Round-off amplification, about e^{λmax Δτ} with λmax higher than 6.9, would also make its runs less reliable than C ≤ 110 under the same marching method, as the C ≤ 110 Radau BS failure already shows.
+- Two angular levels only (C ≤ 60 and C ≤ 110). **C ≤ 170 was not feasible within the free budget and the 10-minute chunk rule.** Building its basis took about 45 min on the shared box (load about 25 on 8 cores), and that build ended without saving (cause not established), so a rebuild would not fit a 10-minute chunk. A single C ≤ 170 shot is projected at well over 10 minutes. Round-off amplification, about e^{λmax Δτ} with λmax higher than 6.9, would also make its runs less reliable than C ≤ 110 under the same marching method, as the C ≤ 110 Radau BS failure already shows.
 - Only the zero choice of the free rate-2.18 coefficient was explored.
 - Low resolution: evidence only, not proof.
 
