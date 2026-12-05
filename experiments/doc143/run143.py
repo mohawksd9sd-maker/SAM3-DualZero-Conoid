@@ -146,7 +146,12 @@ def diag_full(fl, X, tau):
     s, _ = fl.gauge_metric_sign(); g = s * fl.metric6(X)
     K = killing(fl); kn = np.einsum('si,si->s', K, K); mask = kn > 1e-6 * kn.max()
     kl = np.sqrt(np.abs(np.einsum('si,sij,sj->s', K, g, K))[mask] / kn[mask])
-    ev = np.linalg.eigvalsh((g + g.transpose(0, 2, 1)) / 2)
+    gs = (g + g.transpose(0, 2, 1)) / 2
+    try:
+        ev = np.linalg.eigvalsh(gs) if np.isfinite(gs).all() else np.array([np.nan])
+    except np.linalg.LinAlgError:
+        ev = np.array([np.nan])
+    if kl.size == 0 or not np.isfinite(kl).all(): kl = np.array([np.nan])
     d.update(tau=float(tau), t=float(math.exp(tau)), circle_scaled_max=float(kl.max()), circle_scaled_min=float(kl.min()),
              metric_eig_min=float(ev.min()), metric_eig_max=float(ev.max()), dist_cone=float(np.linalg.norm(X - star(fl))),
              speed=float(np.linalg.norm(fl.F(tau, X)) / max(np.linalg.norm(X), 1e-300)))
