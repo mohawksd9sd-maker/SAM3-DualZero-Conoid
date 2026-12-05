@@ -1,0 +1,23 @@
+{
+  "doc": "137b",
+  "title": "Rate-2 (and other positive-rate) G2 deformations of the Atiyah-Witten cone C(CP3) with the circle symmetry, and the boundary condition at the crossing",
+  "originator": "Shawn Dykes",
+  "registration_note": "HONEST DISCLOSURE: exploratory scratch computations (outside the repo) were run before this file was written, and they indicated no genuine rate-2 mode. This registration is therefore NOT blind. It fixes the checks, tolerances and wording for the committed run; the scratch code is committed unchanged in substance.",
+  "question": "Does the G2 cone over nearly-Kahler CP3 have a homogeneous rate-2 infinitesimal G2 deformation, not pure gauge, invariant under the centraliser U(2) of the Atiyah-Witten circle but not under Sp(2)? If not, which positive rates do carry such modes, and what boundary condition at the crossing follows?",
+  "framework": "Karigiannis-Lotay 1212.6457 (verified): homogeneous closed and coclosed 3-forms of rate lambda on a G2 cone <-> coclosed 2-forms xi on the link with Laplacian (lambda+3)(lambda+4) (Lemma 4.38, Sec. 6.1); cone phi_C = r^3 ReOmega - r^2 dr ^ omega, link normalised Ric = 5g, d omega = -3 ReOmega, d ImOmega = 2 omega^2. Nearly-Kahler CP3 = Sp(2)/U(1)Sp(1) with its normal metric; Sp(2) harmonic analysis (Frobenius reciprocity).",
+  "checks": {
+    "B1_normalisation": "Two ways: function Laplacian = Casimir gives 8, 12, 20 on the 5, 10, 14 (KL's 2(a(a+3)+b(b+1))); and the nearly-Kahler equations hold with |ReOmega|^2 = 4, d ImOmega = 2 omega^2 (tolerance 1e-10).",
+    "B2_machinery": "d^2 = 0 on every Hom_H space; an explicit Weitzenbock-type formula Delta = Cas + sum T_c rho_c + P0 agrees with the direct Laplacian (1e-10); reproduce KL Sec. 6: at rates in (-3,0] every closed and coclosed 3-form is pure gauge, and at rate 0 only the scaling appears.",
+    "B3_rate2": "For every Sp(2) irrep that can contribute: dim S (closed and coclosed rate-2 3-forms) two ways (eigenvalue 30 on coclosed 2-forms; null space of the KL first-order system), and dim of the gauge part L_X phi_C two ways (subspace intersection; kernel of d* o L). Genuine = S - gauge. Completeness: a proven lower bound mu >= Cas - t sqrt(Cas) + min P0 shows which irreps can reach eigenvalue 30; all of them must be in the scan.",
+    "B4_symmetry": "U(2) = centraliser of the circle; w = the swap element (w GEN w^-1 = -GEN). Count U(2)-invariant and w-even vectors in each irrep. Report the lowest positive genuine rate with a U(2)-invariant, w-even mode in a nontrivial irrep, and the complete list up to the rate where the scan is provably complete.",
+    "B5_boundary_condition": "State the asymptotic boundary condition at the crossing that the mode list implies (free coefficients up to a stated rate), for any later solve."
+  },
+  "outcomes": {
+    "GENUINE_RATE2_EXISTS": "doc 137 R4 condition met",
+    "NO_GENUINE_RATE2": "doc 137 R4 condition, as stated, fails (all rate-2 modes pure gauge); report the true lowest rates instead",
+    "UNDETERMINED": "the two ways disagree or the scan is incomplete"
+  },
+  "prediction": "NO_GENUINE_RATE2 (from the exploratory run; not blind)",
+  "assumptions": ["[D] KL harmonic-gauge description of homogeneous deformations", "[A] gauge = homogeneous vector fields of rate lambda+1 (no log terms)", "[A] the E1 configuration is symmetric under the swap w (equal brane charges)", "[D] the nearly-Kahler metric on CP3 is the normal homogeneous metric (checked by the NK equations)"],
+  "compute": "free, local; full scan about 8 min on the box"
+}
