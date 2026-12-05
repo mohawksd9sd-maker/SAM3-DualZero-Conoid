@@ -1,0 +1,5 @@
+doc 124 results (originator: Shawn Dykes)
+R1 pass=True: SO(3) orbit dim generic 3, on branes 2/2, cohomogeneity 3 (ODE reduction: False)
+F1 pass=True: psi = C1 + C2/t - sqrt(3)*I*q*t/3; kink c = sqrt(3)*I*q/3 = 3/16 (target 3/16); I from doc 122 0.6495190529585988
+E1: not decided
+outcome INCONCLUSIVE; significant False

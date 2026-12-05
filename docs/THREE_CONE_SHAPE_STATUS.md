@@ -33,6 +33,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 121 | The same count with a *finite* M-theory circle at infinity: the parameters exceed the constraints by +1, the brane displacement relative to the circle size. This rests on an unproven extension of the Foscolo–Haskins–Nordström theory. | computed under stated assumptions |
 | 122 | The next correction in the small-circle approximation: no obstruction. Hexagonal brane pairs bend (kink) at their meeting point, but in the triangle the bends cancel far away. The three cone-point obstructions are harmless, so the +1 survives (still conditional). | computed / argued under stated assumptions |
 | 123 | Does the three-zero picture force the triple point? It fits it exactly but forces nothing: the three-fold symmetry and the π/3 angles come from standard geometry, it sets no scale, and the 3 is a lattice choice. | computed; not significant |
+| 124 | The two-brane crossing at finite circle size: the far-field kink of 3/16 is reproduced, but matching forces it; the core itself is a hard 3D problem and was not solved within budget. | computed; inconclusive |
 
 ## What was ruled out
 
@@ -115,5 +116,17 @@ Every doc lists its own assumptions and failures. Tests for docs 88–120 run wi
   - (d) The intersection numbers (3, 3, −3): fit, but only as one choice. (1, 1, −1) and (9, 9, −9) fit equally well, and the 3 comes from the hexagonal lattice.
 
 **Verdict.** The picture remains motivation. It is not significant as a derivation.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 124: the two-brane crossing up close (December 2026)
+
+**What was asked.** Does the local shape exist where two branes cross with a finite circle, and does it reproduce doc 122's kink?
+
+**What came out.**
+- **The kink comes out at exactly 3/16 of the circle size.** But any such crossing shape would give the same number, because it is fixed by the far field. So this is a consistency check, not evidence that the shape exists.
+- **Even with all its symmetry, the crossing is a 3-dimensional nonlinear problem**, not a simple one-variable equation. Solving it would take a long iterative computation, which was not attempted under the usage budget.
+
+**Verdict.** Inconclusive. Doc 122 stays "survives, conditional". Not significant.
 
 *Still: not constructed, not disproven.*
