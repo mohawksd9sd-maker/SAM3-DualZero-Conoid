@@ -1,0 +1,170 @@
+{
+ "M1": {
+  "max_imag_on_RP1": 6.3367595928825665e-15,
+  "M_of_1": "(1-5.551115123125783e-17j)",
+  "M_of_omega": "0j",
+  "abs_M_near_omega2": 1731922955272.4622,
+  "intertwining_residual": 6.619459957527369e-14,
+  "fixed_points_of_inversion_images": [
+   "(1-5.551115123125783e-17j)",
+   "(-1.0000000000000007+9.614813431917824e-17j)"
+  ],
+  "note": "x->1/x fixes BOTH x=1 (line theta=0) and x=-1 (line theta=pi/2): T's junction is one of two fixed points",
+  "pass_": true
+ },
+ "M2": {
+  "triples": 2000,
+  "max_imag": 4.54401950079639e-12,
+  "classes_orientation_preserving": 2,
+  "classes_with_reflections": 1,
+  "continuous_invariants": 0,
+  "pass_": true
+ },
+ "A": {
+  "permutations": {
+   "id": {
+    "p+": "p+",
+    "j": "j",
+    "p-": "p-"
+   },
+   "inv": {
+    "p+": "p-",
+    "j": "j",
+    "p-": "p+"
+   },
+   "1-x": {
+    "p+": "j",
+    "j": "p+",
+    "p-": "p-"
+   },
+   "1/(1-x)": {
+    "p+": "j",
+    "j": "p-",
+    "p-": "p+"
+   },
+   "x/(x-1)": {
+    "p+": "p+",
+    "j": "p-",
+    "p-": "j"
+   },
+   "(x-1)/x": {
+    "p+": "p-",
+    "j": "p+",
+    "p-": "j"
+   }
+  },
+  "stabilizer_of_labelled_T": [
+   "id",
+   "inv"
+  ],
+  "order": 2,
+  "Z3_elements_in_full_group": [
+   "1/(1-x)",
+   "(x-1)/x"
+  ],
+  "Z3_in_stabilizer": false,
+  "example_beta": 0.4,
+  "example_sigma_symmetric": true,
+  "example_line_gaps": [
+   0.4,
+   2.3415926535897933,
+   0.3999999999999999
+  ],
+  "example_has_metric_Z3": false,
+  "pass_": true
+ },
+ "B": {
+  "T_satisfied_for_all_beta": true,
+  "n_beta": 301,
+  "SL_diagonal_solutions_in_range": [
+   1.047197551
+  ],
+  "pi_over_3": 1.0471975511965976,
+  "SU2_angle_pair_SL_residual": 0.0,
+  "general_SL_family_dimension": 2,
+  "pass_": true
+ },
+ "C": {
+  "group_orbit_rank_on_triples": 3,
+  "continuous_invariants_of_T": 0,
+  "length_scale_in_T": false,
+  "ends": {
+   "r_to_0": {
+    "cones": [
+     "C(F3), F3=SU(3)/T^2"
+    ],
+    "link_euler": [
+     6
+    ],
+    "isometry_dim": [
+     8
+    ],
+    "total_link_euler": 6
+   },
+   "r_to_inf": {
+    "cones": [
+     "C(CP3)",
+     "C(CP3)",
+     "C(CP3)"
+    ],
+    "link_euler": [
+     4,
+     4,
+     4
+    ],
+    "isometry_dim": [
+     10,
+     10,
+     10
+    ],
+    "total_link_euler": 12
+   }
+  },
+  "ends_isomorphic": false,
+  "t_to_1_over_t_possible": false,
+  "pass_": true
+ },
+ "D": {
+  "intersections": {
+   "((1,1),(1,0),(1,0))": [
+    3,
+    3,
+    -3
+   ],
+   "((1,0),(1,0),(1,0))": [
+    1,
+    1,
+    -1
+   ],
+   "((1,1),(1,1),(1,0))": [
+    9,
+    9,
+    -9
+   ]
+  },
+  "eisenstein_norm_1_plus_e_ipi3": 2.9999999999999996,
+  "abs_1_minus_omega_sq": 2.9999999999999996,
+  "R60_cubed": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "det_minus_identity_on_R3": -1.0,
+  "note": "R60^3 = -1 per factor; on L = R^3 it has det -1, so the third crossing closes with reversed orientation: sign pattern (+,+,-) follows from S (odd number of complex factors)",
+  "pass_": true
+ },
+ "verdict": {
+  "a": "COMPATIBLE, not forced: labelled T has symmetry Z2 only; Z3 needs the junction to be non-special (doc 101), and a T-symmetric triple with no metric Z3 exists",
+  "b": "COMPATIBLE, not forced: T holds for every beta; pi/3 is forced by S (special Lagrangian + same rotation in each factor), not by T",
+  "c": "FAILS: T has zero continuous invariants and no length scale; the two ends of the +1 modulus are non-isomorphic (1 C(F3) cone, link chi 6, vs 3 C(CP3) cones, total chi 12), so no t<->1/t involution exists",
+  "d": "COMPATIBLE as a choice only: T equally allows (1,1,-1) and (9,9,-9); the 3 is the Eisenstein norm |1-omega|^2 of the chosen lattice vector, the sign pattern follows from R60^3 = -1 (S)",
+  "any_forced": false,
+  "significant": false,
+  "all_tests_pass": true
+ }
+}

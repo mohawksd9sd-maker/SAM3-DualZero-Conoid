@@ -1,0 +1,18 @@
+doc 123 results (originator of the three-zero picture: Shawn Dykes)
+M1: pass=True
+M2: pass=True
+A: pass=True
+B: pass=True
+C: pass=True
+D: pass=True
+M1 intertwining residual 6.62e-14; RP1 imag 6.34e-15
+M2 triples 2000, orientation classes 2, invariants 0
+A stabilizer ['id', 'inv'], Z3 in stabilizer False, example gaps [0.4, 2.3416, 0.4]
+B SL diagonal solutions [1.047197551] (pi/3=1.047197551); T holds for all 301 beta
+C orbit rank 3, ends isomorphic False
+D intersections {'((1,1),(1,0),(1,0))': [3, 3, -3], '((1,0),(1,0),(1,0))': [1, 1, -1], '((1,1),(1,1),(1,0))': [9, 9, -9]}
+(a) COMPATIBLE, not forced: labelled T has symmetry Z2 only; Z3 needs the junction to be non-special (doc 101), and a T-symmetric triple with no metric Z3 exists
+(b) COMPATIBLE, not forced: T holds for every beta; pi/3 is forced by S (special Lagrangian + same rotation in each factor), not by T
+(c) FAILS: T has zero continuous invariants and no length scale; the two ends of the +1 modulus are non-isomorphic (1 C(F3) cone, link chi 6, vs 3 C(CP3) cones, total chi 12), so no t<->1/t involution exists
+(d) COMPATIBLE as a choice only: T equally allows (1,1,-1) and (9,9,-9); the 3 is the Eisenstein norm |1-omega|^2 of the chosen lattice vector, the sign pattern follows from R60^3 = -1 (S)
+any forced: False; significant: False; all tests pass: True
