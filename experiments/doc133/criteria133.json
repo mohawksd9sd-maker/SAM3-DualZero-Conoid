@@ -1,0 +1,25 @@
+{
+  "doc": 133,
+  "title": "All three adjoint masses (N=1*) on T7/S3: can fluxes give them, and does Dorey's Higgs vacuum at x = -1 map onto our brane circle?",
+  "originator": "Shawn Dykes",
+  "registered_before_code": true,
+  "question": "Doc 132 showed a = 0 survives fully when only the knob adjoint Phi1 is massive. If fluxes also mass Phi2 and Phi3, the theory is N=1* SU(2), whose exact superpotential (Dorey hep-th/9906011, verified) has its Higgs vacuum at the half period X = w1, i.e. x = -1. (Q1) Can the T7/S3 fluxes give masses to all three adjoints? (Q2) Is Dorey's X-torus our brane circle?",
+  "conventions": "Phi_i = brane modulus in torus i (Phi1 = knob, period Phi1 ~ Phi1 + T1 L, doc 130); doc 130 triangle term N_D Phi1^2/T1; candidate mass terms N_D^(i) Phi_i^2/T_i.",
+  "checks": {
+    "N1_triangle_in_every_torus": "In each of the three tori the three stack lines meet at 60 degrees at a Z3 point; offsetting by a_i bounds an equilateral triangle of area 3 sqrt3 a_i^2, so a triangle 3-cycle with period ~ Phi_i^2/T_i exists for i = 1, 2, 3. Two ways: explicit line geometry (area by intersection points) and the stack-angle / Z3-point data of doc 131 J1.",
+    "N2_flux_allowed": "The three mass terms are independent (Jacobian rank 3 in Phi), are symmetric images of each other where an orbifold-preserving symmetry exists (search the normaliser of Gamma among torus permutations x hexagonal automorphisms x (x7 -> +-x7) preserving phi and the lattice), and face no G-flux tadpole (an 8-form G^G cannot be integrated on a 7-manifold). Two ways: symmetry search and independent local-geometry construction (N1).",
+    "N3_gauge_coupling_vs_knob_torus": "Dorey's torus has tau = tau_YM = f(gauge kinetic function) = period of the iota0-fixed T3 (expected: T0 only); the knob torus has modulus set by T1 L. Two ways: calibration of the fixed T3 by each of the 4 diagonal-slice forms, and the Jacobian d(tau_YM, tau_knob)/d(T0, T1) (expect diagonal, so no identity, only a tuned coincidence).",
+    "N4_X_is_spacetime_holonomy": "Dorey's X (real/imag = Wilson line around the spacetime circle of R3 x S1 and dual photon; verified sec. 4 of the paper) is not a 4d field; the knob Phi1 is. Record and check: Weyl reflection acts as x -> 1/x on both tori (two ways: holonomy conjugation and Cartan reflection).",
+    "N5_higgs_vacuum_on_brane_circle": "In the Higgs vacuum Phi_i ~ sqrt(m_j m_k) J_i (non-commuting, polarised); eigenvalue offset a_H ~ sqrt(m2 m3)/kappa. Inside the regime of validity (a_H << half period T1 L/2) its knob coordinate is near x = +1, not -1. Two ways: numeric F-term solve and Dorey's rescaling Phi1 = 2 sqrt(m2 m3) X.",
+    "N6_condensates": "Exact <Tr Phi1^2> differences between the 3 vacua are m2 m3 (e_j - e_k) != 0, so with three masses a = 0 cannot hold in every vacuum; absolute values carry Dorey's additive ambiguity (verified). Two ways: P at half periods and theta-constant formulas.",
+    "N7_compact_moduli": "With masses m_i ~ N_D^(i)/T_i and tau_YM ~ T0 dynamical, W_eff = m1 m2 m3 (e_k + C(tau)) is homogeneous of degree -1 in each T_i, so dW/dT_i = -W/T_i: any vacuum with W_eff != 0 has no SUSY point at finite T_i (runaway to small masses) in global SUSY and in N=1 SUGRA with K = -sum log(T_i + T_i bar) (two ways: analytic and numeric F-term search)."
+  },
+  "outcomes": {
+    "Q1": "MASSES_ALLOWED / MASSES_FORBIDDEN / UNDETERMINED",
+    "Q2": "X_IS_BRANE_CIRCLE / X_NOT_BRANE_CIRCLE / TUNED_COINCIDENCE_ONLY",
+    "overall_expected": "N1STAR_ALLOWED_X_NOT_BRANE"
+  },
+  "prediction": "Q1: allowed within the doc 130/131 framework (triangle construction in each torus, no tadpole), with the B-oriented torus 1 possibly not symmetry-related to tori 2, 3. Q2: not the brane circle - Dorey's torus is the gauge-coupling torus on a spacetime circle, set by T0, while the knob torus is set by T1; the Higgs vacuum sits near x = +1 on the brane circle. Expected extra: with dynamical T_i, N=1* vacua with W_eff != 0 run away (masses flow to zero).",
+  "assumptions": ["[A] doc 130 triangle mechanism and N=1 SUGRA, diagonal slice", "[A] the rigid gauge theory valid for vevs << brane-circle period", "[D] f = T0 from calibration", "[A] Dorey's result as derived, including its additive ambiguity"],
+  "compute": "free, local, seconds"
+}
