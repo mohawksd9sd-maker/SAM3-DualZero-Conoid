@@ -1,0 +1,27 @@
+{
+  "doc": 125,
+  "title": "Is there a fourth distinguished point that pins down the math?",
+  "originator": "Shawn Dykes (three-zero picture +0, -0, 0~inf junction; the question 'look for the fourth special point to pin down the math')",
+  "committed_before_any_doc125_code": true,
+  "setup": "[A] As in doc 123: brane line directions theta in one C factor, w = exp(2 i theta), x = M(w) = k (w - omega)/(w - omega^2). The three branes sit at x = 0, 1, inf (j = 1 = L0). Cross-ratio convention CR(z1, z2; z3, z4) = (z1 - z3)(z2 - z4)/((z2 - z3)(z1 - z4)), j(lambda) = 256 (1 - lambda + lambda^2)^3 / (lambda^2 (1 - lambda)^2). Special values: lambda in {-1, 2, 1/2} (j = 1728), lambda = exp(+-i pi/3) (j = 0).",
+  "candidates": {
+    "F1": "second fixed point of the mirror x <-> 1/x (x = -1, i.e. theta = pi/2)",
+    "F2": "fixed points of the order-3 Mobius map cycling the three points (Z3 symmetry points)",
+    "F3": "branch points of the Calabi-Yau phase map w -> w^3 (w = 0, inf; the U(1) centre)",
+    "F4": "tangent direction of the doc 124 probe core at the crossing",
+    "F5": "scale-carrying data: core size kappa = eps/2, partner-crossing distance proportional to |a|, kink 3 eps/16, bending 3 sqrt3/8, and the doc 121 CP3 triangle (vertices, centroid)",
+    "F6": "the numbers 3 sqrt3/8, 3/16, 3 turned into points"
+  },
+  "definitions": {
+    "CANONICAL": "the point is determined by the geometry with no further choice",
+    "TAUTOLOGICAL": "its cross-ratio with the three branes takes the same special value for EVERY configuration in the doc 123 family (every mirror angle beta, every a/eps), so it constrains nothing",
+    "PINS": "its cross-ratio takes a special value only for particular values of a free parameter (beta or a/eps), AND that value is selected by the geometry rather than imposed"
+  },
+  "tests": {
+    "T1": "Compute CR and j for F1-F4 at the hexagonal point, and over the beta family of doc 123 (and over a/eps where relevant).",
+    "T2": "For F5, show which cross-ratios depend on a/eps and whether any value is dynamically selected (doc 122: translations free at O(eps); doc 124 probe: offset independent of a).",
+    "T3": "Label each candidate CANONICAL / ARBITRARY and TAUTOLOGICAL / PINS."
+  },
+  "prediction": "Canonical fourth points exist (F1, F2, F3, F4 = F1) but are tautological (-1 with j = 1728; exp(i pi/3) with j = 0) or re-encode the special Lagrangian pi/3 already forced in doc 123 (F3). Nothing involving a/eps is selected. Not significant.",
+  "significance_rule": "Significant only if some canonical point PINS a free parameter."
+}
