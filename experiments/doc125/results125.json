@@ -1,0 +1,96 @@
+{
+ "F1": {
+  "point": "w = -1 (theta = pi/2), x = M(-1) = -1",
+  "CR_hex": "(-1-0j)",
+  "j_hex": 1728.0,
+  "max_dev_from_minus1_over_beta": 1.0946993767944039e-15,
+  "canonical": true,
+  "tautological": true,
+  "pins": false
+ },
+ "F2": {
+  "CR_hex": [
+   "(0.5-0.866025403784j)",
+   "(0.5+0.866025403784j)"
+  ],
+  "j_hex": [
+   3.133398622996358e-44,
+   1.6420473762394248e-44
+  ],
+  "max_dev_over_beta": 3.236828524569468e-15,
+  "canonical": true,
+  "tautological": true,
+  "pins": false
+ },
+ "F3": {
+  "CR_formula": "-exp(-2 i beta)",
+  "closed_form_err": 1.1019522811520251e-15,
+  "CR_hex": "(0.5+0.866025403784j)",
+  "special_hex": "e^{i pi/3}",
+  "j_hex": 1.6420473762394228e-44,
+  "beta_with_j0_on_grid": [],
+  "j0_iff_SL": true,
+  "canonical": true,
+  "tautological": false,
+  "pins": "beta = pi/3 only, which is the special Lagrangian condition already forced by standard geometry (doc 123 item b); no new constraint, and no a/eps",
+  "source": "Calabi-Yau phase (standard geometry), not the three-zero picture"
+ },
+ "F4": {
+  "tangent_theta_deg": 90.0,
+  "w": -1,
+  "same_as": "F1",
+  "CR": "(-1-0j)",
+  "caveat": "probe artefact: the backreacted tip is expected to be the C(CP3) cone (no tangent plane)",
+  "canonical": false,
+  "tautological": true,
+  "pins": false
+ },
+ "F5": {
+  "triangle_with_centroid_CR": "(0.5+0.866025403784j)",
+  "triangle_special": "e^{i pi/3}",
+  "triangle_independent_of_a": true,
+  "radial_CR_kappa_over_d": {
+   "0.01": 14.433756729740644,
+   "0.0316": 4.564354645876385,
+   "0.1": 1.4433756729740643,
+   "0.316": 0.45643546458763845,
+   "1": 0.14433756729740646,
+   "3.16": 0.04564354645876384,
+   "10": 0.014433756729740645,
+   "31.6": 0.004564354645876385,
+   "100": 0.0014433756729740645
+  },
+  "a_over_eps_needed_for": {
+   "CR_2": 0.07216878364870323,
+   "CR_half": 0.2886751345948129
+  },
+  "selected_dynamically": false,
+  "reason": "doc 122 Q2: translations (hence a) free at O(eps); doc 124 probe offset 3 kappa/8 is independent of a",
+  "offset_over_core_CR": 2.6666666666666665,
+  "offset_special": null,
+  "j_offset": 2091.5377777777785,
+  "canonical": "triangle: yes but tautological (equilateral for all a); radial: choice of points is arbitrary",
+  "pins": false
+ },
+ "F6": {
+  "I": 0.649519052838329,
+  "I_equals_sin_cubed_pi_over_3": true,
+  "kink": 0.1875,
+  "three": 2.9999999999999996,
+  "note": "numbers, not points; turning them into points needs an arbitrary convention; I = sin^3(pi/3) just re-encodes the hexagonal angle",
+  "canonical": false,
+  "pins": false
+ },
+ "verdict": {
+  "fourth_point_exists": true,
+  "canonical_points": [
+   "F1: x = -1 (mirror's second fixed point), CR = -1, j = 1728",
+   "F2: x = exp(+-i pi/3) (Z3 points), CR = exp(+-i pi/3), j = 0",
+   "F3: w = 0/inf (CY phase branch points), CR = -exp(-2 i beta), j = 0 iff beta = pi/3"
+  ],
+  "pins_anything_new": false,
+  "a_over_eps_pinned": false,
+  "significant": false,
+  "all_checks_pass": true
+ }
+}
