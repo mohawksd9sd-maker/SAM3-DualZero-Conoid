@@ -30,6 +30,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 118 | Six routes scouted. No single homogeneous cross-section is chiral, unobstructed and three-fold symmetric at once. No free "Heisenberg" quotient of the flag exists. A three-generation brane toy has exactly three triple points. | proven / computed |
 | 119 | The tuned collision point is exactly three D6-branes through a point. Its split pieces are CP³ cones (two D6-branes each). The chiral count is 9 before and after. Moving a brane makes the problem **5-dimensional** (proven), so a 3D cloud run cannot answer the question. A hexagonal toy has exactly symmetric triple points. | proven / computed |
 | 120 | Analytic count for the moved-brane family asymptotic to the flag cone: constraints outnumber parameters by at least 9 (circle-symmetric count). This rests on an unproven mixed version of the Karigiannis–Lotay theory, so strictly it is inconclusive. | computed under stated assumptions |
+| 121 | The same count with a *finite* M-theory circle at infinity: the parameters exceed the constraints by +1, the brane displacement relative to the circle size. This rests on an unproven extension of the Foscolo–Haskins–Nordström theory. | computed under stated assumptions |
 
 ## What was ruled out
 
@@ -56,3 +57,26 @@ A free analytic count in the **ALC** setting: a circle-symmetric G₂ space with
 - **[I]:** a heuristic.
 
 Every doc lists its own assumptions and failures. Tests for docs 88–120 run with `pytest tests/test_doc*.py` (scripts under `experiments/docNNN/`).
+
+## Update, doc 121: the finite-circle count (December 2026)
+
+**What was asked.** Doc 120 found the "circle grows forever" version of the moved-brane shape over-determined: more conditions than free parameters. Doc 121 redid the count with the M-theory circle staying a fixed size far away. Mathematicians call this ALC; physicists call it finite string coupling.
+
+**What came out.** With a finite circle the bookkeeping balances the other way.
+- **The free parameters.** Each of the three branes can slide sideways in 3 directions, which gives 9 parameters.
+- **What every solution has anyway.** Six of those just move the whole picture, and 2 more just rotate it.
+- **The genuine freedom.** That leaves exactly **one** parameter, plus up to two more from topology: how far the brane is moved compared with the circle size.
+- **Doc 120 comparison.** The same count came out −9 there.
+- **The geometry it describes.** With the brane moved, the single triple meeting point splits into three meeting points of two branes each, at the corners of an equilateral triangle. Each one looks locally like the CP³ cone.
+- **Checks that passed:** this cone is the well-behaved kind the theory needs, and both cone types have the right kind of mode for a finite circle to attach to.
+
+**Verdict.** By the pass/fail rules committed before the computation it is **positive, but conditional**.
+- **Why conditional.** The theorems that would make this rigorous are Foscolo–Haskins–Nordström 2017 and 2026. They cover circles that never shrink to zero far away. Here the circle does shrink, along the branes, all the way out to infinity, so the count uses an extension of their theory that nobody has proven. Under doc 120's stricter rule (proven inputs only) it would still be inconclusive.
+- **Not significant.** It is the answer the brane picture leads you to expect, since branes like these can move freely, and nothing has been constructed.
+- **Thin margin.** The margin is one parameter. If two particular obstructions that are known to be harmless in the older theory turned out to matter here, the sign would flip.
+
+**What it would cost to go further.** A first, conditional estimate for actually computing the shape numerically on rented GPUs is about **$3,000–$8,300** (order of magnitude; details in doc 121).
+
+**Next step (free).** Before spending anything, compute the next correction in the small-circle approximation on the box. It is one linear equation on flat space. If it shows no obstruction, the paid step becomes worth considering.
+
+*Still: not constructed, not disproven.*
