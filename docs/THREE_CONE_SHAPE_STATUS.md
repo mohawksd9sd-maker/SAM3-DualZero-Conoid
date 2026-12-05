@@ -55,6 +55,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 142 | The cohomogeneity-one "symmetric cousin" of the rate-1 squashing mode. The mode is **not** in the Sp(2)-invariant (ODE) sector: it sits in a 14-dimensional irrep (Casimir 20) and its symmetry is exactly the circle's U(2) (dimension 4, checked two ways). No cohomogeneity-one ansatz containing both the cone and the mode was found within this framework (the only group transitive on CP³ that preserves the cone is Sp(2)). The largest symmetric ansatz is U(2), cohomogeneity three on the cone. Controls: the Sp(2) ODE was derived from the repo forms, matches Bryant–Salamon/CGLP exactly, reproduces Bryant–Salamon to 1e-12 with two integrators, is torsion-free directly to 3e-10, and a wrong ODE fails (0.14–0.42). | not in any ODE sector within this framework; the honest reduced problem is cohomogeneity three; doc 125 stays parked |
 | 138b | Door two, both halves. (U) Duality search on the 7-dimensional untwisted period space of T⁷/S3 with the exact Hitchin volume. The continuous automorphisms form a 10-dimensional algebra (gl(3)+gl(1), two ways), and all of them keep the T0 line fixed. 96 of 645,120 signed permutations preserve the volume (numeric and exact Q(√3)), and 0 send T0 to T1. Doc 135's 48 normaliser maps (24 tori-2/3 swaps, the control) are all among them. A direction-degree invariant (T0: 12, T1: 3, two ways) separates T0 from T1 under every linear volume automorphism. (V) Dedicated census: 280 parameter sets and 1,400 starts with a scale-invariant search. It found 34 vacua (mpmath-verified), so it is powered. 0 lie within 0.05 of the slice by both distance measures (nearest 0.076); identification hits 0; 32 of 34 sit at the Φ = 0 mirror point. The doc 138 AdS control is re-found. | selection mechanism not found within untwisted linear dualities and the FB–FE census; doors open |
 | 143 | Low-resolution U(2)-invariant (cohomogeneity-3) trial continuation of the rate-1 squashing mode from the cone (Hitchin flow, Casimir ≤ 60 and ≤ 110, order-7 log-aware series as inner data). Up to t ≈ 0.5 the two resolutions agree to ≤ 1% and the solution equals the formal series; beyond that, compatibility drift and resolution-dependent breakdown (end radii 132% / 57% apart). Bryant–Salamon control fails at C ≤ 110 with Radau; must-fail controls pass. Correction: doc 137b's rate-2.6235 and rate-3 modes are not torsion-free. Evidence only, not proof | UNDETERMINED (pre-registered) and RESOLUTION_LIMITED; settling, ALC end or singularity not found within this framework; paid boundary-value solve ($20–150) needs approval |
+| 137e | Fourth-order (level 4) check of the rate-1 squashing mode at the crossing, at the pre-identified rate-4 resonance (genuine (4,0) mode). A homogeneous rate-4 correction exists in 8 of the 9 sectors the quartic source reaches (≤ 5e-13, two ways). In the resonant (4,0) sector the pure power r⁴ is obstructed (cokernel share 0.57, also 0.573 in mpmath), but r⁴(A + log r·B) solves it (1.1e-14; mpmath 5.9e-14). Outcome **SURVIVES_WITH_LOG_4**, with one disclosed deviation: the literal validation against doc 137c's recorded numbers misses 1e-10 (5e-9) because doc 137c used a finite-difference Hessian. Rerunning doc 137c with exact derivatives matches to 2e-14. By the literal rule: UNDETERMINED. Level 5 is not run; it needs a new pre-registration with log-carrying sources. Not significant on its own. | not constructed, not disproven |
 
 ## What was ruled out
 
@@ -634,5 +635,31 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 1. Door one: the real solve needs a boundary-value (not marching) method at higher resolution, on rented compute ($20–150) and only with approval; higher orders (doc 137e), now with the order-4 log term.
 2. Door two's untested parts after doc 138b; docs 139 and 140.
 3. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 137e: the rate-1 squashing mode at fourth order (December 2026)
+
+**What was asked.** Docs 137c and 137d showed the rate-1 squashing mode survives at second and third order. At fourth order there is a known resonance: a genuine rate-4 mode in the (4,0) sector, named in advance in the criteria. Does the expansion continue?
+
+**What came out.**
+- **It continues, but needs a log term.**
+  - In 8 of the 9 sectors the quartic source reaches, an ordinary rate-4 correction exists.
+  - In the resonant (4,0) sector, the plain r⁴ correction does not exist: 57% of the source sits in the obstruction direction.
+  - A correction of the form r⁴(A + log r·B) does exist, to round-off. The criteria registered this in advance as "survives with log", not as an obstruction. It is the usual way a resonance shows up.
+- **Checked two ways.** The source was recomputed with independent code, high-precision arithmetic (mpmath), finite differences in t and a fresh sample set: it agrees to 8e-13. The obstruction test was redone in high precision. Pure-gauge controls pass through fourth order, random sources fail, and a random shift of the third-order term leaves the verdict unchanged. A scan of all 15 reached symmetry sectors, including previously unscanned large ones, found no other rate-4 resonance. Doc 143, using its own series code, independently reported a fourth-order log term, which agrees with this result.
+- **Disclosed.**
+  - One pre-registered validation rule failed literally: the new method agrees with doc 137d to 6e-14 but with doc 137c's recorded numbers only to 5e-9. The reason is that doc 137c used finite-difference derivatives; rerun with exact derivatives, it agrees to 2e-14. So the verdict is stated as SURVIVES_WITH_LOG_4 with this deviation, or UNDETERMINED by the literal rule.
+  - Three small coding bugs were caught and fixed before any recorded run. One crash in the high-precision step was fixed and rerun.
+  - The run was restructured into short saved stages after repeated interruptions.
+- **Limits.** Fourth order only, only the rate-1 mode switched on, a local formal expansion at the tip, and minimum-norm choices for free coefficients. Level 5 was not run: because of the log term, its sources carry log r factors, so it needs a new pre-registration with a log-carrying ansatz.
+
+**Verdict.** The rate-1 mode survives through fourth order within the local formal-expansion framework, with an r⁴ log r term at the predicted resonance. An obstruction to the expansion was not found within this framework. Not significant on its own.
+
+**Open doors after doc 137e:**
+1. Door one (E1): level 5 and beyond with a log-carrying (polyhomogeneous) ansatz (new pre-registration needed; free compute). Also several tip modes together, and the global ALC solve (paid, $20–150 per attempt, not run).
+2. Door two, still untested: twisted-sector (blow-up) moduli and their dualities, non-linear or non-perturbative U-dualities, IIA and heterotic dual frames, non-geometric fluxes, landscape measures, and a larger census in the frameworks where doc 138b found zero vacua.
+3. A boundary-value (not marching) global solve at higher resolution, as doc 143 recommends (paid, only with approval). Docs 139 and 140.
+4. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
