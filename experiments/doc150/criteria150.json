@@ -1,0 +1,35 @@
+{
+ "doc": "150",
+ "title": "Doc 113's lower-symmetry classes 'which have not been computed'",
+ "originator": "Shawn Dykes",
+ "source": "doc 113 (only the SU(3) cohomogeneity-one class was computed; section 5(2) assumed [C] that the Bochner argument survives isolated cone points); wording-audit row 'Doc 113: no space with more than one cone -> untested: lower-symmetry classes'",
+ "classes": {
+  "continuous": "every class of G2 structures invariant under a nontrivial connected Lie group H (any H, any cohomogeneity: U(2)-, T^2-, U(1)-invariant ...). These are the only classes a symmetry reduction can compute.",
+  "discrete": "classes invariant only under a finite group (S3, Z3, ...). These are genuinely 7-dimensional."
+ },
+ "questions": {
+  "Q1": "Can a compact torsion-free G2 space with at least one isolated conical singularity be invariant under any nontrivial connected group (equivalently, carry a nonzero Killing field)? If not, every continuous lower-symmetry class is empty, at any number of cone points.",
+  "Q2": "Can the discrete classes be computed on this box (free, light memory)?"
+ },
+ "methods_two_ways": {
+  "way1_proof": "Bochner: for a Killing field X on the Ricci-flat smooth part, (1/2) Delta |X|^2 = |nabla X|^2. Integrate over M minus r-balls at the apexes; show the boundary flux vanishes as r -> 0 under assumption A1; conclude nabla X = 0, |X| constant; a connected isometry group fixes each isolated singular point, so |X| -> 0 at an apex (A1), hence X = 0.",
+  "way2_numeric": "on the doc 113 SU(3)-invariant engine: (N1) Monte Carlo over Haar SU(3) of the orbit average of |X_xi|^2 vs the analytic 1/4 per root space; (N2) the orbit-integrated boundary flux B(t) = (1/2) Vol_orbit(t) d/dt <|X|^2> on the flag cone and at both apexes of the doc 113 sine-cone, fitted exponent vs the predicted 7; (N3) the ratio |X|/r at an apex tends to a nonzero constant (linear vanishing)."
+ },
+ "assumptions": {
+  "A1": "near each apex a Killing field of M satisfies |X| = O(r) and |nabla X| = O(1) (true on exact G2 cones by Karigiannis-Lotay arXiv:1212.6457 Prop 3.3: their Killing fields come from the link; assumed for metrics asymptotic at rate nu > 0)",
+  "A2": "the smooth part is connected and torsion-free (Ricci-flat)"
+ },
+ "controls": {
+  "C1": "Bryant-Salamon (non-compact, has SU(3) symmetry): B(t) must NOT vanish at infinity (it grows), showing compactness is used",
+  "C2": "flat T^7 (compact, Ricci-flat, no apex): parallel Killing fields exist, so the apex step is essential; the proof must fail there exactly at that step",
+  "C3": "N1 Monte Carlo of a non-invariant quantity (projection onto the t-part) must give the analytic 2/8 for the Cartan part as well"
+ },
+ "pass_rules": {
+  "P1": "controls C1-C3 behave as stated",
+  "P2": "N1 within 3 sigma of 1/4; N2 fitted exponents within 0.05 of 7 at every apex; N3 ratio settles to a nonzero constant",
+  "P3": "the proof uses only A1, A2 and standard facts, each stated"
+ },
+ "verdict_labels": ["CONTINUOUS_CLASSES_EMPTY_PROVEN_CONDITIONAL_ON_A1", "UNDETERMINED", "DISCRETE_CLASSES_PARKED_HEAVY (if Q2 needs more than this box's free memory)"],
+ "wording_rule": "negatives are 'not found within F'; nothing is closed; not significant unless it is",
+ "compute": "free, local, seconds"
+}
