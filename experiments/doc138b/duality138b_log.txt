@@ -1,0 +1,9 @@
+doc 138b part U - duality search (originator: Shawn Dykes)
+U0 basis/volume consistency with doc 131: True (vol err 8.9e-16, exact det B(standard) = (1+0r3))
+U1 continuous registered 40 pts: dim fd 10 exact 10 (underdetermined by construction: 40 eqs, 50 unknowns)
+U1 continuous supplementary 160 pts: dim fd 10 exact 10 same subspace True; = centraliser gl(3)+gl(1): True; max T0-T1 mixing 9.7e-16; max T0 moved 8.3e-15; scalings control {'torus1': 2.19852157680776e-14, 'torus2': 2.0177071726437085e-14, 'torus3': 2.149507602665431e-14, 'x7': 8.718103182206796e-15}
+U1 doc-135 normaliser: 48 maps, 24 tori-2/3 swaps, 8 distinct period maps, moving T0 0, T0->T1 0; pass True
+U1 discrete signed perms (645120): screen survivors 96, 20-pt numeric 96, exact Q(sqrt3) 96; tori-2/3 swaps 16; moving T0 0; T0->T1 0; agree True
+control: doc-135 normaliser period maps found among the signed-perm survivors: 8/8
+supplementary direction degree of det B: ReOmega(T0) [12, 12]; J1dx7(T1) [3, 3]; J2dx7 [3, 3]; J3dx7 [3, 3]; K12 [6, 6]; K23 [6, 6]; K13 [6, 6]; numeric=exact True
+U2 candidates 0; outcome NOT_FOUND_WITHIN_TESTED_FRAMEWORKS; 67.9 s

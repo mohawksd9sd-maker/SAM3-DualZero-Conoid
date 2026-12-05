@@ -1,0 +1,7 @@
+doc 138b part V - dedicated vacuum census (originator: Shawn Dykes)
+control (doc 138 AdS point re-found from a nearby start): True (max dev 3.3e-10)
+param sets 280; starts 1400; end points {'interior_stall': 359, 'other_boundary': 132, 'ran_to_ImT_20': 873, 'vacuum': 36}
+vacua numpy 34, mpmath-verified 34 (max mp rel 7.15983205092153e-08); per framework {'FB_gluino': 3, 'FC_racetrack': 0, 'FD_xi_gluino': 11, 'FD_loop_gluino': 0, 'FD_xi_race': 19, 'FE_uplift_gluino': 1, 'FE_uplift_race': 0}; per start type {'slice_I': 10, 'slice_S': 10, 'random': 9, 'near_AdS138': 5}
+near slice: fd 0, j 0; frac 0.0 vs permutation null 0.003970588235294117; identification hits 0
+at the automatic mirror point Phi=0: 32; top non-automatic x share 0.029411764705882353
+outcome NOT_FOUND_WITHIN_FB_FE_CENSUS

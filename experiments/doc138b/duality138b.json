@@ -1,0 +1,2624 @@
+{
+ "originator": "Shawn Dykes",
+ "criteria_commit": "7f6b710",
+ "U0": {
+  "basis": [
+   "ReOmega(T0)",
+   "J1dx7(T1)",
+   "J2dx7",
+   "J3dx7",
+   "K12",
+   "K23",
+   "K13"
+  ],
+  "basis_invariance_err": 1.1102230246251565e-16,
+  "basis_rank": 7,
+  "untwisted_b3": 7,
+  "metric_vs_doc131": 6.1679056923619804e-18,
+  "vol_vs_doc131_hitchin_max_err": 8.881784197001252e-16,
+  "diag_slice_formula_err": 0.0,
+  "exact_detB_standard": "(1+0r3)",
+  "n_beta_entries": 99,
+  "pass_": true
+ },
+ "U1_continuous": {
+  "runs": {
+   "registered_40": {
+    "n_points": 40,
+    "n_unknowns": 50,
+    "dim_fd": 10,
+    "dim_exact": 10,
+    "same_subspace": true,
+    "max_T0_T1_mixing": 4.420092233618135e-14,
+    "max_T0_moved_into_other_directions": 7.013997204042527e-14,
+    "smallest_singular_values_exact": [
+     0.0359523788807842,
+     0.02456661291313842,
+     0.02178748852437581,
+     0.017945105999859667,
+     0.014027405874232741,
+     0.013630389526484609,
+     0.00843622185926738,
+     0.006546638819600803,
+     0.0044485268367259944,
+     0.0023898199665834422,
+     0.0008454434699569581,
+     0.0004562348949279384
+    ]
+   },
+   "supplementary_160": {
+    "n_points": 160,
+    "n_unknowns": 50,
+    "dim_fd": 10,
+    "dim_exact": 10,
+    "same_subspace": true,
+    "max_T0_T1_mixing": 9.660349897809788e-16,
+    "max_T0_moved_into_other_directions": 8.263025628697588e-15,
+    "smallest_singular_values_exact": [
+     0.03969606870633062,
+     0.03462876312292427,
+     4.158088968473023e-15,
+     3.642362625194216e-15,
+     3.642362625194216e-15,
+     3.642362625194216e-15,
+     3.642362625194216e-15,
+     3.642362625194216e-15,
+     3.642362625194216e-15,
+     3.642362625194216e-15,
+     3.642362625194216e-15,
+     3.642362625194216e-15
+    ]
+   }
+  },
+  "control_geometric_scalings_residual": {
+   "torus1": 2.19852157680776e-14,
+   "torus2": 2.0177071726437085e-14,
+   "torus3": 2.149507602665431e-14,
+   "x7": 8.718103182206796e-15
+  },
+  "centraliser_gl3_gl1_residuals": [
+   3.0407779242697557e-11,
+   3.620446087732362e-15,
+   4.588666535383038e-15,
+   3.628966603308749e-15,
+   3.040724383073328e-11,
+   4.506685002202575e-15,
+   3.3855827146400136e-15,
+   4.304083232882718e-15,
+   3.0407088671663065e-11,
+   2.134566303834877e-14
+  ],
+  "centraliser_dim": 10,
+  "algebra_equals_centraliser": true,
+  "note_registered_40": "40 points give 40 scalar equations for 50 unknowns, so the registered 40-point system has nullity >= 10 by construction; the 160-point supplementary run is the informative one (disclosed).",
+  "pass_": true
+ },
+ "U1_normaliser": {
+  "n_normaliser": 48,
+  "n_tori23_swaps": 24,
+  "n_distinct_period_maps": 8,
+  "all_signed_perms": true,
+  "n_moving_T0": 0,
+  "n_T0_to_T1": 0,
+  "max_closure": 1.5543122344752192e-15,
+  "max_vol_spread": 5.551115123125783e-16,
+  "distinct_maps": [
+   "[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0], [0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]]",
+   "[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0]]",
+   "[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0], [0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0], [0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0]]",
+   "[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]]",
+   "[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]]",
+   "[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0]]",
+   "[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0]]",
+   "[[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]]"
+  ],
+  "pass_": true
+ },
+ "U1_discrete": {
+  "n_candidates": 645120,
+  "n_screen_survivors": 96,
+  "n_confirmed_numeric20": 96,
+  "n_confirmed_exact": 96,
+  "n_tori23_swaps": 16,
+  "n_moving_T0": 0,
+  "n_T0_to_T1": 0,
+  "survivors": [
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     -1,
+     1,
+     1,
+     1,
+     -1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1,
+     -1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 0.0,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     1,
+     3,
+     2,
+     6,
+     5,
+     4
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.6653345369377348e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J1dx7(T1)"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     1,
+     3,
+     4,
+     6,
+     5
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.2967057982926633e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     2,
+     3,
+     1,
+     5,
+     6,
+     4
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 1.942890293094024e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J2dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     1,
+     2,
+     6,
+     4,
+     5
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 2.220446049250313e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   },
+   {
+    "perm": [
+     0,
+     3,
+     2,
+     1,
+     5,
+     4,
+     6
+    ],
+    "signs": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    "recheck20_spread": 2.498001805406602e-16,
+    "exact_ok": true,
+    "exact_detB_ratio": "(-1+0r3)",
+    "T0_maps_to": "ReOmega(T0)",
+    "T1_maps_to": "J3dx7"
+   }
+  ],
+  "two_ways_agree": true,
+  "screen_seconds": 37.7,
+  "pass_": true
+ },
+ "U_degree_supplementary": {
+  "per_direction": {
+   "ReOmega(T0)": {
+    "numeric": [
+     12,
+     12
+    ],
+    "exact": [
+     12,
+     12
+    ]
+   },
+   "J1dx7(T1)": {
+    "numeric": [
+     3,
+     3
+    ],
+    "exact": [
+     3,
+     3
+    ]
+   },
+   "J2dx7": {
+    "numeric": [
+     3,
+     3
+    ],
+    "exact": [
+     3,
+     3
+    ]
+   },
+   "J3dx7": {
+    "numeric": [
+     3,
+     3
+    ],
+    "exact": [
+     3,
+     3
+    ]
+   },
+   "K12": {
+    "numeric": [
+     6,
+     6
+    ],
+    "exact": [
+     6,
+     6
+    ]
+   },
+   "K23": {
+    "numeric": [
+     6,
+     6
+    ],
+    "exact": [
+     6,
+     6
+    ]
+   },
+   "K13": {
+    "numeric": [
+     6,
+     6
+    ],
+    "exact": [
+     6,
+     6
+    ]
+   }
+  },
+  "deg_T0": 12,
+  "deg_T1": 3,
+  "two_ways_agree": true,
+  "T0_T1_distinguished": true,
+  "reading": "the degree of det B along a direction is unchanged by any linear map preserving Vol7 up to a constant; different degrees mean that, within linear maps of the untwisted periods, a map sending the T0 line to the T1 line (scaled or not) would contradict the invariant",
+  "pass_": true
+ },
+ "control_normaliser_maps_in_survivors": {
+  "n_distinct": 8,
+  "n_found_among_signed_perm_survivors": 8,
+  "pass_": true
+ },
+ "U2": {
+  "n_candidates_exchanging_T0_T1": 0,
+  "reached": false,
+  "selection": false,
+  "note": "U2 (fixed set = slice, invariant integral flux) applies only to maps exchanging T0 and T1; the count of such maps found is reported in n_candidates_exchanging_T0_T1"
+ },
+ "outcome": "NOT_FOUND_WITHIN_TESTED_FRAMEWORKS",
+ "seconds": 67.9
+}
