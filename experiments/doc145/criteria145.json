@@ -1,0 +1,53 @@
+{
+  "doc": "145",
+  "title": "The three-brane analogue: tip modes of the Atiyah-Witten cone on the flag manifold SU(3)/T^2 and their order-by-order survival",
+  "originator": "Shawn Dykes",
+  "registration_note": "Registered and pushed before ANY doc-145 code, scratch included. Inputs read only from committed text: doc 136 (open door 2), docs 137b-137e (method), doc 143, docs 115-116 (flag-cone spectrum and Foscolo reproduction), Atiyah-Witten hep-th/0107177 sec. 3.1 (U(1) = diag(l^-2, l, l), three R^3's), Karigiannis-Lotay 1212.6457 Prop 6.3, Foscolo 1601.04400 sec. 5. No new number was computed before this file was pushed. The finite-circle (ALC) version is NOT part of this doc and will not be run if it needs paid compute; it needs Shawn's approval.",
+  "question": "Doc 136 door 2: the conical three-brane crossing is the G2 cone C(F) over the nearly-Kahler flag manifold F = SU(3)/T^2 (Bryant-Salamon cone, smoothing Lambda^2_- CP^2), with the M-theory circle U(1) = diag(l^-2, l, l) whose quotient gives three R^3's at supersymmetric angles. (Q1) Which homogeneous torsion-free G2 deformation modes does C(F) have at rates in (-3, 4], and which of them carry the symmetry of an equal-charge three-brane configuration with a finite circle? (Q2) Does the lowest such mode at positive rate survive order by order in the same local formal expansion used in docs 137c-137e, phi = phi_C + sum_k t^k eta_k, eta_k of rate k*lambda_1, d eta_k = 0, d(Theta'(eta_k) + S_k) = 0?",
+  "setup": {
+    "link": "F = SU(3)/T^2, reductive split su(3) = t + m, m = off-diagonal; metric g = -(1/2) tr = -B/12 (Ric = 5g, as docs 115-116); J from the order-3 automorphism s = Ad(diag(1, w, w^2)), J = (2S+1)/sqrt3 or its negative (sign fixed by the nearly-Kahler equations below)",
+    "cone": "phi_C = r^3 ReOmega - r^2 dr ^ omega (KL Def 3.1), ReOmega = -d omega / 3 on the link, exactly as doc 137b",
+    "forms": "equivariant forms by Frobenius reciprocity: A in Hom_T(V_{k,l}, Lambda^p m*), section A rho(g)^-1 v; d on the cone in KL Lemma 4.38 conventions (doc 137b/137c d_cone)",
+    "circle": "GEN = diag(-2i, i, i) (Atiyah-Witten sec. 3.1 case II); its centraliser U(2) = S(U(1) x U(2)) acts on the left",
+    "brane_permutations": "right Weyl action R_n (n in N(T)) and complex conjugation sigma. From doc 115 (committed): R_c (3-cycle) preserves phi_C; a transposition R_s and sigma each flip phi_C; tau_s = R_s o sigma preserves phi_C. sigma maps GEN to -GEN (inverts the circle), so tau_s is the three-brane analogue of doc 137b's swap w. Gamma = <R_c, tau_s> (an S_3 permuting the three branes) will be checked to preserve phi_C and to normalise the circle before use."
+  },
+  "stage_A_mode_list": {
+    "scan": "every irrep V_{k,l}, k >= l (conjugates give the same rates), with Laplace eigenvalue on functions Cas(k,l) = (4/3)(k^2 + k l + l^2 + 3k + 3l) up to a cap chosen by the completeness bound below (at least Cas <= 80); rates lambda in (-3, 4]",
+    "rates": "closed and coclosed 3-forms of rate lambda <-> coclosed 2-forms with Laplacian eigenvalue mu = (lambda+3)(lambda+4) (KL Prop 6.1); counted two ways (eigenvalue count vs null space of the first-order system), gauge part two ways (subspace intersection vs kernel of d* o L), as doc 137b B3/B4",
+    "completeness": "Weitzenbock-type bound mu >= Cas - t sqrt(Cas) + min P0 computed for F exactly as doc 137b B3 (formula checked against the direct Laplacian to <= 1e-10); the list is declared complete below the rate reached by the first unscanned Casimir",
+    "predictions_registered_now": {
+      "P1": "Laplacian on functions in V_{k,l} = (4/3)(k^2+kl+l^2+3k+3l): 12 on (1,1), 32 on (2,2), 60 on (3,3) (docs 115 values)",
+      "P2": "rates in (-3, 0): no genuine (non-gauge) mode (KL sec. 6)",
+      "P3": "rate 0: genuine modes are exactly the scaling (0,0) and one copy of su(3) = (1,1) (KL Prop 6.3, Moroianu-Semmelmann, doc 115)",
+      "P4": "(1,1) at mu = 27.544 (rate 1.772) is pure gauge (doc 115)",
+      "P5": "U(2)-invariant vectors exist only in V_{k,k} (CP^2 = SU(3)/U(2) spherical representations), one each"
+    },
+    "selection_rule": "MAIN mode M1 = the lowest-rate genuine mode with lambda > 0 whose irrep has a U(2)-invariant vector and which is even under Gamma (R_c and tau_s, acting on the mode as A -> eps L(n) A rho(n)^-1 with the sign eps that makes the map fix phi_C). [A] equal brane charges justify Gamma-evenness, as doc 137b's w-evenness; the U(2)-only and U(2)+Z_3-only lists are reported too. If the genuine Gamma-even U(2)-invariant space at that rate has dimension > 1: test each vector of a fixed orthonormal basis and one fixed random unit combination (numpy seed 0). If no such mode exists below rate 4: outcome NO_ALLOWED_TIP_MODE_BELOW_4 and stage B is not run."
+  },
+  "stage_B_orders": {
+    "equation": "level n: find eta_n of rate n*lambda_1 (U(2)-invariant sections) with d eta_n = 0 and d(Theta'(eta_n) + S_n) = 0, S_n = t^n coefficient of Theta(phi_C + sum_{k<n} t^k eta_k). Solved sector by sector (irreps W reached by the source). Free kernel components: minimum-norm, as docs 137c-137e.",
+    "levels": "level 2 and level 3 are required; level 4 is attempted if level 3 completes; level 5+ only if practical on the shared box (modest load, under about 6 hours wall total). Higher levels are not claimed unless run.",
+    "log_rule": "if a sector has no homogeneous solution, try r^{n lambda_1}(A + log r B) as in doc 137e. If the log form solves it: SURVIVES_WITH_LOG_n, and the expansion stops at that level (the next level has log-carrying sources and needs a new pre-registration with a polyhomogeneous ansatz). If neither: OBSTRUCTED_n.",
+    "way_1": "sampled equivariant sections at >= 60 random SU(3) elements (seed 1), exact power series of Hitchin's map Theta = det(B)^{4/9} C(B^-1,B^-1,B^-1,phi) along the polynomial path (doc 137e series algorithm, exact up to round-off), least-squares projection onto Hom_T(W, Lambda^3 + Lambda^4) x W^{U(2)}; solvability by least squares and by the left null space (SVD)",
+    "way_2": "independent sample set (seed 2, different count); the t^n coefficient by a Cauchy contour integral of a separately coded Hitchin map (explicit metric g = B/det(B)^{1/9}, Hodge star with sqrt(det g), complex t on a circle, two point counts N and 2N must agree); solvability by a QR-with-pivoting range projection. Exact derivatives only, no finite differences. Way 2 reuses eta_1..eta_{n-1} from way 1 and the same cone operator matrices (disclosed; not fully independent).",
+    "level_2_extra_way": "at level 2 only, a third structural route: the exact Hessian (power series) contracted with eta_1 x eta_1 and decomposed into irreps of V x V by Casimir (doc 137c route, no sampling)."
+  },
+  "tolerances_and_pass_rules": {
+    "nearly_kahler": "|ReOmega|^2 = 4, d omega = 3 ReOmega (as defined), d ImOmega = -2 omega^2 or +2 omega^2 consistently with doc 137b convention, all to <= 1e-12",
+    "d_squared": "<= 1e-10 on every space",
+    "fit": "relative fit residual of each sampled source <= 1e-10 (completeness of the candidate irreps)",
+    "solvable": "a sector is homogeneous-solvable if both residuals (way 1 lstsq and left null) <= 1e-8; obstructed if both >= 1e-6; anything in between or ways disagreeing -> that sector UNDETERMINED",
+    "two_ways": "projected source coefficients way 1 vs way 2: max relative difference <= 1e-9; solvability verdicts identical in every sector",
+    "first_order": "eta_1 closed and d(Theta' eta_1) = 0 to <= 1e-10 relative"
+  },
+  "controls": {
+    "K1_random_sources": "random sources in each reached sector must fail (min residual >= 1e-4), so passing is not automatic",
+    "K2_gauge": "a pure-gauge U(2)-invariant first-order mode (lowest positive gauge rate in the same irrep as M1, else in (1,1) at rate 1.772) carried through the same levels: must be homogeneous-solvable in every sector (gauge modes integrate exactly)",
+    "K3_foscolo_positive_control": "the rate-0 nearly-Kahler mode in (1,1) along the U(2)-invariant direction GEN, at level 2 with the same code: must FAIL (no homogeneous rate-0 eta_2), with the failure in the (1,1) sector. Reason: Foscolo 1601.04400 Thm 5.10 and doc 116 show every infinitesimal NK deformation of F is obstructed at second order (Ob = kappa i (xi^2)_0, nonzero for xi = GEN). If K3 does not fail, the method is not trusted and the outcome is UNDETERMINED.",
+    "K4_scaling": "phi_C -> (1+t) phi_C ((0,0), rate 0) is exact; the method must find it solvable at every level run"
+  },
+  "outcomes": ["NO_ALLOWED_TIP_MODE_BELOW_4", "SURVIVES_ORDER_n (homogeneous through level n)", "SURVIVES_WITH_LOG_n", "OBSTRUCTED_n (obstructed at level n within this framework)", "UNDETERMINED (any required check or control fails)"],
+  "wording_rules": "Negatives mean only 'not found within the local formal-expansion framework at the flag-cone tip'; no door is closed. Not called significant unless it goes beyond the literature and survives the controls. The finite-circle (ALC) three-brane solve is not run here; if it needs paid compute it waits for Shawn's approval.",
+  "assumptions": ["[D] KL homogeneous deformation theory (Lemma 4.38, Prop 6.1)", "[D] torsion-free G2 <=> d phi = 0 = d Theta(phi)", "[A] local formal expansion at the tip only", "[A] U(2)-invariance (circle centraliser) and Gamma-evenness (equal charges)", "[A] minimum-norm choice of free kernel components", "[AN] sampled sections with least-squares projection, tolerance as above"],
+  "compute": "free, local, on the shared box with modest load (BLAS threads <= 2); long stages detached with nohup, checkpoint lines to /workspace/sam3-3cone-progress.txt"
+}
