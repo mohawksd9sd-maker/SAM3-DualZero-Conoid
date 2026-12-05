@@ -32,6 +32,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 120 | Analytic count for the moved-brane family asymptotic to the flag cone: constraints outnumber parameters by at least 9 (circle-symmetric count). This rests on an unproven mixed version of the Karigiannis–Lotay theory, so strictly it is inconclusive. | computed under stated assumptions |
 | 121 | The same count with a *finite* M-theory circle at infinity: the parameters exceed the constraints by +1, the brane displacement relative to the circle size. This rests on an unproven extension of the Foscolo–Haskins–Nordström theory. | computed under stated assumptions |
 | 122 | The next correction in the small-circle approximation: no obstruction. Hexagonal brane pairs bend (kink) at their meeting point, but in the triangle the bends cancel far away. The three cone-point obstructions are harmless, so the +1 survives (still conditional). | computed / argued under stated assumptions |
+| 123 | Does the three-zero picture force the triple point? It fits it exactly but forces nothing: the three-fold symmetry and the π/3 angles come from standard geometry, it sets no scale, and the 3 is a lattice choice. | computed; not significant |
 
 ## What was ruled out
 
@@ -98,5 +99,21 @@ Every doc lists its own assumptions and failures. Tests for docs 88–120 run wi
 **Verdict.** The +1 survives this order: **survives, still conditional**. Not significant, since no sign changed and nothing was constructed.
 
 **Next free target.** The local solution around one crossing point: two branes at finite coupling, whose far field must show exactly this kink. It is a 3-dimensional problem.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 123: does the three-zero picture force the shape? (December 2026)
+
+**What was asked.** Does Shawn's three-zero picture (+0, −0 and the central junction) *force* the structure of the brane meeting point, or only fit it?
+
+**What came out.**
+- **It fits exactly.** An explicit map sends the three branes to 0, 1 and ∞ on a Riemann sphere. The middle brane is the junction, and the brane mirror becomes exactly the swap x ↔ 1/x that exchanges +0 and −0.
+- **It forces nothing.** Three marked points on a circle carry no numbers: any three can be moved to 0, 1, ∞.
+  - (a) The three-fold symmetry: fits, not forced. The picture's own symmetry is only two-fold.
+  - (b) The 60° angles: fit, not forced. They come from supersymmetry, not from the zeros.
+  - (c) The circle size and the +1 ratio: fail. The picture has no scale, and the two extremes of the +1 modulus are different objects, so no "self-dual" midpoint exists.
+  - (d) The intersection numbers (3, 3, −3): fit, but only as one choice. (1, 1, −1) and (9, 9, −9) fit equally well, and the 3 comes from the hexagonal lattice.
+
+**Verdict.** The picture remains motivation. It is not significant as a derivation.
 
 *Still: not constructed, not disproven.*
