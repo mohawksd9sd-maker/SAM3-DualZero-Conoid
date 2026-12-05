@@ -1,0 +1,48 @@
+{
+  "doc": "137f",
+  "title": "Fifth-order (level 5) survival of the rate-1 squashing mode of the Atiyah-Witten cone with a log-carrying (polyhomogeneous) ansatz",
+  "originator": "Shawn Dykes",
+  "registration_note": "Registered and pushed before ANY doc-137f code, scratch included. Builds on doc 137e (commits 308f18e, ac41f47, 2ba245d, cd8ff3b), whose level-4 result was SURVIVES_WITH_LOG_4: eta4 = r^4 (A4 + log r B4) in the resonant (4,0) [doc-137b label] sector.",
+  "question": "Write L = log r. Continue phi = phi_C + sum_k t^k eta_k with eta_k = r^k sum_j L^j eta_{k,j}. Level 5: does eta5 = r^5 sum_{j=0}^{J} L^j eta_{5,j} exist with d eta5 = 0 and d(Theta'(eta5) + S5) = 0, where S5 = r^5 sum_j L^j S_{5,j} is the t^5 coefficient of Theta(phi_C + sum_{k<5} t^k eta_k) minus its linear part, for the smallest J allowed below?",
+  "ansatz": {
+    "log_calculus": "d(r^lam L^j a) = r^lam L^j d_lam a + j r^lam L^(j-1) (d/dlam d_lam) a (KL Lemma 4.38 cone operators d_cone and d_cone_dlam of docs 137c-137e). Theta is pointwise, so L enters the source only as a polynomial variable.",
+    "level_equation": "for each L-power j = J..0: M x_j + (j+1) M' x_{j+1} = r_j, with M = [D3; D4 Theta'] at rate N, M' = [D3'; D4' Theta'], r_j = [0; -D4 s_j - (j+1) D4' s_{j+1}], s_j the L^j source coefficient (zero above its degree d_S).",
+    "degrees_tested": "J = d_S first (no new log power), then J = d_S + 1 (one new log power, the generic effect of a resonance meeting the source, including a level-5 resonance meeting log-carrying sources). J = d_S + 2 is computed as a diagnostic only and cannot produce a pass.",
+    "source_L_degree": "d_S is measured, not assumed: the t^N coefficient is evaluated at several numeric L values and interpolated by a polynomial of degree d_S + 2; the top two coefficients must vanish to 1e-10 relative (consistency of the degree). Expected d_S = 1 at level 5 (from eta1 x eta_{4,1}).",
+    "level_4_redo": "eta4 is rebuilt with the same generic log solver (minimum-norm solution of the stacked system for (x_0, x_1)); doc 137e's saved eta4 file held the failing homogeneous least-squares solution in the (4,0) sector (not used for any doc-137e verdict) and is not reused.",
+    "free_coefficients": "minimum-norm solution of the stacked system at every level, as in docs 137c-137e; tested by the gauge-shift control"
+  },
+  "resonances_identified_in_advance": {
+    "rate_5_known": "doc 137b, mu = 72: (3,3) [genuine, U(2)-invariant, swap-ODD: not reachable by swap-even sources] and (4,1) [not U(2)-invariant]. No known swap-even U(2)-invariant rate-5 genuine mode among Casimir <= 80.",
+    "unscanned": "Irreps reached at level 5 with Casimir >= 84 (make index p + q <= 10, p even) are checked in step R0 (doc 137b analyse w1/w2 at rate 5 with the validated highest-weight Hom_H basis) before any level-5 solve, and recorded. Operationally, a sector is resonant at rate 5 if its rate-5 operator M has a nonzero left-null component reachable by sources (cokernel larger than at rate 5.01). The pass rule does not depend on which sectors resonate."
+  },
+  "method": {
+    "way_1": "doc 137e sampled-section method: exact float64 truncated power series of Hitchin's map along the polynomial path, at numeric L nodes {-1, 0, 1, 2} (sample set A), L-interpolation, Frobenius least-squares projection on Hom_H(W, Lambda^k) (x) W^{U(2)}, stacked log solve per sector; solvability by least-squares residual and left-null projection.",
+    "way_2": "independent recomputation: (a) t^5 coefficient by mpmath (dps >= 100) central finite differences in t of the separately coded Hitchin map, at DIFFERENT L nodes {-2, -0.5, 0.5, 1.5} and an independent sample set B, separately interpolated and projected; (b) solvability of the stacked log system re-tested by the residual after projection onto the range from an mpmath SVD (dps 30). Way 1 and way 2 must agree on every sector's solvable/unsolvable status and on the minimal J.",
+    "validation": "(i) the generic log solver must reproduce doc 137e level 4: same sectors, homogeneous residuals and the (4,0) log residual within the tolerance rule, and solvable with J = d_S + 1 = 1 only in (4,0); (ii) level 2 and 3 source norms vs doc 137d (exact derivatives) and vs doc 137c rerun with exact derivatives (val137c_exact.json); (iii) the level-4 log part B4 must lie in the kernel of the rate-4 operator (residual < 1e-10)."
+  },
+  "tolerance_rule": {
+    "principle": "a comparison threshold is never tighter than the documented error of the less accurate side",
+    "reference_comparisons": "threshold = max(1e-10, 10 x the reference's documented numerical error). References built with exact derivatives (docs 137d, 137e, val137c_exact) count as error 1e-13; any finite-difference reference uses its recorded FD-vs-exact error (e.g. doc 137c Hessian ~2e-9 -> threshold 2e-8).",
+    "finite_difference_error": "way-2 FD error is estimated per sample by repeating the stencil with step 2h; eps_FD = max relative difference. Way-1 vs way-2 source agreement threshold = max(1e-8, 100 x eps_FD). If eps_FD > 1e-9 the FD step/precision is changed and documented before any comparison counts.",
+    "solvability": "solvable: both residuals < 1e-8 relative; unsolvable: either > 1e-6; in between: grey (UNDETERMINED for that sector). Same thresholds for both ways.",
+    "fit": "Frobenius fit residual < 1e-10; L-degree consistency < 1e-10."
+  },
+  "controls": [
+    "gauge controls: the pure-gauge first-order modes at rates 0.6235 and 1.6235 carried through levels 2-5 must be solvable in every sector with J = d_S",
+    "random-source must-fail: a random L^0 source in every reached level-5 sector must fail with J = 0 (residual > 1e-6)",
+    "log teeth: in the doc-137e (4,0) level-4 sector, J = 0 must fail and J = 1 must pass (reproduced); and a synthetic random L^1 source injected into a non-resonant level-5 sector must be solvable with J = 1 and fail with J = 0",
+    "gauge shift: redo level 5 with eta4 shifted by a random element of the kernel of its stacked level-4 system; the outcome must not change",
+    "degree consistency: the measured d_S must agree between way 1 and way 2"
+  ],
+  "outcomes": {
+    "SURVIVES_ORDER_5": "solvable in every reached sector with J = d_S (no new log power)",
+    "SURVIVES_ORDER_5_WITH_NEW_LOG": "solvable in every sector with J <= d_S + 1, and at least one sector needs d_S + 1",
+    "OBSTRUCTION_FOUND_AT_ORDER_5": "some sector not solvable with J <= d_S + 1; worded 'continuation not found within the tested log-polynomial framework', never 'ruled out'",
+    "UNDETERMINED": "validation or a control fails, the ways disagree, d_S inconsistent, or a sector is grey"
+  },
+  "prediction": "none registered",
+  "wording_rule": "Negatives only as 'not found within the tested framework'.",
+  "assumptions": ["[D] docs 137b-137e machinery, mode list, eta1-eta3 and the level-4 log structure", "[D] torsion-free G2 as d phi = 0 = d Theta(phi), Theta extended holomorphically to complex sections", "[A] local formal polyhomogeneous expansion at the tip; only the rate-1 mode switched on; minimum-norm free coefficients", "[A] U(2)-invariant sections", "[AN] sampled sections with least-squares projection; completeness by fit residual"],
+  "compute": "free, local, in short checkpointed stages logged to /workspace/sam3-137f-progress.txt; if paid compute were needed, estimate and stop"
+}
