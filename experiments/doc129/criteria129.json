@@ -1,0 +1,23 @@
+{
+ "doc": 129,
+ "title": "DGKT type IIA fluxes on the hexagonal Z3 orientifold with our brane's position modulus",
+ "originator": "Shawn Dykes",
+ "pre_registered": "before any doc 129 code",
+ "setting": "DeWolfe-Giryavets-Kachru-Taylor (hep-th/0505160, verified) T6/Z3^2 orientifold, sigma: z -> -zbar, hexagonal tori; F0 = m0, H3 = -p beta0, F4 = e_a; one 3-cycle class pair (alpha0, beta0); our triple = the T-orbit (120,120,120) of a D6 in the O6 class alpha0.",
+ "tests": {
+  "C1_freed_witten": "integral of H over our brane's 3-cycle must vanish. Way 1: parity (H odd, brane cycle sigma-even). Way 2: explicit pull-back of beta0 ~ Re(dz1 dz2 dz3) to the displaced brane. PASS if both give 0.",
+  "C2_tadpole_and_brane_count": "Modified tadpole N_mob + (-f0 h3) = 2 (DGKT units: O6 = 2 mobile D6). Way 1: SUSY sign from D_N W = 0 (p m0 < 0 required) gives N_mob = 2 + f0 h3 <= 1. Way 2: 10D smeared potential with net source charge; m0 p > 0 (N_mob >= 3) has all terms positive (no vacuum), m0 p = 0 (N_mob = 2) leaves moduli unfixed. Also homology: SLag needs integral of Im Omega = 0, so the brane class is exactly alpha0. Record allowed N_mob.",
+  "C3_classical_open_superpotential": "Delta W_D6 = integral over Sigma4 of J_c^2 (Marchesano-Regalado-Zoccarato 1410.0209, verified) for parallel displacement. Way 1: pull-back on the sweep chain. Way 2: m_j^a = integral over Pi of omega_a wedge zeta_j. PASS (= no classical W for the position) if both vanish.",
+  "C4_triangle_disk": "The holomorphic triangle bounded by A, T A, T^2 A has three corners at brane intersections, so it couples intersection matter (Yukawa, Cremades-Ibanez-Marchesano hep-th/0302105), not a W for the position alone. Two ways: corner count; boundary is not a closed loop on one covering brane.",
+  "C5_sugra_vacuum_with_position": "Full 4D N=1: K = -sum log v_a - 4 log(n - k u^2/v1), W = e0 + e_a t_a - m0 kappa t1 t2 t3 - 2 p N, Phi = w + i u (u ~ v1 y). Way 1 analytic: W != 0 in DGKT AdS, so D_Phi W = K_Phi W = 0 forces u = 0 (brane on the O6, triangle size a = 0); W = (2i/15) m0 kappa_abc v^3; v^2 = 5|e|/(3 kappa |m0|); position mass m^2 L^2 = -2 and Wilson line 0 (from fermion mass m L = 1). Way 2 numeric: least-squares solve of all F-terms from offset starts, Hessian masses. Then evaluate the cross-ratio / triangle size at the vacuum and compare with 1/2, -1, 2, e^{i pi/3}, and with the doc 123 three-zero map.",
+  "C6_non_susy_branches": "Flip flux signs (DGKT non-SUSY branches). Numerically locate critical points of the full V including u from offset starts; record where u ends and stability."
+ },
+ "outcomes": {
+  "SPECIAL_VALUE": "a stable vacuum puts the cross-ratio on 1/2, -1, 2 or e^{i pi/3}",
+  "ENDPOINT_ONLY": "the position is fixed, but only at the symmetric endpoint a = 0 (degenerate cross-ratio)",
+  "FLAT": "the position stays a flat direction",
+  "NOT_FOUND": "no stable vacuum found"
+ },
+ "prediction": "ENDPOINT_ONLY: tadpole + SUSY allow at most one mobile brane (ours; the doc 127/128 hidden brane is excluded); no classical W for the position; SUSY AdS pins u = 0 via K_Phi W = 0 (a = 0, fixed point of the doc 123 mirror); m^2 L^2 = -2 (BF-stable); Wilson line massless at this order; no special interior cross-ratio.",
+ "wording_rule": "negatives are 'not found by method X'; assumptions labelled [P]/[D]/[R]/[A]/[AN]/[I]/[U]/[E]; 'significant' only if genuinely so"
+}
