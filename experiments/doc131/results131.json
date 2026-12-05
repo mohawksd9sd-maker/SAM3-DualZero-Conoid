@@ -1,0 +1,158 @@
+{
+ "J1": {
+  "group_order": 6,
+  "max_phi_change": 4.996003610813204e-16,
+  "stack_phases_deg": [
+   0.0,
+   180.0,
+   -0.0
+  ],
+  "lattice_preserved": true,
+  "contains_Z3": true,
+  "untwisted_b1": 0,
+  "iota0_fixed_T3": 2,
+  "Z3_fixed_points_per_torus": 3,
+  "Z3_points_on_iota0_line_per_torus": [
+   3,
+   1,
+   1
+  ],
+  "S3_points_in_T7": 6,
+  "stack_planes_special_Lagrangian": true,
+  "pass_": true
+ },
+ "J2": {
+  "untwisted_b3_rank": 7,
+  "untwisted_b3_character": 7.0,
+  "vol_standard": 1.0,
+  "metric_standard_is_identity": true,
+  "diagonal_slice_vol_vs_formula": [
+   [
+    0.6781142972494463,
+    0.6781142972494466
+   ],
+   [
+    0.5594958788823137,
+    0.5594958788823137
+   ],
+   [
+    1.8289741377138313,
+    1.8289741377138307
+   ],
+   [
+    1.948481020517734,
+    1.9484810205177332
+   ]
+  ],
+  "homogeneity": 2.333333333333334,
+  "generic_invariant_form_definite": true,
+  "pass_": true
+ },
+ "J3": {
+  "iota0_fixed_T3": 2,
+  "mobile_D6_per_O6_doc128": 2,
+  "enhanced_M": [
+   "SU(2)xSU(2)",
+   6
+  ],
+  "enhanced_IIA": [
+   "SO(4)",
+   6
+  ],
+  "twisted_3forms_per_locus": 3,
+  "b1_T3": 3,
+  "pass_": true
+ },
+ "J4": {
+  "n_solutions": 10,
+  "max_abs_Phi": 1.8736806333357304e-07,
+  "max_abs_Q": 2.3031997949383983e-06,
+  "instanton_action_at_a0": 0.0,
+  "beta": {
+   "SU(2), 3 adjoints (orbifold point)": 0,
+   "SU(2), 2 adjoints (one massive from triangle flux)": 2
+  },
+  "pass_": true
+ },
+ "J5": {
+  "real_c": {
+   "susy_solutions": [],
+   "half_period_critical_points": []
+  },
+  "complex_c": {
+   "susy_solutions": [
+    {
+     "y_over_L": 0.8906993245939154,
+     "V": -0.02475000000000002
+    },
+    {
+     "y_over_L": 1.0145535086154787,
+     "V": -0.024750000000000008
+    },
+    {
+     "y_over_L": 0.7662470360208369,
+     "V": -0.02475000000000001
+    },
+    {
+     "y_over_L": 1.0185386256756457,
+     "V": -0.024749999999999998
+    },
+    {
+     "y_over_L": 0.25552959258068125,
+     "V": -0.024749999999999998
+    },
+    {
+     "y_over_L": 0.5653781197061819,
+     "V": -0.024750000000000008
+    }
+   ],
+   "half_period_critical_points": [
+    {
+     "V": -0.02519036432744952,
+     "s": [
+      3.7711593841904256,
+      1.5314352840833838,
+      1.1485764625596027,
+      1.4373989364382298
+     ],
+     "susy": false
+    },
+    {
+     "V": -0.025190364327449522,
+     "s": [
+      3.7711593854792484,
+      1.5314352824666484,
+      1.148576462395073,
+      1.4373989363112776
+     ],
+     "susy": false
+    },
+    {
+     "V": 2.64000023955828e-06,
+     "s": [
+      20.526176705934674,
+      8.334611250759801,
+      6.248449705532933,
+      4.545473431376456
+     ],
+     "susy": false
+    }
+   ],
+   "susy_family": {
+    "y_over_L_range": [
+     0.25552959258068125,
+     1.0185386256756457
+    ],
+    "V_spread": 2.0816681711721685e-17,
+    "flat_in_position": true
+   },
+   "W_invariant_under_position_shift": true
+  },
+  "pass_": true
+ },
+ "verdict": {
+  "outcome": "A0_SURVIVES",
+  "all_checks_pass": true,
+  "significant": false
+ }
+}

@@ -1,0 +1,7 @@
+doc 131 results (originator: Shawn Dykes)
+J1 |Gamma| = 6, phi change 5.0e-16, stack phases [0.0, 180.0, -0.0], lattice True, Z3 in group True, b1 = 0, iota0 fixed T3s 2, Z3 points/torus 3 on iota0 line per torus [3, 1, 1] -> S3 points in T7 6: True
+J2 untwisted b3 rank 7 / character 7.000000; Hitchin vol(standard) 1.000000000000 (metric = identity True); diagonal slice vol vs (P0^4 P1P2P3)^(1/3): [(0.678114297249, np.float64(0.678114297249)), (0.559495878882, np.float64(0.559495878882)), (1.828974137714, np.float64(1.828974137714)), (1.948481020518, np.float64(1.948481020518))]; homogeneity 2.333333333333; generic invariant form definite True: True
+J3 iota0 fixed T3s 2 = mobile D6 per O6 2; SU(2)^2 (dim 6) = SO(4) (dim 6); 3 twisted 3-forms = b1(T3) = 3: True
+J4 instantons: 10 solutions, max|Phi| 1.8736806333357304e-07, max|Q| 2.3031997949383983e-06; beta {'SU(2), 3 adjoints (orbifold point)': 0, 'SU(2), 2 adjoints (one massive from triangle flux)': 2}: True
+J5 half-period (tuned N_D = -k N0): real c SUSY 0, crit 0; complex-c control: 6 SUSY solutions forming a family {'y_over_L_range': [0.25552959258068125, 1.0185386256756457], 'V_spread': 2.0816681711721685e-17, 'flat_in_position': True}, W shift-invariant True, half-period critical points 3: True
+outcome A0_SURVIVES; all checks pass True
