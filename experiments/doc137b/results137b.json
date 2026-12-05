@@ -1,0 +1,1452 @@
+{
+ "originator": "Shawn Dykes",
+ "B1": {
+  "casimir_check": true,
+  "nearly_kahler": {
+   "ReOmega_sq": 3.9999999999999964,
+   "omega_sq": 2.9999999999999982,
+   "dImOmega_minus_2omega2": 1.9984014443252818e-15
+  },
+  "pass_": true
+ },
+ "B2": {
+  "d_squared_max": 6.063078276197591e-14,
+  "weitzenbock_formula_err": 2.318213734067276e-14,
+  "KL_nonpositive_rates_all_gauge": true,
+  "rate0_solutions": {
+   "(0, 0)": 1
+  },
+  "pass_": true
+ },
+ "B3": {
+  "bound_t": 3.9999999999999996,
+  "bound_P0_min": -1.7095252855014428e-15,
+  "casimir_threshold_for_mu30": 61.3238075793812,
+  "irreps_needed": [
+   "(0, 0)",
+   "(1, 0)",
+   "(1, 1)",
+   "(2, 0)",
+   "(2, 1)",
+   "(2, 2)",
+   "(3, 0)",
+   "(3, 1)",
+   "(3, 2)",
+   "(3, 3)",
+   "(4, 0)",
+   "(4, 1)"
+  ],
+  "all_needed_scanned": true,
+  "rate2_nonzero": {
+   "(2, 1)": {
+    "mu": 30.0,
+    "S_eig": 1,
+    "S_sys": 1,
+    "gauge_w1": 1,
+    "gauge_w2": 1,
+    "genuine_w1": 0,
+    "genuine_w2": 0
+   },
+   "(2, 2)": {
+    "mu": 30.0,
+    "S_eig": 1,
+    "S_sys": 1,
+    "gauge_w1": 1,
+    "gauge_w2": 1,
+    "genuine_w1": 0,
+    "genuine_w2": 0
+   },
+   "(3, 0)": {
+    "mu": 30.0,
+    "S_eig": 1,
+    "S_sys": 1,
+    "gauge_w1": 1,
+    "gauge_w2": 1,
+    "genuine_w1": 0,
+    "genuine_w2": 0
+   }
+  },
+  "two_ways_agree": true,
+  "genuine_rate2_total": 0,
+  "pass_": true
+ },
+ "B4": {
+  "next_unscanned_casimir": 84,
+  "complete_below_rate": 3.398506681909737,
+  "U2_and_w_even_modes": [
+   {
+    "irrep": "(2, 0)",
+    "rate": 1.0,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 1
+   },
+   {
+    "irrep": "(2, 2)",
+    "rate": 2.178908,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 1
+   },
+   {
+    "irrep": "(2, 0)",
+    "rate": 2.623475,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 1
+   },
+   {
+    "irrep": "(2, 2)",
+    "rate": 3.0,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 1
+   }
+  ],
+  "U2_only_modes": [
+   {
+    "irrep": "(1, 1)",
+    "rate": 1.0,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 0
+   },
+   {
+    "irrep": "(2, 0)",
+    "rate": 1.0,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 1
+   },
+   {
+    "irrep": "(1, 1)",
+    "rate": 1.772002,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 0
+   },
+   {
+    "irrep": "(2, 2)",
+    "rate": 2.178908,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 1
+   },
+   {
+    "irrep": "(2, 0)",
+    "rate": 2.623475,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 1
+   },
+   {
+    "irrep": "(3, 1)",
+    "rate": 2.844289,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 0
+   },
+   {
+    "irrep": "(2, 2)",
+    "rate": 3.0,
+    "genuine": 1,
+    "u2": 1,
+    "u2_w_even": 1
+   }
+  ],
+  "lowest_allowed": {
+   "irrep": "(2, 0)",
+   "rate": 1.0,
+   "genuine": 1,
+   "u2": 1,
+   "u2_w_even": 1
+  },
+  "two_ways_agree_below": true,
+  "pass_": true
+ },
+ "B5": {
+  "boundary_condition": "phi = phi_C + sum_j a_j eps^(-lambda_j) r^lambda_j eta_j + L_X phi_C + O(r^lambda_next): free tip coefficients a_j for the allowed rates [1.0, 2.1789, 2.6235, 3.0] (complete below 3.399); rate-2 terms are pure gauge and are fixed by the DeTurck/harmonic gauge",
+  "weighted_space": "CS weight nu in (0, 1.0) excludes all tip modes; nu just above 1.0 frees exactly one coefficient",
+  "pass_": true
+ },
+ "outcome": "NO_GENUINE_RATE2",
+ "table": {
+  "(0, 0)": {
+   "dim": 1,
+   "casimir": 0.0,
+   "u2_inv": 1,
+   "u2_w_even": 1,
+   "homH_dims": [
+    1,
+    0,
+    2,
+    2,
+    2
+   ],
+   "d2": 5.906007056137132e-16,
+   "lap0": [
+    0.0
+   ],
+   "mu": [
+    2.220446049250313e-16,
+    11.99999999999998
+   ],
+   "rates": {
+    "-0.0": {
+     "mu": 12.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    }
+   }
+  },
+  "(1, 0)": {
+   "dim": 5,
+   "casimir": 8.0,
+   "u2_inv": 0,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    2,
+    4,
+    6,
+    4
+   ],
+   "d2": 6.347796649268558e-15,
+   "lap0": [
+    8.0
+   ],
+   "mu": [
+    7.450165564729247,
+    13.999999999999991,
+    22.54983443527074
+   ],
+   "rates": {
+    "-0.725083": {
+     "mu": 7.450166,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "0.274917": {
+     "mu": 14.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "1.274917": {
+     "mu": 22.549834,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    }
+   }
+  },
+  "(1, 1)": {
+   "dim": 10,
+   "casimir": 12.0,
+   "u2_inv": 1,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    4,
+    7,
+    8,
+    7
+   ],
+   "d2": 8.579661020019128e-15,
+   "lap0": [
+    12.0
+   ],
+   "mu": [
+    10.455996254682468,
+    18.000000000000014,
+    19.99999999999998,
+    27.544003745317518
+   ],
+   "rates": {
+    "-0.227998": {
+     "mu": 10.455996,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "0.772002": {
+     "mu": 18.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "1.0": {
+     "mu": 20.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "1.772002": {
+     "mu": 27.544004,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    }
+   }
+  },
+  "(2, 0)": {
+   "dim": 14,
+   "casimir": 20.0,
+   "u2_inv": 1,
+   "u2_w_even": 1,
+   "homH_dims": [
+    1,
+    2,
+    5,
+    8,
+    5
+   ],
+   "d2": 1.1757885593931518e-14,
+   "lap0": [
+    20.0
+   ],
+   "mu": [
+    16.753049234040407,
+    20.000000000000004,
+    25.999999999999986,
+    37.2469507659596
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "0.623475": {
+     "mu": 16.753049,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "1.0": {
+     "mu": 20.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "1.623475": {
+     "mu": 26.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.623475": {
+     "mu": 37.246951,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(2, 1)": {
+   "dim": 35,
+   "casimir": 24.0,
+   "u2_inv": 0,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    6,
+    12,
+    14,
+    12
+   ],
+   "d2": 1.110723379598063e-14,
+   "lap0": [
+    24.0
+   ],
+   "mu": [
+    20.00000000000001,
+    22.708497377870835,
+    22.70849737787084,
+    30.000000000000025,
+    33.29150262212918,
+    33.291502622129194,
+    41.99999999999999
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "1.0": {
+     "mu": 20.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "1.291503": {
+     "mu": 22.708497,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 2,
+     "gauge_w2": 2,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.291503": {
+     "mu": 33.291503,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 2,
+     "genuine_w2": 2
+    },
+    "3.0": {
+     "mu": 42.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(2, 2)": {
+   "dim": 35,
+   "casimir": 32.0,
+   "u2_inv": 1,
+   "u2_w_even": 1,
+   "homH_dims": [
+    1,
+    4,
+    9,
+    12,
+    9
+   ],
+   "d2": 2.5731319797346395e-14,
+   "lap0": [
+    32.0
+   ],
+   "mu": [
+    26.630683123147005,
+    30.00000000000003,
+    32.00000000000002,
+    38.00000000000001,
+    41.99999999999997,
+    51.369316876853
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "1.684658": {
+     "mu": 26.630683,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.178908": {
+     "mu": 32.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "2.684658": {
+     "mu": 38.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "3.0": {
+     "mu": 42.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "3.684658": {
+     "mu": 51.369317,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(3, 0)": {
+   "dim": 30,
+   "casimir": 36.0,
+   "u2_inv": 0,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    2,
+    5,
+    8,
+    5
+   ],
+   "d2": 2.956446994256587e-14,
+   "lap0": [
+    36.0
+   ],
+   "mu": [
+    29.999999999999964,
+    36.0,
+    41.99999999999993,
+    55.999999999999964
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.520797": {
+     "mu": 36.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "3.0": {
+     "mu": 42.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.0": {
+     "mu": 56.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(3, 1)": {
+   "dim": 81,
+   "casimir": 40.0,
+   "u2_inv": 1,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    6,
+    13,
+    16,
+    13
+   ],
+   "d2": 1.4501059790511035e-14,
+   "lap0": [
+    40.0
+   ],
+   "mu": [
+    33.398529491264526,
+    37.36675041928916,
+    37.36675041928919,
+    40.000000000000036,
+    45.99999999999998,
+    50.633249580710746,
+    50.63324958071079,
+    60.60147050873538
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.300735": {
+     "mu": 33.398529,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.63325": {
+     "mu": 37.36675,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 2,
+     "gauge_w2": 2,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.844289": {
+     "mu": 40.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "3.300735": {
+     "mu": 46.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "3.63325": {
+     "mu": 50.63325,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 2,
+     "genuine_w2": 2
+    },
+    "4.300735": {
+     "mu": 60.601471,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(3, 2)": {
+   "dim": 105,
+   "casimir": 48.0,
+   "u2_inv": 0,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    6,
+    14,
+    18,
+    14
+   ],
+   "d2": 4.1321779116476584e-14,
+   "lap0": [
+    48.0
+   ],
+   "mu": [
+    40.26908013734378,
+    44.78889744907201,
+    44.78889744907204,
+    48.00000000000001,
+    48.000000000000014,
+    54.00000000000007,
+    59.21110255092797,
+    59.211102550928004,
+    69.7309198626562
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.86546": {
+     "mu": 40.26908,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "3.211103": {
+     "mu": 44.788897,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 2,
+     "gauge_w2": 2,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "3.446222": {
+     "mu": 48.0,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 2,
+     "genuine_w2": 2
+    },
+    "3.86546": {
+     "mu": 54.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.211103": {
+     "mu": 59.211103,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 2,
+     "genuine_w2": 2
+    },
+    "4.86546": {
+     "mu": 69.73092,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(4, 0)": {
+   "dim": 55,
+   "casimir": 56.0,
+   "u2_inv": 1,
+   "u2_w_even": 1,
+   "homH_dims": [
+    1,
+    2,
+    5,
+    8,
+    5
+   ],
+   "d2": 6.063078276197591e-14,
+   "lap0": [
+    56.0
+   ],
+   "mu": [
+    47.22026616194053,
+    55.99999999999999,
+    62.00000000000002,
+    78.77973383805957
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "3.389867": {
+     "mu": 47.220266,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.0": {
+     "mu": 56.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "4.389867": {
+     "mu": 62.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "5.389867": {
+     "mu": 78.779734,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(3, 3)": {
+   "dim": 84,
+   "casimir": 60.0,
+   "u2_inv": 1,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    4,
+    9,
+    12,
+    9
+   ],
+   "d2": 3.391472399443657e-14,
+   "lap0": [
+    60.0
+   ],
+   "mu": [
+    50.7211794039003,
+    55.99999999999994,
+    59.99999999999997,
+    65.99999999999994,
+    71.99999999999991,
+    83.27882059609968
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "3.63941": {
+     "mu": 50.721179,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.0": {
+     "mu": 56.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.262087": {
+     "mu": 60.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "4.63941": {
+     "mu": 66.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "5.0": {
+     "mu": 72.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "5.63941": {
+     "mu": 83.278821,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(4, 1)": {
+   "dim": 154,
+   "casimir": 60.0,
+   "u2_inv": 0,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    6,
+    13,
+    16,
+    13
+   ],
+   "d2": 3.087697698554976e-14,
+   "lap0": [
+    60.0
+   ],
+   "mu": [
+    50.72117940390033,
+    56.0,
+    56.00000000000006,
+    59.999999999999986,
+    66.00000000000001,
+    72.00000000000001,
+    72.00000000000007,
+    83.27882059609972
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "3.63941": {
+     "mu": 50.721179,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.0": {
+     "mu": 56.0,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 2,
+     "gauge_w2": 2,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.262087": {
+     "mu": 60.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "4.63941": {
+     "mu": 66.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "5.0": {
+     "mu": 72.0,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 2,
+     "genuine_w2": 2
+    },
+    "5.63941": {
+     "mu": 83.278821,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(4, 2)": {
+   "dim": 220,
+   "casimir": 68.0,
+   "u2_inv": 1,
+   "u2_w_even": 1,
+   "homH_dims": [
+    1,
+    6,
+    15,
+    20,
+    15
+   ],
+   "d2": 3.364836718502782e-14,
+   "lap0": [
+    68.0
+   ],
+   "mu": [
+    57.76631206038595,
+    63.51471862576145,
+    63.514718625761496,
+    67.99999999999996,
+    68.00000000000001,
+    68.00000000000013,
+    73.99999999999997,
+    80.48528137423853,
+    80.4852813742387,
+    92.23368793961417
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.116844": {
+     "mu": 57.766312,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.485281": {
+     "mu": 63.514719,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 2,
+     "gauge_w2": 2,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.761356": {
+     "mu": 68.0,
+     "S_eig": 3,
+     "S_sys": 3,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 3,
+     "genuine_w2": 3
+    },
+    "5.116844": {
+     "mu": 74.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "5.485281": {
+     "mu": 80.485281,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 2,
+     "genuine_w2": 2
+    },
+    "6.116844": {
+     "mu": 92.233688,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(5, 0)": {
+   "dim": 91,
+   "casimir": 80.0,
+   "u2_inv": 0,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    2,
+    5,
+    8,
+    5
+   ],
+   "d2": 5.1880568699794465e-14,
+   "lap0": [
+    80.0
+   ],
+   "mu": [
+    68.42582437899314,
+    79.99999999999997,
+    85.9999999999999,
+    105.57417562100652
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.787088": {
+     "mu": 68.425824,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "5.458236": {
+     "mu": 80.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    },
+    "5.787088": {
+     "mu": 86.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "6.787088": {
+     "mu": 105.574176,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  },
+  "(4, 3)": {
+   "dim": 231,
+   "casimir": 80.0,
+   "u2_inv": 0,
+   "u2_w_even": 0,
+   "homH_dims": [
+    1,
+    6,
+    14,
+    18,
+    14
+   ],
+   "d2": 3.379749385324339e-14,
+   "lap0": [
+    80.0
+   ],
+   "mu": [
+    68.4258243789933,
+    74.83484861008832,
+    74.83484861008836,
+    80.0,
+    80.00000000000004,
+    86.0,
+    93.16515138991167,
+    93.16515138991173,
+    105.57417562100679
+   ],
+   "rates": {
+    "0.0": {
+     "mu": 12.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "2.0": {
+     "mu": 30.0,
+     "S_eig": 0,
+     "S_sys": 0,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "4.787088": {
+     "mu": 68.425824,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "5.165151": {
+     "mu": 74.834849,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 2,
+     "gauge_w2": 2,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "5.458236": {
+     "mu": 80.0,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 2,
+     "genuine_w2": 2
+    },
+    "5.787088": {
+     "mu": 86.0,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 1,
+     "gauge_w2": 1,
+     "genuine_w1": 0,
+     "genuine_w2": 0
+    },
+    "6.165151": {
+     "mu": 93.165151,
+     "S_eig": 2,
+     "S_sys": 2,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 2,
+     "genuine_w2": 2
+    },
+    "6.787088": {
+     "mu": 105.574176,
+     "S_eig": 1,
+     "S_sys": 1,
+     "gauge_w1": 0,
+     "gauge_w2": 0,
+     "genuine_w1": 1,
+     "genuine_w2": 1
+    }
+   }
+  }
+ },
+ "secs": 336.1
+}
