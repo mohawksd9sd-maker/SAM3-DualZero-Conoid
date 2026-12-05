@@ -59,6 +59,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 144 | The doc 125 fourth point re-opened by symmetric criticality: which positions of our brane on its circle are critical for every potential the model's symmetries allow? The full affine normaliser of the DGKT orientifold (order-54 group from DGKT's generators; 1,458 normalising maps, index 27, two ways) acts on the knob only as t → ±t, so there are no fractional-shift points (no e^{iπ/3} or e^{2πi/3}). The half-period (x = −1) is not symmetric for untuned flux: going once around the circle changes W by −2pk(2ΦL + t₁L²), nonzero because the tadpole forces p ≠ 0 (sympy, plus a positivity argument that no periodic Kähler potential exists); the doc 131 tuning is reproduced as the only exception. The two off-mirror doc 138b vacua drift (Δκ up to 1.4e-3 and 4.7e-3 for 1% changes; linear response agrees). Not significant. | NOT_FOUND_WITHIN_FRAMEWORK (F144); x = +1 is the only symmetry-pinned point; doc 125 stays parked |
 | 140 | Door four: Shawn's light-first (twistor) picture and an infinitesimal (hyperreal) reading, tested on the new cone results. Exact: the twistor norm Σ = −i·GEN (the Atiyah–Witten circle) puts the two brane links at Σ = ±1, antipodal on the light-ray spheres over one great S², with the junction Σ = 0 as each sphere's equator; spheres over the s = 0 circle lie entirely in the junction (two ways, ≤ 2e-14). But the rate-1 mode is only 2/7 a fiber-vs-base squash (rest: tilt 10/21, base reshaping 5/21; the rate-4 mode squashes more, 0.336), and its +2/−3/zero-at-s² = 3/5 profile is forced by the circle symmetry. Σ cannot fix the size of t (zooming), does not fix its sign (the sign is meaningful), and gives no fourth-point match. The hyperreal reading reproduces the forced log coefficient exactly (three ways, ≤ 1.3e-15) but, by transfer, predicts nothing new. | light-first: not found within framework (a, b); hyperreal: clean restatement (c); door four parked; doc 125 stays parked |
 | 145 | The three-brane analogue (doc 136 door 2): the Atiyah–Witten flag cone C(SU(3)/T²), three branes. Full mode list for rates in (−3, 4] (complete below 4.33). The one tip mode that keeps the circle's U(2) and all three-brane permutations is at rate (−7+√129)/2 ≈ 2.179 in (2,2); it survives orders 2, 3 and 4 with pure powers (no logs), two ways, plus a third route at order 2. The same code reproduces Foscolo's known obstruction (control). Also records that doc 115's "1.772 is gauge" mixed a function rate with a form rate (the gauge modes are at 0.772). Finite-circle version not run (paid; needs Shawn's approval). | computed two ways; not significant on its own |
+| 137f | Fifth-order (level 5) check of the rate-1 squashing mode with a log-carrying (polyhomogeneous) ansatz, pre-registered (cad8660) before any code. The level-5 source carries one power of log r (d_S = 1, measured two ways). All 12 reached sectors are solvable with J = d_S = 1, so no additional log power is needed (residuals ≤ 4.3e-12; mpmath way 2 agrees on every sector's minimal J, coefficient difference ≤ 4.4e-12). The only genuine rate-5 mode among the 21 reached irreps is the swap-odd U(2)-invariant one, which swap-even sources cannot reach. Controls pass: gauge modes (levels 2–5), random sources, log teeth (real level-4 resonance and a synthetic L¹ source), gauge shift. Outcome **SURVIVES_ORDER_5**: an obstruction was not found within the tested log-polynomial framework. Not significant on its own. | not constructed, not disproven |
 
 ## What was ruled out
 
@@ -752,5 +753,33 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 3. A proof that the trivial-sector source is exactly closed (removes one disclosure).
 4. Everything listed after doc 140 stays open (door one E1 and its paid global solve, door two of doc 138b, door four). Doc 139 is still reserved; doc 137f (level 5 of the two-brane mode) is separate.
 5. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 137f: the rate-1 squashing mode at fifth order, with logs (December 2026)
+
+**What was asked.** Doc 137e found that fourth order needs an r⁴ log r term. So the fifth-order source carries log r, and the test needs a log-carrying ansatz (powers of r times powers of log r). Does the expansion still continue at fifth order, including where a rate-5 resonance could meet those log terms? The ansatz, the pass/fail/undetermined rules, the two-way check, the controls and a finite-difference-aware tolerance rule were all registered before any code (commit cad8660).
+
+**What came out.**
+- **It continues, with no extra log power.**
+  - The level-5 source carries log r to the first power (measured two ways).
+  - All 12 sectors it reaches are solvable using at most that first power. Residuals are ≤ 4.3e-12.
+  - The log term from fourth order carries through; nothing new is forced at fifth order.
+- **No new resonance.** Among the 21 symmetry types reached, the only genuine rate-5 mode is the one doc 137b already listed (U(2)-invariant, swap-odd). Swap-even sources cannot reach it.
+- **Checked two ways.** The source was recomputed with separate code in high-precision arithmetic (mpmath), with finite differences in t, at different log values and on a fresh sample set. It agrees to 4.4e-12, and the solvability test agrees in every sector. The new log solver reproduces docs 137c, 137d and 137e (to ≤ 1e-13 against exact-derivative references) before it is trusted.
+- **Controls.** Pure-gauge modes pass through level 5, and random sources fail (residual ≥ 0.35). A log term is required where it must be: it fails without it and passes with it, both in the real level-4 resonant sector and in a synthetic test. A random shift of the fourth-order term leaves the result unchanged.
+- **Disclosed.**
+  - A phase bug in how the first-order mode was recomputed in each stage was found and fixed before any recorded result; the earlier outputs were discarded.
+  - One `FAIL` line in the log comes from a redundant duplicate of a control solve that was killed. Its output had already been saved by the parallel run.
+  - The synthetic log test ran in one sector.
+  - The finite-difference error estimate came out at exactly 0 in float64.
+- **Limits.** Fifth order only, only the rate-1 mode switched on, a local formal expansion at the tip, U(2)-invariant sections, and minimum-norm choices for free coefficients.
+
+**Verdict.** SURVIVES_ORDER_5: within the local formal-expansion framework, an obstruction was not found within the tested log-polynomial framework. Not significant on its own.
+
+**Open doors after doc 137f:**
+1. Door one (E1): level 6 and beyond (each level needs its own log-power check), several tip modes together, and the global ALC solve (paid, $20–150 per attempt, not run).
+2. Everything listed after docs 140, 144 and 145 stays open; doc 139 stays reserved.
+3. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
