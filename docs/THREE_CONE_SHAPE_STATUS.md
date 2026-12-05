@@ -492,3 +492,28 @@ At Shawn's request: doc 125 did **not** rule out a fourth special point. It foun
 4. **Richer three-zero structure:** a metric or the doc 96 twistor norm on +0, −0, 0∼∞ (doc 140), with an optional hyperreal reading kept separate.
 5. The three-brane analogue (cone on SU(3)/U(1)²) with the doc 137b method; U-dualities exchanging the T0 and T1 cycles; the S-duality assumption behind C = 0 (doc 134); non-supersymmetric minima.
 6. Polarised brane at small volume (deferred by Shawn); stabilising brane moduli and volumes; frameworks without N=1 supersymmetry; the far-region assumption (doc 121); higher orders in the circle size.
+
+## Wording audit (add-only, after doc 137c; Shawn's rule: no assumptions, no door closed prematurely)
+
+Some earlier lines on this page read as closed ("ruled out", "no", "coincidence", "forces", "fail", "not pinned"). Nothing above has been deleted or edited. Each such line is restated here as **"not found within framework X"**, together with the frameworks that have not been tested and that keep the door open.
+
+| Earlier wording | Restated as | Untested frameworks that keep it open |
+|---|---|---|
+| "What was ruled out": orbifold shortcuts (doc 111) | Isolated cone points were not found within standard Joyce/Kummer-type orbifold resolutions. | Twisted connected sums with singular pieces; Joyce–Karigiannis-type gluing; conically singular gluing via FHN ALC theory; non-orbifold constructions. |
+| "What was ruled out": free quotients of the flag (doc 118) | Not found within free homogeneous quotients (Heisenberg, free Z₃). | Non-free quotients; inhomogeneous nearly-Kähler links (Foscolo–Haskins); other cross-sections. |
+| "What was ruled out": bending the cones is blocked at second order (docs 115–116) | Blocked within Foscolo's second-order obstruction framework for the homogeneous flag link with Z₃ symmetry. | Symmetry-breaking deformations; ALC (finite-circle) matching instead of conical gluing; replacing flag cones by other singularity models (e.g. the CP³ cones of doc 119). |
+| "What was ruled out": a 3D cloud computation (doc 119) | Not decidable within a 3D reduction, because the problem is 5D. | The full 5D problem; other symmetry ansätze. |
+| "What was ruled out": moved-brane family at rate −7 (doc 120) | Negative within the AC (growing-circle) count using an unproven mixed Karigiannis–Lotay theory. | The ALC count (doc 121: positive, conditional); other rates; a proven version of the theory. |
+| Doc 113: "no space with more than one cone" | Not found within the only computable symmetry class. | Lower-symmetry classes, which have not been computed. |
+| Doc 114 row: "the three-fold balance forces equal sizes" (the balanced state) | Equal sizes are forced within the symmetric toy only. | Unequal sizes with the Z₃ symmetry broken; non-toy compact models. |
+| Doc 119: "go/no-go came out no-go" | No paid run is justified within doc 119's pre-registered criteria. | Later free results (docs 121–137c) can re-open the question; the doc 121 and doc 137 cost estimates stand. |
+| Doc 123: "forces nothing"; "(c) the +1 ratio: fail" | Not forced within the Möbius three-point framework, which has no scale. | Metrics or twistor norms on the three zeros (doc 140); hyperreal readings; dynamics. |
+| Docs 125–127: "the +1 ratio is not pinned" | Not pinned within the local model, the toy compact embedding, and BGK/DGKT. | Non-supersymmetric potentials; supergravity/higher-derivative corrections; U-duality; other fluxes; finite-circle three-brane dynamics. The fourth point stays parked, not closed. |
+| Doc 128: "no supersymmetric vacuum; runaway" | Not found within the BGK orientifold toy with N=1 supergravity and the listed sources. | Further non-perturbative effects; uplifts; non-supersymmetric minima. |
+| Doc 130: "no supersymmetric vacuum within this toy" | Not found within the M-theory G2 toy with real Freund–Rubin constant and flux on every cycle. | Complex or other flux choices; instanton corrections beyond doc 131; non-supersymmetric minima. |
+| Doc 131: "x = −1 is not selected" | Not selected within T⁷/S3 with membrane instantons at superpotential level. | Other fluxes; non-supersymmetric effects; U-duality; Kähler-potential corrections. |
+| Doc 134: "no supersymmetric W = 0 vacuum" | Not found within T⁷/S3 + N=1 supergravity, **assuming S-duality on T0**. | Dropping that assumption (C ≠ 0); non-supersymmetric minima; supergravity corrections. |
+| **Doc 135: "a shape coincidence, not a physical selection"** | **Doc 135 found no selection mechanism within its framework** (orbifold normaliser symmetries plus the doc 134 runaway F-term). **It did not prove that the slice is a coincidence.** | U-dualities exchanging the T0 and T1 cycles; flux potentials with moduli stabilisation; the gluino condensate together with stabilisation; supergravity corrections; non-supersymmetric minima. Doc 138 tests several of these. |
+| Doc 137b: "doc 137's rate-2 condition fails" | No genuine rate-2 mode within the Karigiannis–Lotay linear framework on the Atiyah–Witten cone. E1 itself stays open, with allowed modes at other rates. | Non-homogeneous gauges; the global ALC solve. |
+
+Negatives on this page should be read in this sense throughout: **"not found within the stated framework"**, never "impossible".
