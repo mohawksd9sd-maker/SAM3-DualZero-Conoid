@@ -1,0 +1,27 @@
+{
+  "doc": 151,
+  "title": "Doc 148 next step: the two-weight (two-speed fading) linear test on the brane-tube model R^3 x Taub-NUT, and the doc 122 Q4 boundary terms on the brane tubes",
+  "originator": "Shawn Dykes (doc 148 open doors 1 and 4; t1554u 'Gonna do all the smaller tests first'; t1556u)",
+  "committed_before_any_doc151_code": true,
+  "rules": {
+    "two_ways": "Every computed PASS/FAIL is checked two independent ways (analytic and numerical) where possible; otherwise labelled single-method.",
+    "controls": "Each test has a control with a known answer and a control that must come out different, so the test has teeth.",
+    "negative_wording": "A negative means only 'not found within the tested framework'; doors stay parked.",
+    "compute": "Light numerics only (shared box); no paid compute; no public posts.",
+    "add_only": "Docs 121, 122, 148 and the status page are edited add-only."
+  },
+  "setup": "[A] Face model around one brane, far out along it: R^3_t (along the brane) x transverse space. IIA linear model (docs 121-122): a brane displaced by a normal field n(t) = J grad psi(t) changes h by delta h(t0, y) = (4q/pi^2) int (y . n(t)) / (|t0 - t|^2 + |y|^2)^3 d^3t (q = 1/2). M-theory face model (exact one-brane structure, doc 122/124): R^3_t x Taub-NUT with V = 1 + q/r, whose circle-invariant Laplacian is Delta_t + V^{-1} Delta_x (measure V d^3t d^3x).",
+  "two_weight_framework": "Weights: nu on the main face (generic directions, FHN window (-3, -1)) and mu on each brane face (R -> infinity along the brane at fixed transverse y), plus explicitly added face shifts (mu = 0). The test asks whether such a window exists and gives doc 121's count.",
+  "tests": {
+    "T1_face_roots_and_corner_rule": "Brane-displacement sector. Prediction: McLean linearization needs Delta_t psi = 0, so the face roots are mu = m - 1 for psi harmonic of degree m >= 1 and mu = -2 - m' (m' >= 0) for the singular branch; no root in (-2, 0); the corner rule is nu = mu - 2 (= m - 3, doc 121's 'degree m -> rate m - 3'). The window nu in (-3, -1) <-> mu in (-1, 1) contains exactly mu = 0: the 3 translations per brane, 9 in all (3 in the SO(2) sector), matching doc 121. Way 1: closed form via the mean-value property (delta h = q n(t0) . y/|y|^3 for harmonic n). Way 2: direct numerical quadrature of the displaced-source integral, fitting mu (fixed y, R along the brane) and nu (generic ray) for m = 1, 2, 3. Controls: m = 1 must reproduce doc 148 B2 (mu = 0, nu = -2); a non-harmonic profile (psi = t1^4) must break the closed form (quadrature differs from the mean-value prediction).",
+    "T2_decaying_harmonic_functions_on_the_face": "Doc 122 Q4 leftover step (KL Lemma 4.75 integration by parts on the ALC end). On the exact face model R^3 x Taub-NUT, a decaying circle-invariant harmonic function (smooth compact source) must decay at the bulk rate -4 along the brane face too (no slow face), with amplitude (int V g)/(4 pi^3 D^4) in every direction. Way 1: Gauss-law/zero-energy argument (bounded transverse harmonic function is constant). Way 2: axisymmetric finite-difference solve in (s = |t|, r = |x|). Controls: V = 1 (flat R^6, exact 1/D^4 answer, checks the solver) and V = q/r (infinite circle, R^3 x R^4 = R^7: face and transverse rates must differ, -5 vs -5/2).",
+    "T3_tube_boundary_terms": "With the T2 solution, the boundary flux B(R) = int_{S_R} f V-weighted normal derivative, split into the brane-tube part (r < r_tube) and the rest. Prediction: tube part / rest ~ R^-3 (tube is a fraction ~R^-3 of the sphere, doc 148 B1) and both -> 0, so the integration by parts in doc 122 Q4 has no extra boundary contribution from the tubes. Way 1: rate bookkeeping; way 2: numerical quadrature on the grid solution."
+  },
+  "outcomes": {
+    "WINDOW_EXISTS_AND_TUBE_TERMS_VANISH": "T1, T2, T3 pass: a two-weight window exists in the tested linear model, it gives exactly doc 121's 9 (3) modes, and the doc 122 Q4 boundary terms on the tubes vanish. Docs 121-122 remain conditional (no G2 theorem), but the far-region assumption is reduced to building the two-weight theory.",
+    "PARTIAL": "Some tests pass and some are undetermined (e.g. precision-limited).",
+    "OBSTRUCTION_FOUND": "No admissible face window, a different count, or a non-vanishing tube term, checked two ways: the doc 121 +1 is not supported in this framework."
+  },
+  "prediction": "WINDOW_EXISTS_AND_TUBE_TERMS_VANISH. Not significant on its own (a linear model test, not a theorem).",
+  "significance_rule": "Significant only for OBSTRUCTION_FOUND checked two ways with controls, or if combined with a proof of the two-weight theory (not attempted here)."
+}
