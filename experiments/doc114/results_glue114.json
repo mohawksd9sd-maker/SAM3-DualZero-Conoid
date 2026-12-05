@@ -1,0 +1,286 @@
+{
+ "0": {
+  "bs": 1.1590572935222206e-29,
+  "bracket": 1.983048461460883e-20,
+  "cone": 5.701184096472851e-30,
+  "flux_spread": 9.094947017729282e-13,
+  "scale": 0.0
+ },
+ "1": {
+  "eC": [
+   0.000350285262456397,
+   3.502761766485023e-06,
+   3.502752681433954e-08,
+   3.502751774576436e-10
+  ],
+  "eR": [
+   2.8023305622490598e-05,
+   3.502761766485023e-06,
+   4.37844037822874e-07,
+   5.4730495497723386e-08
+  ],
+  "slopeC": 2.0000038638041704,
+  "slopeR": -3.0000203435487127,
+  "slopeS": 1.0000060311389716,
+  "annulus": 0.9999999999999999
+ },
+ "2": {
+  "cok": {
+   "0.1": {
+    "before": 0.00035028429096390187,
+    "after": 0.00017224997111931292,
+    "psi_after": 0.0001176052182267893,
+    "bound": 3.348214285714282e-05
+   },
+   "0.01": {
+    "before": 3.502752065702884e-06,
+    "after": 1.7622724829830342e-06,
+    "psi_after": 1.202839796206276e-06,
+    "bound": 3.3482142857142814e-07
+   }
+  },
+  "spread": {
+   "8.0": 3.3482142857142814e-07,
+   "32.0": 4.5865949119373485e-09,
+   "128.0": 7.152775658436776e-11,
+   "1024.0": 1.3969839451899358e-13
+  }
+ },
+ "3": {
+  "W": [
+   [
+    0.0,
+    -0.9999999999999991
+   ],
+   [
+    -0.9999999999999991,
+    0.0
+   ],
+   [
+    0.9999999999999991,
+    0.9999999999999991
+   ]
+  ],
+  "Wsum": [
+   0.0,
+   0.0
+  ],
+  "assignments": {
+   "000": {
+    "conditions": 1,
+    "moduli": 2,
+    "positive": false,
+    "ratios": null
+   },
+   "001": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "002": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "010": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "011": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "012": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": true,
+    "ratios": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "020": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "021": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": true,
+    "ratios": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "022": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "100": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "101": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "102": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": true,
+    "ratios": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "110": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "111": {
+    "conditions": 1,
+    "moduli": 2,
+    "positive": false,
+    "ratios": null
+   },
+   "112": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "120": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": true,
+    "ratios": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "121": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "122": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "200": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "201": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": true,
+    "ratios": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "202": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "210": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": true,
+    "ratios": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "211": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "212": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "220": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "221": {
+    "conditions": 2,
+    "moduli": 1,
+    "positive": false,
+    "ratios": null
+   },
+   "222": {
+    "conditions": 1,
+    "moduli": 2,
+    "positive": false,
+    "ratios": null
+   }
+  },
+  "positive": [
+   "012",
+   "021",
+   "102",
+   "120",
+   "201",
+   "210"
+  ]
+ },
+ "3c": {
+  "012 equal": [
+   0.0,
+   0.0
+  ],
+  "012 unequal": [
+   0.009999999999999992,
+   3.348214285714275e-07
+  ],
+  "000 equal": [
+   0.029999999999999975,
+   3.013392857142848e-06
+  ]
+ },
+ "4": {
+  "rate_tail_confirmed": true,
+  "local_cokernel_dim": 1,
+  "s3_single_condition_consistent": true,
+  "k": null,
+  "significant": false
+ }
+}
