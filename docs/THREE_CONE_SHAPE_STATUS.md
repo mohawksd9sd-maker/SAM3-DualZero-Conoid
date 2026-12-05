@@ -51,6 +51,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 137c | Second-order check of the rate-1 squashing mode at the crossing (doc 137b's lowest allowed tip mode). It is a true first-order torsion-free deformation (two ways), and a homogeneous rate-2 correction exists in all four sectors the quadratic source reaches, including the critical (2,2) sector. No logs are needed. Pure-gauge controls pass and random sources fail, so the test has teeth. The next possible obstruction is third order (rate 3, resonant with a genuine (2,2) mode), not yet checked. | survives second order; third order open; doc 125 stays parked |
 | 138 | Is anything dynamical selecting the T0 = T1 slice and the x = −1-on-Higgs identification? Five frameworks: flux, gluino condensate, racetrack, corrected K, uplift. No Kähler isometry fixes the slice (curvatures −1/2 vs −2, two ways). The potential pushes off it (normal-gradient share 0.53–0.82). x = −1 is critical only with doc 130's flux tuning. The vacuum census found no interior vacua in 240 starts (all runaway), so it had no data. One exploratory AdS point lies off the slice. Controls pass. | selection mechanism not found within frameworks FA–FE; census uninformative; doors open |
 | 137d | Third-order check of the rate-1 squashing mode at the crossing (the rate-3 resonance with a genuine (2,2) mode). A homogeneous rate-3 correction exists in all six sectors the cubic source reaches, including the resonant (2,2) sector, where the obstruction coefficient is zero to round-off (about 7e-15, against a source of norm 0.18). No logs are needed. Checked with exact and finite-difference derivatives, with a gauge shift, and with pure-gauge controls that pass while random sources fail. Limits: third order only, only the rate-1 mode switched on, local formal expansion at the tip. | survives third order; all-orders and global (ALC) solve open; doc 125 stays parked |
+| 141 | Literature search for the exact combination in docs 137c–137d: a rate-1 squashing mode of the Atiyah–Witten cone, unobstructed through third order, used as a brane-crossing boundary condition. The ingredients (the cone and its two-D6 picture, linear conifold deformation theory, flag-cone rigidity at second order, ALC G₂ families, circle quotients) are in the standard literature. The specific combination was not found in the sources searched (arXiv, INSPIRE, Semantic Scholar, Google Scholar, and the fetched papers listed in the doc). Closest prior work: Karigiannis–Lotay; Atiyah–Witten; Foscolo 2016; Foscolo–Haskins–Nordström; Cvetič–Gibbons–Lü–Pope. | ingredients known; exact combination not found in the sources searched; doc 125 stays parked |
 
 ## What was ruled out
 
@@ -559,5 +560,20 @@ Negatives on this page should be read in this sense throughout: **"not found wit
 2. Door two: dualities exchanging the T0 and T1 cycles, and a dedicated vacuum census (doc 138b).
 3. Doc 139: a smooth resolved G2. Doc 140: a metric or twistor norm on the three zeros.
 4. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 141: literature search for the rate-1 mode (December 2026)
+
+**What was asked.** Docs 137c–137d found that the rate-1 squashing mode of the Atiyah–Witten cone survives a local formal expansion through third order, with no log term, including in the resonant sector. Has this exact combination — that mode, unobstructed through third order, used as a brane-crossing boundary condition in the three-cone picture — appeared in the literature?
+
+**What came out.**
+- **The ingredients are known.** The cone and its two-D6 crossing (Atiyah–Witten), the linear deformation theory of G₂ conifolds (Karigiannis–Lotay), the second-order rigidity of the flag cone (Foscolo), and ALC G₂ families with squashing parameters (Cvetič–Gibbons–Lü–Pope; Bogoyavlenskaya; Foscolo–Haskins–Nordström) are all in the standard literature.
+- **The specific combination was not found in the sources searched.** Those sources were arXiv, INSPIRE, Semantic Scholar, Google Scholar, and the papers whose abstracts or texts were fetched (listed in doc 141). This is not a claim that no such discussion exists anywhere.
+- **Closest prior work:** Karigiannis–Lotay (linear theory on this cone); Atiyah–Witten (the cone and the crossing); Foscolo 2016 (second-order obstruction, but for the flag’s nearly Kähler structure); Foscolo–Haskins–Nordström (the ALC setting); Cvetič–Gibbons–Lü–Pope (squashed cohomogeneity-one metrics).
+
+**Verdict.** Ingredients known; exact combination not found in the sources searched. Not a significance claim.
+
+**Open doors after doc 141:** the mathematical doors after doc 137d are unchanged (higher orders, other tip modes, the global ALC solve, doc 138b, docs 139–140). A paper not among those fetched could still be relevant.
 
 *Still: not constructed, not disproven.*
