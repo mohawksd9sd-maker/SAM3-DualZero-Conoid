@@ -1,0 +1,46 @@
+{
+ "doc": "160",
+ "title": "Doc 158 lead: why the x = -1 matter-vev points (theta_3 zero of the image-summed triangle Yukawa) do not appear in the supergravity toy, and whether a minimal stated change brings them back without tuning",
+ "originator": "Shawn Dykes",
+ "source": "doc 158 M4c (global SUSY, fixed T: SUSY points with M = Q1Q2Q3 != 0 at y/L = 1/2, i.e. x = -1) and M4d (doc 131 supergravity toy: Phi = 0 only). This is the doc 125 fourth-point lead; a negative means only 'not found within the tested framework'.",
+ "notation": "x = exp(2 pi i y/L), y/L = Im Phi / Im T1 (L = 1), taken mod 1. x = -1 is y/L = 1/2; x = +1 is y/L = 0. Y(Phi,T1) = sum_m exp(i (Phi + m T1)^2 / T1) (image sum, unit prefactors, [A] as doc 158). Supergravity toy: fields T0,T1,T2,T3,Phi,Q1,Q2,Q3; K = -4 log(s0 - u^2/(4 v1)) - sum log v_i + Z sum |Q_i|^2 (s0 = Im T0, v_i = Im T_i, u = Im Phi; Z = 1 unless stated); W = c + N0 T0 + sum Na_i T_i + ND Phi^2/T1 + Y(Phi,T1) Q1 Q2 Q3; F_i = W_i + K_i W. Fluxes are real parameters phi = (c, N0, Na1, Na2, Na3, ND), 6 real numbers; c is real ('physical Freund-Rubin constant', doc 131); the complex-c variant is a deliberate extra tuning knob.",
+ "questions": {
+  "Q1_why": "Why does the global-SUSY point not survive in supergravity? Candidate reasons to test: (a) global SUSY held T1 fixed and ignored F_T1 (dynamical T1 adds conditions); (b) in supergravity F_Q = Y Q_j Q_k + Z conj(Q_i) W, so at the theta zero Y = 0 it forces W = 0, and then F_T0 = N0, F_T2 = Na2, F_T3 = Na3 must vanish too.",
+  "Q2_minimal_change": "Does any minimal, stated change give a matter-vev SUSY point at x = -1? Variants tested, each in the same toy: V0 doc 131 J4 as is (no fluxes); V1 generic real fluxes; V2 the shift-invariant flux relation ND = -k N0 (k = 1/4), under which W and K depend on Phi only through the Heisenberg-invariant combination T0 - k Phi^2/T1 (doc 130/131) and Y is exactly invariant under Phi -> Phi + T1; V3 V1 plus a generic matter Kahler metric Z = v1^-a1 v2^-a2 v3^-a3 X^-a0 (random weights); V4 V1 plus U(1)^2 D-terms (charges of doc 131: Q1 (1,-1,0), Q2 (0,1,-1), Q3 (-1,0,1)) with generic FI constants xi; V5 V1 with complex c.",
+  "Q3_global_dynamic_T": "Control question: in global SUSY with T1 made dynamical (W = Na1 T1 + ND Phi^2/T1 + Y M), do x = -1 matter-vev points survive, and for generic real (Na1, ND)?"
+ },
+ "definitions_pre_registered": {
+  "matter_vev_SUSY_point": "all 16 real F-term components < 1e-9 (and D-terms < 1e-9 in V4), Im T_i > 0, s0 - u^2/(4 v1) > 0, and every |Q_i| > 1e-3.",
+  "generic_flux_sampling": "60 random flux vectors drawn uniformly: c in [-3,3], N0, Na1, Na2, Na3, ND in [0.3, 2], each tried from 30 random starts. 'Open set' means solutions exist for at least 20 percent of the 60 samples.",
+  "X_MINUS1_FORCED": "an open set of generic fluxes has matter-vev SUSY points, AND every one has y/L = 1/2 to 1e-8, AND none has y/L = 0 (x = -1 selected over x = +1) with no flux relation imposed.",
+  "X_MINUS1_ONLY_WITH_TUNING": "matter-vev SUSY points at y/L = 1/2 exist only on a subset of flux space of positive codimension. The codimension is measured two ways: (way 1) analytic count of the real conditions the construction imposes on phi; (way 2) at a found point, the rank of the flux block of the null space of the joint Jacobian of the 16 F-components with respect to (moduli, fluxes), after removing directions that are flat in the moduli alone: codim = 6 - rank (7 - rank for complex c). If x = +1 points occur on the same subset, record 'NOT_SELECTED_OVER_x=+1'.",
+  "X_MINUS1_NOT_FOUND": "neither of the above in the tested variant.",
+  "POSITION_GENERIC": "an open set has matter-vev points but y/L varies continuously (not pinned to 1/2 or 0).",
+  "tuning_is_not_judged_natural": "a single flux relation such as ND = -k N0 is still counted as one real condition (codimension 1); whether integer flux quantisation can realise it is not examined [U]."
+ },
+ "methods_two_ways": {
+  "Q1_why": "way 1 algebra: from F_Q at Y = 0, W = 0; then F_T0, F_T2, F_T3 give N0 = Na2 = Na3 = 0 - the count of conditions; way 2 numerics: solve the full 16-component system with those relations imposed and relaxed, report which solutions exist; and in global SUSY (K_i W dropped) show the fixed-T solutions of doc 158 are reproduced and then lost/kept when T1 is dynamical",
+  "Q2_minimal_change": "way 1 symmetry/algebra argument per variant (Z2 Phi -> -Phi fixed points; Heisenberg shift exact only at ND = -k N0; Kahler Z and D-terms cannot remove the W = 0 requirement at Y = 0); way 2 random-start F-term solves over the flux samples defined above, positions of every solution recorded, plus the Jacobian-rank codimension",
+  "Q3_global_dynamic_T": "way 1 numerical complex F-term solve; way 2 reduce analytically: Y = 0 fixes Phi = pi/2 + T1/2, F_Phi fixes M, F_T1 gives one holomorphic equation for T1 - solve it by root finding and compare"
+ },
+ "controls": {
+  "C1": "global SUSY with fixed T = 0.3 + 2i reproduces doc 158 M4c: matter-vev points only at y/L = 1/2 (the finder works, and the Y zero is where predicted)",
+  "C2": "planted solution: choose a random target point (T's, Phi at y/L = 1/2 and Phi = 0, Q's) and solve the 16 equations for the fluxes (c complex) - the sugra solver, started nearby, must recover it (the finder can find tuned solutions)",
+  "C3": "single-image Y (no zero, no image sum): V1 and V2 give no x = -1 matter-vev point from a theta zero (the image sum is what matters)",
+  "C4": "doc 131 J4 as in doc 158 (V0): only Phi = 0, q = 0 solutions reproduced"
+ },
+ "predictions_before_code": {
+  "P1": "Q1: both reasons hold. In supergravity Y = 0 forces W = 0 and then N0 = Na2 = Na3 = 0 and a further complex relation fixing c: the theta-zero route needs several real conditions on the fluxes, with c complex.",
+  "P2": "V1, V3, V4, V5 do not give X_MINUS1_FORCED: Kahler metric Z and D-terms cannot remove the W = 0 requirement at Y = 0; D-terms with xi != 0 can only be satisfied on the W = 0 branch.",
+  "P3": "V2 (ND = -k N0, one real condition) is the one stated change that can bring back y/L = 1/2 points, by the shift symmetry plus Z2, but then y/L = 0 points appear on the same flux subset: X_MINUS1_ONLY_WITH_TUNING and NOT_SELECTED_OVER_x=+1. Uncertain: whether matter-vev SUSY points exist at all there.",
+  "P4": "Q3: dynamical T1 adds one holomorphic condition that fixes T1 for generic real (Na1, ND); whether Im T1 > 0 is not predicted."
+ },
+ "pass_rules": {
+  "P1_rule": "all four controls pass",
+  "P2_rule": "the two ways agree in every classification (analytic count vs numerics; Jacobian-rank codimension vs analytic count)",
+  "P3_rule": "a negative means 'not found within this toy and these variants' and the doc 125 fourth point stays parked; a positive is reported FOUND_WITHIN_TOY with its tuning count and is not called significant"
+ },
+ "assumptions": ["[A] doc 130/131 toy Kahler potential and its Heisenberg shift", "[A] unit-prefactor image sum (CIM-type, not re-read)", "[A] U(1)^2 charges of doc 131", "[A] fluxes treated as continuous real parameters", "[U] flux quantisation and the microscopic origin of the Kahler metric Z"],
+ "wording_rule": "negatives are 'not found within F'; nothing closed; not significant unless it is",
+ "compute": "free, local, 2 BLAS threads, a few minutes, detached"
+}
