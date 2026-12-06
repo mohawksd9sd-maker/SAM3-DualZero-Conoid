@@ -1,0 +1,53 @@
+{
+  "doc": "163",
+  "title": "Doc 162 follow-up: (A) an advance test of the excess-count rule on new sectors, (B) a discriminating symmetry test of the 3-dim resonance kernel, (C) real versus complex dimension of the 3 modes",
+  "originator": "Shawn Dykes",
+  "registration_note": "Committed and pushed before ANY doc-163 code, scratch included. Follows doc 162 (verdict unchanged, 4619303) and doc 162 addendum 1 (POST_HOC, ff723c3 / ab32a92). Free, local compute; <= 4 BLAS threads, niced; memory guard 700 MB; checkpoints to /workspace/sam3-163-progress.txt. Add-only.",
+  "part_A": {
+    "rule_registered": {
+      "R1_hom_class (secondary)": "Hom dims [dim Hom_H(W, Lambda^k)]_{k=0..5}: full fibre [1,6,15,20,15,6] if p >= 4 and q >= 2; [1,6,13,16,13,6] if p = 2, q >= 2; [1,2,5,8,5,2] if p = 0, q >= 2; [1,4,9,12,9,4] if p >= 4, q = 0.",
+      "R2_excess (primary)": "at each formula root r = (-7 +/- sqrt(1 + 4 Cas))/2 of a sector with a U(2)-invariant: e(r) = 3 if the sector's Hom dims are the full fibre [1,6,15,20,15,6]; otherwise e(r) = 0 if (p,q) = (2,0), or (p,q) = (0,0) and r = -3; otherwise e(r) = 1. e(r) = dim ker M(r) - dim ker M(r + 0.37) as in docs 162/162a1.",
+      "derived_from": "the 28 sectors of doc 162 addendum 1 (all p, q even with p + q <= 12). Those 28 sectors are NOT re-used as evidence."
+    },
+    "new_test_set": {
+      "sectors": "(14,0), (16,0), (18,0), (0,14), (0,16), (0,18), (12,2), (14,2), (10,4), (2,12): all p, q even, p + q >= 14, none in the 28. Predictions: e = 3 at both roots in (12,2), (14,2), (10,4) (full-fibre class by R1); e = 1 at both roots in the other seven.",
+      "new_integer_roots_in_set": "(0,18): root 24 (Cas 756); (2,12): root 17 (Cas 420). Both predicted e = 1 (not full-fibre class).",
+      "full_size_integer_root_beyond_12": "The smallest full-fibre-class sector beyond p + q = 12 with an integer formula root is (14,4) (dim 6250, root 17, Cas 420; tensor space 47600). Registered as NOT_FEASIBLE for free: with the present builder the ten 6250 x 6250 complex representation matrices alone need about 6.3 GB and the basis about 4.8 GB, beyond the box's available memory (about 7-8 GB, shared, no swap). It is not attempted. The next ones ((10,10), dim 14641) are larger still.",
+      "order": "built cheapest first; a sector stopped by the memory guard is reported NOT_BUILT and excluded, not counted as pass or fail."
+    },
+    "labels": {
+      "per_root": "PASS: way 1 and way 2 both give the predicted e, no grey call. FAIL: both ways agree on a value different from the prediction, no grey call. GREY: any grey rank call (doc 146 gap rule) or the ways disagree.",
+      "per_sector": "PASS if both roots PASS and R1 holds; FAIL if any root FAILs (R1 mismatch is reported separately as R1_FAIL); else GREY.",
+      "overall": "PASS: every tested root PASSes and all controls pass. FAIL: any root FAILs (controls passing). GREY: no FAIL but some GREY. UNDETERMINED: a control fails."
+    },
+    "two_ways": "way 1: numpy SVD, exact-Taylor Theta' (derivs.pkl), doc 146 gap rule. way 2: mpmath SVD (dps 30) of the pencil built with the mpmath finite-difference Theta' of doc 162.",
+    "controls": [
+      "the same new code on three old sectors: (4,8) at 13 must give 3, (0,2) at 1 must give 1, (2,0) at both roots must give 0",
+      "each new build: Casimir equals the formula to 1e-8, d o d < 1e-10, Hom basis orthonormal < 1e-10, builder singular-value gap (smallest kept / largest dropped) > 1e5, bracket check < 1e-10",
+      "root location: AL.finite_eigs finds the formula roots to 1e-6 (no other finite roots)",
+      "teeth: dim ker M(r + 0.37) equals the gauge rank in every new sector"
+    ]
+  },
+  "part_B": {
+    "detector": "EXPLICIT-GROUP IRREP TEST. Input: explicit candidate group elements g with matrices Pc(g) on the 35 pencil columns and Pr(g) on the 56 rows, built from geometry, not inferred from the pencil. Step 1 (symmetry): g passes if ||Pr M0 - M0 Pc|| and ||Pr M1 - M1 Pc|| are both < 1e-8 ||M||. Step 2: on the genuine space Q (K minus gauge, doc 162a1) form rho_Q(g) = Qb^H Pc(g) Qb for passing g (leak out of Q + Gauge < 1e-8 required). Step 3 (Schur): the commutant of {rho_Q(g)} inside gl(3) (linear solve) has dimension 1 iff Q is irreducible under the passing group.",
+    "outcomes": "MULTIPLET_3: some passing set acts irreducibly on Q (commutant dim 1) with a non-scalar action. SPLIT: passing elements exist but Q is reducible (commutant dim > 1); report the joint-eigenvalue/character decomposition. NO_SYMMETRY: no candidate element other than the identity passes step 1 (or all passing elements act as scalars on Q).",
+    "candidates_for_the_real_pencils": "(i) n, a representative of N_Sp(2)(H)/H (right action on CP3 = Sp(2)/H): Pc(n) from A -> Lambda(Ad_n|m) A rho(n)^-1 on the Hom bases (rho(n) from the factor group matrices exp of the factor Lie algebra matrices, restricted with the irrep basis S); (ii) the connected centraliser of ad(h)|m in SO(6), computed numerically, acting fibrewise A -> Lambda(c) A; sampled at 12 random elements plus n times each. Limit (stated in advance): these are the symmetries commuting with the Sp(2) action that come from the homogeneous structure; other hidden symmetries are not excluded. If the passing group is abelian, a 3-dim irrep is impossible and MULTIPLET_3 is ruled out within this candidate set.",
+    "controls_validated_first": [
+      "B-ctrl-1 (must find the multiplet): planted pencil I3 (x) M_small with explicit SO(3) elements R (x) I; detector must give MULTIPLET_3",
+      "B-ctrl-2 (no-symmetry control, must NOT find a multiplet): generic pencil with a semisimple rank-3 drop at 13 and the same explicit SO(3)-type candidate elements; detector must give NO_SYMMETRY (the candidates fail step 1). This is the control that the doc 162a1 commutant detector failed.",
+      "B-ctrl-3 (abelian symmetry must give SPLIT): I3 (x) M_small with only the cyclic permutation Z3 of the copies as candidates; detector must give SPLIT (1+1+1)",
+      "a real excess-3 control sector (4,2) (dim 220) and an excess-1 sector (0,2) run through the same code first"
+    ],
+    "rule": "The detector is applied to (4,8) at 13 and (6,6) at 12 only after all three planted controls give the required outcome; otherwise Part B is UNDETERMINED."
+  },
+  "part_C": {
+    "question": "can the real source use all 3 modes (real versus complex dimension)?",
+    "method_way_1": "real structure J_W on W from the factor real/quaternionic structures (C^4: antilinear j with j X = conj(X) j for all X in sp(2), found as a null space; V5 likewise; Sym powers via exp(fock(log c)); product on the tensor space, restricted with S). Checks: J commutes with rho (< 1e-8), J_W J_W = +1 (W real type; the C^4 factor alone must give -1 as a control), J preserves the invariant line N. The antilinear sigma(A) = e^{i theta} conj(A) J_W^-1 on Hom bases gives real forms f_A exactly when sigma(A) = A. Real dimension of the real points of Q: from the 3 x 3 antilinear restriction S_Q (sigma(Qb c) = Qb S_Q conj(c)); requires leak of sigma(Q) out of Q < 1e-8.",
+    "method_way_2": "independent count: real-linear rank of {x + sigma(x), i(x - sigma(x))} over x in Q (as vectors in R^70); and the compatibility check M sigma = sigma' conj(M) for the column/row versions of sigma (< 1e-8).",
+    "outcomes": "ALL_3_REAL: real dimension 3 in both ways (each complex mode is a complexified real mode); FEWER_REAL(k): real dimension k < 3; UNDETERMINED: a structure check or leak fails.",
+    "controls": "(0,2) at 1 must give real dimension 1; (4,2) at a root must give 3; the C^4 structure must square to -1 and the W structures to +1 (p even)."
+  },
+  "wording_rule": "A negative means only 'not found within the tested framework'. Doc 162's verdict and doc 162a1's POST_HOC status are unchanged.",
+  "assumptions": ["[D] docs 137b-137f, 146, 162, 162a1 machinery", "[A] the top piece of Sym^p C^4 (x) Sym^q V5 is the relevant irrep", "[AN] numerical rank decisions with the gap rule"],
+  "compute": "free, local; long builds detached; at most two build processes at once, each guarded"
+}
