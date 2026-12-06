@@ -1,0 +1,11 @@
+Doc 161, first pass of C3 (kept for the record; see doc 161 Disclosures).
+C1 and C2 passed on the first run and were not changed.
+
+The first C3 used the axisymmetric (s,r) reduced quadrature of doc 156 (integrand on one ray in t and one ray in x, multiplied by 4 pi x 4 pi x ell).
+That reduction is valid for the F-sector monopole field (A) and for the FF control (constant multiple of F), and Stokes agreed there to 9.13e-7.
+It is not valid for X_S = I_1 df or for the dipole 4-form (B), which depend on direction:
+  - A x S1 / A x S2: reduced Stokes failed (rel ~ 1) because the 7-form integral along a single ray is not the exterior derivative flux of the true 6-form. Pointwise, d of the 6-form equals the 7-form to 6e-6, so the mismatch is the missing angular integral, not a failure of Stokes.
+  - B x S1 / B x S2: the reduced integral gave exactly 0, which is an artifact of the special ray (t along e_3, x along a fixed nd). At a generic point the 6-form is not zero (size 0.02-0.11).
+The vanishing *rates* for A x S2 were already visible in the reduced run (slopes -2 to -3).
+
+Fix (disclosed, not a change of any pre-registered number): C3_full recomputes every boundary cross term with an 8 x 8 Fibonacci grid on S^2_t x S^2_x. The FF control with this grid reproduces the axisymmetric values (404.0 at R=10, 3.081e4 at R=80, slope +2.054). All non-F cross terms vanish under the pre-registered rule. Way 2 for the non-axisymmetric Stokes identity is the pointwise check d(6-form) = 7-form, plus the axisymmetric FF Stokes test of the integrator.
