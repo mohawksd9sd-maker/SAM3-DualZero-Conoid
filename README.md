@@ -8,7 +8,7 @@ Honesty rule: unproven statements are labelled as such. Null results stay null.
 
 SAM-3 / Dual-Zero framework originated by Shawn Dykes. Please cite this repository (see [`CITATION.cff`](CITATION.cff)) when using or building on this work.
 
-**Complete summary of all tests and findings (updated 5 December 2026):** [`docs/FINDINGS_SUMMARY.md`](docs/FINDINGS_SUMMARY.md) — plain-language overview, every result with its registered verdict, the integrity rules, and the open doors.
+**Complete summary of all tests and findings (final write-up, 6 December 2026, docs 1–163):** [`docs/FINDINGS_SUMMARY.md`](docs/FINDINGS_SUMMARY.md) — short technical summary, plain-language overview, every result with why it was run, its registered verdict and what it means, the integrity rules, and the open doors.
 
 **Start here:** [`BOTTOM_LINE.md`](BOTTOM_LINE.md) — what is proven, what the unification experiments showed, and the missing principle.
 
