@@ -1,7 +1,7 @@
 {
   "title": "SAM-3 Dual-Zero Conoid: three-cone geometry research (originator: Shawn Dykes)",
   "upload_type": "software",
-  "description": "Research code, write-ups and results for the SAM-3 / Dual-Zero three-cone framework, originated by Shawn Dykes. Includes the deformation analysis of the Atiyah-Witten G2 cone (rate-1 squashing mode, unobstructed through third order within the local formal-expansion framework, doc 137d). All work in this repository originates with Shawn Dykes.",
+  "description": "Research code, write-ups and results for the SAM-3 / Dual-Zero three-cone framework, originated by Shawn Dykes. Includes the deformation analysis of the Atiyah-Witten G2 cone (rate-1 squashing mode, unobstructed through third order within the local formal-expansion framework, doc 137d). All work in this repository originates with Shawn Dykes. Update of 6 December 2026: adds docs 151-162 and a complete plain-language findings summary (docs/FINDINGS_SUMMARY.md), including the finished level 5 of the three-brane tip test and the order-13 prediction test. Negative results mean only 'not found within the tested framework'. Nothing is claimed as significant.",
   "creators": [
     {
       "name": "Dykes, Shawn Lee"
@@ -16,5 +16,7 @@
     "three-cone",
     "Dual-Zero"
   ],
-  "notes": "Originator: Shawn Dykes. Any use or derivative must credit Shawn Dykes as originator (CC BY-SA 4.0)."
+  "notes": "Originator: Shawn Dykes. Any use or derivative must credit Shawn Dykes as originator (CC BY-SA 4.0). Version v2026.12.06 (6 December 2026) adds docs 151-162 and the updated findings summary. The multiplicity question left open by doc 162 is still pending.",
+  "version": "v2026.12.06",
+  "publication_date": "2026-12-06"
 }

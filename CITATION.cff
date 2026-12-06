@@ -6,8 +6,9 @@ authors:
     given-names: Shawn
 abstract: "SAM-3 / Dual-Zero framework, originated by Shawn Dykes: geometric and spectral research on a right conoid with Dual-Zero regularisation."
 repository-code: "https://github.com/mohawksd9sd-maker/SAM3-DualZero-Conoid"
-date-released: 2026-11-24
+date-released: 2026-12-06
 type: software
+version: v2026.12.06
 doi: 10.5281/zenodo.24868110
 identifiers:
   - type: doi
