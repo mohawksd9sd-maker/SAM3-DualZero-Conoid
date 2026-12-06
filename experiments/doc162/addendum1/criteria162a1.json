@@ -1,0 +1,71 @@
+{
+  "doc": "162, addendum 1",
+  "title": "Why is the excess 3 (not 1) at the order-13 resonance in (4,8) and at 12 in (6,6)?",
+  "originator": "Shawn Dykes",
+  "registration_note": "Committed and pushed before ANY addendum-1 code, scratch included. Add-only. This is a POST-HOC investigation of a result that did not match the registered doc 162 outcome list (doc 162 verdict: no registered outcome label applies; commit 4619303; criteria 0b52ab6). It does NOT change, reinterpret or relabel doc 162's verdict; every statement from it is marked POST_HOC. Free, light, local compute; <= 4 BLAS threads; the box is shared. Uses only saved doc 162 data (irr_p_q.pkl: Hom_H bases b, link operators d, U(2)-invariants, swap) and the doc 146 pencil code; no representation is rebuilt.",
+  "setup": {
+    "pencil": "M(lam) = [D3(lam); D4(lam) Theta'] on the 35 cone 3-form coefficients (n2 + n3 columns), M(lam) = M0 + lam M1 (affine).",
+    "genuine_space": "K = ker M(r) at the root r (13 in (4,8), 12 in (6,6)); Gauge = column span of doc 137b's gauge map Lx(r); genuine space Q = K minus Gauge (orthogonal complement of Gauge inside K), expected dim 3 (doc 162).",
+    "roots": "lam_pm = (-7 +/- sqrt(1 + 4 Cas))/2 (verified to 1e-6 in doc 162).",
+    "rank_rule": "doc 146 gap rule: ratio < 1e-9 is zero, > 1e-6 nonzero, in between grey (grey => the item is UNDETERMINED)."
+  },
+  "candidates": {
+    "E1_artifact": {
+      "claim": "the 3 is a rank-decision artifact.",
+      "test": "singular values of M(r) (way 1, numpy; way 2, mpmath dps 30 with the mpmath Theta' of doc 162): the 3 values below the generic kernel, and the gap to the next one.",
+      "confirmed": "gap (next nonzero sv / largest of the 10 smallest) < 1e3 in either way, or the ways disagree on kernel dim.",
+      "ruled_out": "both ways give kernel 10 (7 gauge + 3) with the 10th/11th singular value gap >= 1e6."
+    },
+    "E2_symmetry_multiplet": {
+      "claim": "a residual symmetry of the pencil (a residual SU(2)/U(2)/S3-type multiplet) forces the 3-fold degeneracy.",
+      "test": "commutant C = {(P, Q): Q M0 = M0 P and Q M1 = M1 P} (dense SVD null space; P acts on the 35 columns, Q on the 56 rows). P preserves the kernel at every lam, so it acts on Q = K/Gauge. Restrict every commutant element to Q (3 x 3 matrices; require leakage out of Q + Gauge < 1e-8) and take the algebra A they span.",
+      "outcomes": "NONABELIAN: dim A >= 4 or A contains two non-commuting elements (an irreducible multiplet of dimension >= 2 acts on Q: a symmetry explanation). ABELIAN_SPLIT: dim A in {2,3} and A commutative (a commuting symmetry or a block decomposition of the pencil separates the three modes into labelled singlets; a splitting, not a multiplet). NONE: A = scalars only (dim 1): ruled out.",
+      "note": "the Hom_H bases already quotient by H, so the tested symmetry is whatever else commutes with the pencil."
+    },
+    "E3_single_hom_block": {
+      "claim": "the 3 lies inside one H-isotypic block of the Hom basis (the three lowest homs / one isotypic component of dim 3).",
+      "test": "label each of the 35 basis elements (b[2] and b[3]) by (u(1) charge q, h-Casimir c) computed from the Lambda^k fibre action; weight of the orthogonal projector onto Q on each label block; block dimension.",
+      "confirmed": "one label block carries >= 1 - 1e-6 of trace(Proj_Q) and that block has dimension >= 3.",
+      "ruled_out": "no single block carries >= 1 - 1e-6 of the weight (the three modes mix several blocks)."
+    },
+    "E4_sector_structural": {
+      "claim": "the multiplicity is a property of every root of the sector family (not of order 13): excess at the formula roots is the same type of number in all sectors, integer or not.",
+      "test": "excess e(r) = dim ker M(r) - dim ker M(r + 0.37) at BOTH formula roots lam_pm in the 7 p+q=12 sectors, the controls (0,2), (0,4), (0,10), (2,8) and every other built sector with a U(2)-invariant in /workspace/sam3-137e-work (p+q <= 10), both ways (numpy / mpmath dps 30).",
+      "outcomes": "UNIFORM_3: e = 3 at every root of every sector with p >= 2 and e = 1 at every root of every sector with p = 0 (p-dependent rule; state the rule found). UNIFORM: one value everywhere. INTEGER_SPECIFIC: e = 3 only at integer roots. SECTOR_SPECIFIC: anything else (tabulated). Grey calls are listed and make that sector UNDETERMINED.",
+      "teeth": "e(r + 0.37) generic: dim ker M(r + 0.37) = rank of the gauge map in every sector (checked)."
+    },
+    "E5_source_of_jump": {
+      "claim": "descriptive: which equation produces the jump.",
+      "test": "dim ker D3(lam), dim ker [D4(lam) Theta'], dim ker M(lam) at r and r + 0.37.",
+      "outcomes": "D3_JUMPS (the cone-closure equation alone jumps), THETA_ONLY (D3 constant, the Theta' closure condition jumps), neither alone (intersection only). Poincare control: for lam != 0 closed cone forms are exact, so ker D3(lam) should have constant dimension."
+    },
+    "E6_local_structure": {
+      "claim": "descriptive: first-order structure of the three zero singular values.",
+      "test": "the 3 smallest nonzero-generic singular values (after removing the 7-dim gauge kernel) of M(r + eps) for eps = 1e-2, 1e-3, 1e-4, power-law exponent from the last two decades, both ways.",
+      "outcomes": "SEMISIMPLE_TRIPLE: all three exponents in 1 +/- 0.15 (three independent simple zeros). JORDAN_LINKED: some exponent in 2 +/- 0.15 or more. Else UNCLASSIFIED."
+    },
+    "E7_what_the_source_sees": {
+      "claim": "how many of the 3 modes survive the U(2)-invariant and swap-even projection of the actual SAM-3 source (doc 137e/146 'reached type' sense: the sector's U(2)-invariant space N, and its swap parity).",
+      "registered_expectation": "N is 1-dimensional in these sectors and W is irreducible, so A -> f_A(g) = A rho(g^-1) v0 is injective on Hom_H(W, forms): every genuine mode gives exactly one U(2)-invariant form with the swap parity of v0. Expected: (4,8) 3 U(2)-invariant, 3 swap-even; (6,6) 3 U(2)-invariant, 0 swap-even (swap (1,0)).",
+      "test_way_1": "base-point values (A2 v0, A3 v0) of the 3 genuine modes from the saved N: rank of the 3 value vectors, and the saved swap eigenvalue on N.",
+      "test_way_2": "numerical injectivity control of the theorem on small sectors where rho is cheap ((0,4), (2,2), (4,2)): rank of {f_A(g_k)} over 200 random group elements g_k for all Hom elements in b[2] + b[3] must equal their number; plus swap parity checked as f(w g) = eps f(g) for the same samples.",
+      "outcomes": "S_inv, S_even reported as integers. If exactly one survives the projection, it is said plainly; if three survive, that is said plainly (not relabelled). The base-point rank is a lower bound for survival; the theorem (checked in way 2) gives the count.",
+      "limits": "complex dimensions; reality conditions of the actual real source are not tested."
+    }
+  },
+  "controls": [
+    "planted pencil A: M = I3 (x) M_small, a known 3-fold symmetric multiplet (E2 must report NONABELIAN, E6 SEMISIMPLE_TRIPLE)",
+    "planted pencil B: generic random pencil with a forced 3-dim rank drop at lam = 13 and no symmetry (E2 must report NONE, E6 SEMISIMPLE_TRIPLE)",
+    "planted pencil C: a 3 x 3 Jordan block at lam = 13 (E6 must report JORDAN_LINKED)",
+    "known excess-1 sectors (0,2) at 1 and (0,4) at 4 pass through the same E1-E6 code and must give excess 1",
+    "teeth: at r + 0.37 the genuine space is 0-dimensional in (4,8) and (6,6)",
+    "Casimir/formula roots from doc 162 reused, root accuracy < 1e-6 checked"
+  ],
+  "overall_reporting": "No single label is forced: each candidate is reported with its registered status (confirmed / ruled out / undetermined). If E1 is ruled out, E2 NONE and E3 ruled out, the finding is worded 'a genuine 3-fold degeneracy, not explained by a symmetry or block structure within the tested framework', together with E4 (sector-structural or not), E5 and E6. Wording rule: a negative means only 'not found within the tested framework'.",
+  "assumptions": [
+    "[D] docs 137b-137f, 146, 162 machinery and saved data",
+    "[A] the top piece of Sym^p C^4 (x) Sym^q V5 is the relevant irrep",
+    "[AN] numerical rank decisions with the gap rule; complex (not real) dimension counts"
+  ],
+  "compute": "free, light; seconds to a few minutes; <= 4 BLAS threads; checkpoints to /workspace/sam3-13-progress.txt"
+}
