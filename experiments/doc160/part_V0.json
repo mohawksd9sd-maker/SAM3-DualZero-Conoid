@@ -1,0 +1,14 @@
+{
+ "n_samples": 5,
+ "samples_with_sol": 0,
+ "n_sol": 0,
+ "pos_half": 0,
+ "pos_zero": 0,
+ "pos_other": 0,
+ "other": [],
+ "codims": [],
+ "v0_all_solutions": 12,
+ "v0_max_abs_Phi": 8.036620008320673e-19,
+ "v0_max_abs_Q": 16.78234631114321,
+ "fraction_with_matter_vev": 0.0
+}

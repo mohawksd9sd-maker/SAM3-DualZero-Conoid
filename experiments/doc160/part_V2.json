@@ -1,0 +1,61 @@
+{
+ "n_samples": 60,
+ "samples_with_sol": 60,
+ "n_sol": 539,
+ "pos_half": 277,
+ "pos_zero": 220,
+ "pos_other": 42,
+ "other": [
+  0.0052,
+  0.0401,
+  0.0602,
+  0.0743,
+  0.0758,
+  0.0812,
+  0.0904,
+  0.1291
+ ],
+ "codims": [
+  {
+   "position": 0.5,
+   "jac_free_codim": {
+    "null_dim": 10,
+    "flat_in_moduli_alone": 4,
+    "flux_rank": 6,
+    "n_flux": 6,
+    "codim": 0
+   }
+  },
+  {
+   "position": 1.0,
+   "jac_free_codim": {
+    "null_dim": 11,
+    "flat_in_moduli_alone": 4,
+    "flux_rank": 6,
+    "n_flux": 6,
+    "codim": 0
+   }
+  },
+  {
+   "position": 0.5,
+   "jac_free_codim": {
+    "null_dim": 10,
+    "flat_in_moduli_alone": 4,
+    "flux_rank": 6,
+    "n_flux": 6,
+    "codim": 0
+   }
+  },
+  {
+   "position": 0.9999999999999987,
+   "jac_free_codim": {
+    "null_dim": 10,
+    "flat_in_moduli_alone": 4,
+    "flux_rank": 6,
+    "n_flux": 6,
+    "codim": 0
+   }
+  }
+ ],
+ "fraction_with_matter_vev": 1.0
+}
