@@ -1,0 +1,32 @@
+irrep builder validation (j=1..6): True
+run L5a (60 points): {"scale": {"ns": 60, "fit_cond": 1.0000000000000007, "homogeneous": true, "worst_residual": 0.0}, "gauge": {"ns": 60, "fit_cond": 4.870475858072535e+16, "homogeneous": false, "worst_residual": 0.5324590792085849}, "main": {"ns": 60, "fit_cond": 5.1963098269994664e+16, "homogeneous": false, "worst_residual": 0.6073076711365583}}
+run L5b way 2 with N=64/128: {"main": {"max_rel_coeff_diff_vs_way1": 1.5928392880987967e-09, "contour_N_vs_2N": 6.876804569382514e-13, "fit_residual": 2.0044476305326097e-13, "fit_cond": 13737.566406771251, "Npts": [64, 128], "pass_": true, "deviation": true, "agree": true, "sector_qr": {"(0, 0)": 0.0, "(1, 1)": 1.2639322074430654e-10, "(2, 2)": 6.52205638156406e-12, "(3, 3)": 3.9239379170689716e-11, "(4, 4)": 6.217313876715647e-12, "(5, 5)": 8.38243813774627e-12, "(6, 6)": 1.4948705781654032e-11, "(7, 7)": 3.379387388078105e-11, "(8, 8)": 3.726881436380339e-11, "(9, 9)": 4.41050792943396e-10, "(10, 10)": 9.495096858693944e-10}}, "gauge": {"max_rel_coeff_diff_vs_way1": 6.064333827419681e-09, "contour_N_vs_2N": 1.5790498859802015e-10, "fit_residual": 1.697808581675074e-11, "fit_cond": 13737.56640676376, "Npts": [64, 128], "pass_": false, "deviation": false, "agree": false, "sector_qr": {"(0, 0)": 0.0, "(1, 1)": 2.8175980392237637e-10, "(2, 2)": 4.614488126219846e-10, "(3, 3)": 2.0020546169731592e-09, "(4, 4)": 3.891963623661459e-09, "(5, 5)": 1.7620935086027758e-08, "(6, 6)": 2.728243149764007e-09, "(7, 7)": 6.127169203889205e-09, "(8, 8)": 7.62575104416991e-09, "(9, 9)": 4.566417811552359e-09, "(10, 10)": 1.2841503504650704e-09}}}
+L5b scale: rate 0.000000 ns 120 cond 1.00e+00 fit 1.3e-15 homogeneous=True worst=0.00e+00 obstructed=[] min_random=0.30 way2=None
+   (0, 0): res 0.00e+00/0.00e+00 rhs_rel 3.40e-11 closed=True ker 1 coker 4
+L5b gauge: rate 8.423292 ns 120 cond 3.02e+03 fit 7.9e-14 homogeneous=True worst=6.66e-11 obstructed=[] min_random=0.11 way2={'pass_': False, 'max_rel_coeff_diff_vs_way1': 9.590250556600605e-09, 'contour_N_vs_2N': 1.3287463120713845e-10, 'fit_residual': 1.732110194264512e-11, 'fit_cond': 13737.566406760825, 'ns': 140, 'seed': 2, 'rho': 0.13925010387400397, 'Npts': [128, 256], 'deviation': False, 'agree': False}
+   (0, 0): res 0.00e+00/0.00e+00 rhs_rel 1.33e-11 closed=True ker 1 coker 4 | way2 qr 0.00e+00
+   (1, 1): res 1.53e-12/1.53e-12 rhs_rel 3.37e-01 closed=False ker 8 coker 26 | way2 qr 5.92e-10
+   (2, 2): res 4.10e-12/4.10e-12 rhs_rel 2.75e-01 closed=False ker 15 coker 54 | way2 qr 8.42e-10
+   (3, 3): res 1.21e-11/1.21e-11 rhs_rel 1.12e-01 closed=False ker 22 coker 82 | way2 qr 4.26e-09
+   (4, 4): res 1.70e-11/1.70e-11 rhs_rel 1.41e-01 closed=False ker 29 coker 110 | way2 qr 7.58e-09
+   (5, 5): res 6.66e-11/6.66e-11 rhs_rel 3.01e-02 closed=False ker 36 coker 138 | way2 qr 3.78e-08
+   (6, 6): res 6.42e-12/6.42e-12 rhs_rel 3.60e-01 closed=False ker 43 coker 166 | way2 qr 5.30e-09
+   (7, 7): res 1.37e-11/1.37e-11 rhs_rel 2.90e-01 closed=False ker 50 coker 194 | way2 qr 1.23e-08
+   (8, 8): res 1.09e-11/1.09e-11 rhs_rel 1.28e-01 closed=False ker 57 coker 222 | way2 qr 1.35e-08
+   (9, 9): res 7.16e-12/7.16e-12 rhs_rel 2.09e-01 closed=False ker 64 coker 250 | way2 qr 7.83e-09
+   (10, 10): res 3.07e-12/3.07e-12 rhs_rel 4.08e-01 closed=False ker 71 coker 278 | way2 qr 1.84e-09
+L5b main: rate 10.894542 ns 120 cond 3.02e+03 fit 1.5e-13 homogeneous=True worst=6.44e-10 obstructed=[] min_random=0.09 way2={'pass_': True, 'max_rel_coeff_diff_vs_way1': 1.4569196733954082e-09, 'contour_N_vs_2N': 5.65108989967522e-13, 'fit_residual': 2.0051731037406883e-13, 'fit_cond': 13737.5664067607, 'ns': 140, 'seed': 2, 'rho': 0.06982314861327507, 'Npts': [128, 256], 'deviation': True, 'agree': True}
+   (0, 0): res 0.00e+00/0.00e+00 rhs_rel 3.68e-12 closed=True ker 1 coker 4 | way2 qr 0.00e+00
+   (1, 1): res 7.88e-11/7.88e-11 rhs_rel 3.51e-02 closed=False ker 8 coker 26 | way2 qr 1.00e-10
+   (2, 2): res 3.81e-12/3.81e-12 rhs_rel 4.38e-01 closed=False ker 15 coker 54 | way2 qr 5.46e-12
+   (3, 3): res 2.17e-11/2.17e-11 rhs_rel 1.59e-01 closed=False ker 22 coker 82 | way2 qr 3.24e-11
+   (4, 4): res 3.20e-12/3.20e-12 rhs_rel 5.78e-01 closed=False ker 29 coker 110 | way2 qr 5.28e-12
+   (5, 5): res 4.01e-12/4.01e-12 rhs_rel 4.72e-01 closed=False ker 36 coker 138 | way2 qr 6.95e-12
+   (6, 6): res 6.90e-12/6.90e-12 rhs_rel 1.14e-01 closed=False ker 43 coker 166 | way2 qr 1.27e-11
+   (7, 7): res 1.47e-11/1.47e-11 rhs_rel 1.01e-01 closed=False ker 50 coker 194 | way2 qr 2.71e-11
+   (8, 8): res 1.68e-11/1.68e-11 rhs_rel 1.01e-01 closed=False ker 57 coker 222 | way2 qr 3.13e-11
+   (9, 9): res 2.14e-10/2.14e-10 rhs_rel 1.17e-01 closed=False ker 64 coker 250 | way2 qr 3.64e-10
+   (10, 10): res 6.44e-10/6.44e-10 rhs_rel 4.31e-01 closed=False ker 71 coker 278 | way2 qr 8.94e-10
+controls: {"K1_random_sources_fail": {"min_random_residual": 0.0852868233977685, "pass_": true}, "K2_gauge": {"homogeneous": true, "way2": false, "pass_": false}, "K4_scaling": {"pass_": true}}
+fit well-posed: True
+outcome: UNDETERMINED (check/control failed)
