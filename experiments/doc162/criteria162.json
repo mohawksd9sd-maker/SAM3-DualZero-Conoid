@@ -1,0 +1,38 @@
+{
+  "doc": "162",
+  "title": "The p+q = 12 sectors of C(CP3): completeness hypothesis H and the order-13 resonance predicted by doc 146",
+  "originator": "Shawn Dykes",
+  "registration_note": "Committed and pushed before ANY doc-162 code, scratch included. Builds on doc 146 (commits 2dbd1c7, 375522f, 3a11497, 3f0388f) and docs 137b-137f. Free, local compute only; <= 4 BLAS threads, niced; the doc 145 level-5 run on the same box (PID 854791) is not touched.",
+  "sectors": "All seven Sp(2) irreps W = (p,q) with p + q = 12, p even: (0,12), (2,10), (4,8), (6,6), (8,4), (10,2), (12,0) (dims 819, 1925, 2415, 2401, 1995, 1309, 455), built as the top piece of Sym^p C^4 (x) Sym^q V5 exactly as in docs 137e/137f, with the highest-weight Hom_H basis. For each: the number of U(2)-invariants and their swap parity are recorded; 'reached type' = has a swap-even U(2)-invariant (doc 146 observed this coincides with p = 0 mod 4, q even, for p + q <= 10).",
+  "predictions_from_doc146_formula": {
+    "formula": "every finite root of the sector pencil M(lambda) = [D3(lambda); D4(lambda) Theta'] satisfies (lambda+3)(lambda+4) = Cas(W), Cas(p,q) = p^2 + 4p + 2q^2 + 6q + 2pq, i.e. lambda = (-7 +/- sqrt(1 + 4 Cas))/2, one simple pair per sector",
+    "positive_integer_roots_predicted": "(4,8): lambda = 13 (Cas 272); (6,6): lambda = 12 (Cas 240); none in (0,12), (2,10), (8,4), (10,2), (12,0)",
+    "headline": "order-13 resonance in sector (4,8)"
+  },
+  "definitions": {
+    "excess": "e(lambda) = dim ker M(lambda) - dim ker M(lambda + 0.37) (equivalently the left-null excess; the generic kernel is the gauge family present at every rate)",
+    "root_scan": "finite roots of the pencil from three random square compressions (common roots), each confirmed by a rank drop of M at the root (doc 146 method)"
+  },
+  "outcomes_prediction": {
+    "CONFIRMED": "(4,8) has e(13) = 1 in both ways, the root scan finds 13 within 1e-6, the excess vector is not in the gauge span (way 2 gauge test), the Jordan size m(13) = 1 or larger is recorded, and (4,8) is of reached type (swap-even U(2)-invariant exists).",
+    "CONFIRMED_ROOT_SECTOR_UNREACHED": "as CONFIRMED but (4,8) has no swap-even U(2)-invariant, so swap-even sources cannot reach it (the root exists; it is not an order-13 resonance of the expansion).",
+    "MISSED": "e(13) = 0 in (4,8) in both ways with no grey rank decision: 'the predicted order-13 resonance was not found within the tested framework'.",
+    "EXTRA": "reported separately and in addition: any positive integer root <= 60 found in any p + q = 12 sector other than the predicted ones (13 in (4,8), 12 in (6,6)); any finite root differing from the formula by more than 1e-6 is a formula deviation and listed.",
+    "UNDETERMINED": "the two ways disagree on e(13) in (4,8), a grey rank decision at 13, a control fails, or (4,8) could not be built within the free-compute and memory limits."
+  },
+  "H_test": "For each built sector, the doc 146 check: H_i (identity rows span the left null space of M(lambda) at generic lambda = k + 0.37, k = 1..16) and H_ii (rank of the identity rows does not drop at integer k = 1..16), N2 (constant G2 row a with a D3 + T D4 Theta' = 0, residual < 1e-9), m(k) for degree-0 compatible sources. Outcome per sector: H_HOLDS (all pass, no grey), H_NOT_VERIFIED (any fails or grey; worded 'not verified within the tested framework').",
+  "two_ways": {
+    "way_1": "float64: highest-weight Hom_H basis, exact-Taylor Theta' (derivs.pkl of doc 137e), root scan, excess by numpy SVD with the doc 146 gap rule (< 1e-9 x max is zero, > 1e-6 x max nonzero, between grey), H check.",
+    "way_2": "independent Theta': the 35 x 35 derivative of Hitchin's map recomputed by mpmath (dps 50) central finite differences of the separately coded Hitchin map of doc 137e way 2; excess at lambda in {12, 12.37, 13, 13.37} recomputed by mpmath SVD (dps 30); gauge test of the excess vector with doc 137b's gauge construction (Lx from W_OM, I_RE, I_OM). Way 1 and way 2 must agree on e(12), e(13) in every built sector."
+  },
+  "controls": [
+    "known resonances: the same pipeline (both ways) on (0,2) at lambda = 1 and (0,4) at lambda = 4 must give e = 1, and e = 0 at 1.37 / 4.37",
+    "known non-resonant sectors: (0,10), (2,8) must have no positive integer root (doc 146)",
+    "Casimir: the Casimir computed from the built representation must equal the formula to 1e-8",
+    "consistency of each new sector: d o d = 0 on the link operators (< 1e-10), Hom_H basis orthonormal (< 1e-10), Theta' projection residual < 1e-10",
+    "teeth: e(13.37) = 0 and e(12.37) = 0 in every sector"
+  ],
+  "wording_rule": "A negative means only 'not found within the tested framework'. A formula deviation is reported as such, not as an obstruction.",
+  "assumptions": ["[D] docs 137b-137f and 146 machinery", "[A] the top piece of Sym^p C^4 (x) Sym^q V5 is the relevant irrep (as in docs 137e/137f)", "[AN] numerical rank decisions with the gap rule"],
+  "compute": "free, local; memory guard (a build step aborts, and is recorded, if available memory falls below 700 MB); checkpoints to /workspace/sam3-13-progress.txt; long steps detached"
+}
