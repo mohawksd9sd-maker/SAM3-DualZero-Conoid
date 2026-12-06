@@ -74,3 +74,9 @@ Then dΘ′ was computed with the finite-difference engine for a = ∇exp(−|t|
 5. Everything listed after docs 148, 150, 153, 155 and 156 stays open. Door one's global solve is paid (only with approval). Doc 139 stays reserved. The doc 125 fourth point stays **parked, not closed**.
 
 Negatives here mean **not found within the tested framework**, never "impossible".
+
+---
+
+## Addendum (doc 161, add-only)
+
+Open door 2, and the T2 coupling listed as a weak spot, were run in doc 161. The mixed F×non-F terms of both integrations by parts of Lemma 4.75 vanish as R → ∞ (tubes and rest), for both the monopole-type 4-form and the dipole 4-form Θ_F = −*η_F of this doc's order-ε bending; a control with an F-component grows like R². The Hodge Laplacian and the linearised torsion do not mix the F-sector with the parallel sectors at the linear level. Quadratic mixing in Θ is order ε² and was not computed. Order ε² stays open. See doc 161.

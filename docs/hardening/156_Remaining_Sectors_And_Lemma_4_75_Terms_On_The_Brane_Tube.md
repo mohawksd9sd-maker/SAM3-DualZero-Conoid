@@ -116,3 +116,7 @@ Negatives here mean **not found within the tested framework**, never "impossible
 ## Addendum (doc 157, add-only)
 
 Open door 1 was run in doc 157. The obstruction element ξ has no F-part (it is pure Λ²₇, F is pure Λ²₁₄). The F-part of dX is the F-component of the torsion, and for a bending form a_i dt^i∧F that torsion is exactly (div a) dt₁₂₃∧F. Doc 122's order-ε bending cancels it by its own equation, and the actual bending's tail has zero monopole charge: it is a dipole 1/r tail in Λ³₂₇, which does not feed f or X. So the extra condition of this doc holds at order ε. Order ε² is open (it needs h₂), and the cross terms between the F-sector 4-form and the non-F parts of dX were not checked. See doc 157.
+
+## Addendum (doc 161, add-only)
+
+The F×non-F cross terms of this doc's two integrations by parts (Θ_F ∧ dX_S and the other mixed pieces) were checked in doc 161. They vanish as R → ∞ when dX_S has no net F-charge, on the tubes and on the rest; a control with an F-component grows. Combined with this doc's F×F analysis and doc 157's zero tail charge at order ε, the boundary terms of Lemma 4.75 are under control in the tested face model at that order. Order ε² is still open. See doc 161.
