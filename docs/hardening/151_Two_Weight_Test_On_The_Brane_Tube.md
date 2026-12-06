@@ -120,3 +120,9 @@ So docs 121–122 remain **conditional**; this doc narrows, but does not remove,
 5. The doc 125 fourth point stays **parked, not closed**.
 
 Negatives here mean **not found within the tested framework**, never "impossible".
+
+---
+
+## Addendum (doc 156, add-only)
+
+Open door 1 (the form sectors) was run in doc 156. Doc 151's count of 9 modes stands. But the claim that nothing fades slowly along the brane holds only for the function-type sectors: the sector built on Taub-NUT's square-integrable harmonic 2-form F fades like 1/D along the brane (μ = −1, ν = −3). Doc 151's boundary check covered the main term only; doc 156 checks both integrations by parts term by term. The tube parts vanish in every sector tested, but the F-sector adds one extra condition on the end. See doc 156.

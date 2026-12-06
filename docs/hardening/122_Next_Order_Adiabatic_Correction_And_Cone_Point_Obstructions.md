@@ -102,3 +102,7 @@ Doc 148 checked the order-ε step inside the brane tubes. There the other branes
 ## Addendum (doc 151, add-only)
 
 The §4 boundary terms on the brane tubes were checked in doc 151 on the exact face model R³ × Taub-NUT, for the representative term f·∂f of a decaying harmonic function. The tube part fades at rate −7.1 against −4.0 for the rest, and the Gauss law holds to 0.1 %. So no extra boundary contribution arises from the tubes in that model. SURVIVES-CONDITIONAL is unchanged, because no G₂ theorem exists yet.
+
+## Addendum (doc 156, add-only)
+
+Doc 156 checked **both** integrations by parts of KL Lemma 4.75 (eq. 145 and eq. 147) term by term on R³ × Taub-NUT. On the brane tubes every term fades (slopes −1 and −3 in the form sector built on Taub-NUT's one square-integrable harmonic 2-form F, and an exponent ≤ −9 for the scalar sector), so the tubes add nothing. But in the F-sector the lemma's decay hypothesis fails on the bulk of the end for any deformation whose dX has an F-component: that part fades only like 1/D along the brane, and its boundary term grows or tends to a constant. So §4 needs one extra condition (no F-component, equivalently zero tail charge). Whether the actual deformation satisfies it was not computed. SURVIVES-CONDITIONAL is unchanged. See doc 156.

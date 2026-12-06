@@ -183,3 +183,9 @@ Open doors 1 and 4 were tested in doc 151.
 - **Door 1.** On the model around one brane, a two-weight window exists. The rate along the brane is μ = m − 1, the rate away from it is ν = μ − 2, and no root lies in (−2, 0). The window holds exactly the 3 rigid shifts per brane, 9 in all, as doc 121 counted.
 - **Door 4.** On R³ × Taub-NUT, decaying harmonic functions fade at the bulk rate −4 along the brane too, and the tube boundary terms fade at rate −7. So doc 122's integration-by-parts step picks up nothing from the tubes.
 - **Still open.** The form sectors and a G₂ theorem.
+
+---
+
+## Addendum (doc 156, add-only)
+
+Doc 156 ran the two-speed test on the remaining form sectors of R³ × Taub-NUT. Every sector tested fades at the bulk rate −4 along the brane, except the sector built on Taub-NUT's one square-integrable harmonic 2-form F: its far field along the brane is the Green function of R³ (rate μ = −1, generic rate ν = −3, the lower end of the FHN window). Doc 122's boundary terms on the tubes vanish term by term, but the F-sector needs one extra condition on the end (no F-component of dX). Still open: whether the actual deformation meets it, the continuum part of Λ²₋, and a G₂ theorem.
