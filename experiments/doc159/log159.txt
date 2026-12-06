@@ -1,0 +1,10 @@
+doc 159 results (originator: Shawn Dykes)
+Q1 n=1: branch mass rank 2 (= 2n^2), gauge-orbit rank 1 (= n^2), independent True, massless chiral multiplets 0; recombined index I(D1, D2+D3) = 0; junction: anomalies [0, 0, 0], index per pair [1, 1, 1], 3 massless fields; agree True
+Q1 n=2: branch mass rank 8 (= 2n^2), gauge-orbit rank 4 (= n^2), independent True, massless chiral multiplets 0; recombined index I(D1, D2+D3) = 0; junction: anomalies [0, 0, 0], index per pair [1, 1, 1], 12 massless fields; agree True
+Q1 n=3: branch mass rank 18 (= 2n^2), gauge-orbit rank 9 (= n^2), independent True, massless chiral multiplets 0; recombined index I(D1, D2+D3) = 0; junction: anomalies [0, 0, 0], index per pair [1, 1, 1], 27 massless fields; agree True
+Q1 n=4: branch mass rank 32 (= 2n^2), gauge-orbit rank 16 (= n^2), independent True, massless chiral multiplets 0; recombined index I(D1, D2+D3) = 0; junction: anomalies [0, 0, 0], index per pair [1, 1, 1], 48 massless fields; agree True
+Q1 n=5: branch mass rank 50 (= 2n^2), gauge-orbit rank 25 (= n^2), independent True, massless chiral multiplets 0; recombined index I(D1, D2+D3) = 0; junction: anomalies [0, 0, 0], index per pair [1, 1, 1], 75 massless fields; agree True
+C2 lambda=0: n=1: mass rank 0, massless 2 (expect 2); n=2: mass rank 0, massless 8 (expect 8); n=3: mass rank 0, massless 18 (expect 18); n=4: mass rank 0, massless 32 (expect 32); n=5: mass rank 0, massless 50 (expect 50)
+Q2 {'PIP_equals_minus_I': True, 'W_antiholomorphic_max_err': 2.808666774861361e-15, 'fixes_X23_branch': True, 'swaps_X12_X31_branches': True, 'sigma_involution': True}
+Q3 n=1: anomaly [1, -1], recombined index 0; n=2: anomaly [2, -2], recombined index 0; n=3: anomaly [3, -3], recombined index 0; n=4: anomaly [4, -4], recombined index 0; n=5: anomaly [5, -5], recombined index 0
+controls {'C1': True, 'C2': True, 'C3': True}; P2 True; verdict {'Q1': 'MATTER_AT_JUNCTION_ONLY', 'Q2': 'MIRROR_IS_SYMMETRY', 'Q3': 'NONE_REMAINING'}

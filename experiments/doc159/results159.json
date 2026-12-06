@@ -1,0 +1,230 @@
+{
+ "doc": "159",
+ "originator": "Shawn Dykes",
+ "Q1": [
+  {
+   "n": 1,
+   "way1": {
+    "mass_rank": 2,
+    "orbit_rank": 1,
+    "independent": true,
+    "massless_chiral_multiplets": 0
+   },
+   "way2_recombined_index": 0,
+   "way2_massless_pred": 0,
+   "junction": {
+    "anomalies": [
+     0,
+     0,
+     0
+    ],
+    "index_per_pair": [
+     1,
+     1,
+     1
+    ],
+    "mass_rank": 0,
+    "massless": 3
+   },
+   "agree": true
+  },
+  {
+   "n": 2,
+   "way1": {
+    "mass_rank": 8,
+    "orbit_rank": 4,
+    "independent": true,
+    "massless_chiral_multiplets": 0
+   },
+   "way2_recombined_index": 0,
+   "way2_massless_pred": 0,
+   "junction": {
+    "anomalies": [
+     0,
+     0,
+     0
+    ],
+    "index_per_pair": [
+     1,
+     1,
+     1
+    ],
+    "mass_rank": 0,
+    "massless": 12
+   },
+   "agree": true
+  },
+  {
+   "n": 3,
+   "way1": {
+    "mass_rank": 18,
+    "orbit_rank": 9,
+    "independent": true,
+    "massless_chiral_multiplets": 0
+   },
+   "way2_recombined_index": 0,
+   "way2_massless_pred": 0,
+   "junction": {
+    "anomalies": [
+     0,
+     0,
+     0
+    ],
+    "index_per_pair": [
+     1,
+     1,
+     1
+    ],
+    "mass_rank": 0,
+    "massless": 27
+   },
+   "agree": true
+  },
+  {
+   "n": 4,
+   "way1": {
+    "mass_rank": 32,
+    "orbit_rank": 16,
+    "independent": true,
+    "massless_chiral_multiplets": 0
+   },
+   "way2_recombined_index": 0,
+   "way2_massless_pred": 0,
+   "junction": {
+    "anomalies": [
+     0,
+     0,
+     0
+    ],
+    "index_per_pair": [
+     1,
+     1,
+     1
+    ],
+    "mass_rank": 0,
+    "massless": 48
+   },
+   "agree": true
+  },
+  {
+   "n": 5,
+   "way1": {
+    "mass_rank": 50,
+    "orbit_rank": 25,
+    "independent": true,
+    "massless_chiral_multiplets": 0
+   },
+   "way2_recombined_index": 0,
+   "way2_massless_pred": 0,
+   "junction": {
+    "anomalies": [
+     0,
+     0,
+     0
+    ],
+    "index_per_pair": [
+     1,
+     1,
+     1
+    ],
+    "mass_rank": 0,
+    "massless": 75
+   },
+   "agree": true
+  }
+ ],
+ "C2": [
+  {
+   "mass_rank": 0,
+   "massless": 2,
+   "expected": 2
+  },
+  {
+   "mass_rank": 0,
+   "massless": 8,
+   "expected": 8
+  },
+  {
+   "mass_rank": 0,
+   "massless": 18,
+   "expected": 18
+  },
+  {
+   "mass_rank": 0,
+   "massless": 32,
+   "expected": 32
+  },
+  {
+   "mass_rank": 0,
+   "massless": 50,
+   "expected": 50
+  }
+ ],
+ "Q2": {
+  "PIP_equals_minus_I": true,
+  "W_antiholomorphic_max_err": 2.808666774861361e-15,
+  "fixes_X23_branch": true,
+  "swaps_X12_X31_branches": true,
+  "sigma_involution": true
+ },
+ "Q3": [
+  {
+   "n": 1,
+   "anomaly": [
+    1,
+    -1
+   ],
+   "nonzero": true,
+   "recombined_chiral_index": 0
+  },
+  {
+   "n": 2,
+   "anomaly": [
+    2,
+    -2
+   ],
+   "nonzero": true,
+   "recombined_chiral_index": 0
+  },
+  {
+   "n": 3,
+   "anomaly": [
+    3,
+    -3
+   ],
+   "nonzero": true,
+   "recombined_chiral_index": 0
+  },
+  {
+   "n": 4,
+   "anomaly": [
+    4,
+    -4
+   ],
+   "nonzero": true,
+   "recombined_chiral_index": 0
+  },
+  {
+   "n": 5,
+   "anomaly": [
+    5,
+    -5
+   ],
+   "nonzero": true,
+   "recombined_chiral_index": 0
+  }
+ ],
+ "controls": {
+  "C1": true,
+  "C2": true,
+  "C3": true
+ },
+ "P1": true,
+ "P2": true,
+ "verdict": {
+  "Q1": "MATTER_AT_JUNCTION_ONLY",
+  "Q2": "MIRROR_IS_SYMMETRY",
+  "Q3": "NONE_REMAINING"
+ },
+ "significant": false
+}
