@@ -1033,3 +1033,20 @@ Questions, controls and rules were committed before any code.
 6. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
+
+## Update, doc 158: the leftover doors of docs 131–133 in the orbifold model (December 2026)
+
+**What was asked.** Docs 131–133 left four things open in the explicit compact model: the periods we had not used, whether the triangle membrane instanton is rigid, how to fix the other two brane moduli, and what happens when the matter fields get vevs. Questions, controls, predictions and rules were committed before any code. (Numbered 158 because 156 and 157 were taken while this was being written.)
+
+**What came out.**
+- **The unused periods do not matter for the volume.** The three mixed periods leave the volume unchanged along the slice we used, checked two ways, so that slice is a consistent truncation. The twisted periods beyond the orbifold point need a resolution we have not built (parked).
+- **The triangle itself is rigid.** Its three corners are pinned by the planes, so the planar triangle has no moduli. A full zero-mode count on the lifted 3-sphere was not done (parked).
+- **The other two brane moduli can be fixed.** With a flux mass on only one brane modulus, the other two stay flat; with a flux mass on each, all three are fixed at zero. Adding the untwisted flux removes doc 133's runaway.
+- **Matter vevs: one toy-level lead.** If the triangle coupling is summed over all its images, a zero of a theta function gives supersymmetric points with a matter vev, exactly at the half-period position x = −1. This holds in global supersymmetry only. It did not appear in the supergravity toy we tested.
+
+**Verdict.** Mostly negatives and parked pieces, plus one toy-level lead at x = −1 that rests on stated assumptions. **Not significant.**
+
+**Open doors after doc 158:**
+1. The resolved geometry: twisted periods and the full zero-mode count.
+2. Whether the x = −1 matter-vev points survive with dynamical moduli in supergravity; re-read the image-sum prefactors.
+3. The doc 125 fourth point stays **parked, not closed**.
