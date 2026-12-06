@@ -106,3 +106,7 @@ The §4 boundary terms on the brane tubes were checked in doc 151 on the exact f
 ## Addendum (doc 156, add-only)
 
 Doc 156 checked **both** integrations by parts of KL Lemma 4.75 (eq. 145 and eq. 147) term by term on R³ × Taub-NUT. On the brane tubes every term fades (slopes −1 and −3 in the form sector built on Taub-NUT's one square-integrable harmonic 2-form F, and an exponent ≤ −9 for the scalar sector), so the tubes add nothing. But in the F-sector the lemma's decay hypothesis fails on the bulk of the end for any deformation whose dX has an F-component: that part fades only like 1/D along the brane, and its boundary term grows or tends to a constant. So §4 needs one extra condition (no F-component, equivalently zero tail charge). Whether the actual deformation satisfies it was not computed. SURVIVES-CONDITIONAL is unchanged. See doc 156.
+
+## Addendum (doc 157, add-only)
+
+Doc 157 checked the extra condition from doc 156 against this doc's actual order-ε deformation. ξ has no F-part, and the F-torsion of the bending form a_i dt^i∧F is exactly (div a) dt₁₂₃∧F, which the §2 bending equation cancels (the zero is by construction). The bending's tail has zero monopole charge and is a dipole 1/r tail in Λ³₂₇. So the condition holds at order ε; order ε² is open (it needs the second-order fields). SURVIVES-CONDITIONAL is unchanged. See doc 157.

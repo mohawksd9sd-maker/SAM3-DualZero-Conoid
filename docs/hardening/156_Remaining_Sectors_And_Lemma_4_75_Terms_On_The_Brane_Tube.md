@@ -110,3 +110,9 @@ So a **single** term carries the whole boundary integral: (cF)∧(cF)∧dt₁₂
 5. The doc 125 fourth point stays **parked, not closed**.
 
 Negatives here mean **not found within the tested framework**, never "impossible".
+
+---
+
+## Addendum (doc 157, add-only)
+
+Open door 1 was run in doc 157. The obstruction element ξ has no F-part (it is pure Λ²₇, F is pure Λ²₁₄). The F-part of dX is the F-component of the torsion, and for a bending form a_i dt^i∧F that torsion is exactly (div a) dt₁₂₃∧F. Doc 122's order-ε bending cancels it by its own equation, and the actual bending's tail has zero monopole charge: it is a dipole 1/r tail in Λ³₂₇, which does not feed f or X. So the extra condition of this doc holds at order ε. Order ε² is open (it needs h₂), and the cross terms between the F-sector 4-form and the non-F parts of dX were not checked. See doc 157.
