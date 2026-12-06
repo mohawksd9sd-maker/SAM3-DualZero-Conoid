@@ -71,6 +71,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 161 | Doc 157 open door 2, first committed locally as doc 158 (before any code) and renumbered because 158–160 were taken; criteria on this branch at facbaf2. F×non-F cross terms of both Lemma 4.75 integrations by parts, and the linear coupling of the F-sector with the parallel sectors. (cF)∧β∧dt₁₂₃ = −c ⟨F,β⟩ vol (3e-12); this term vanishes iff β is orthogonal to F. The Hodge Laplacian and the linearised torsion do not mix sectors (Θ' linearity 5e-12; F-component of dΘ'(parallel) is 3e-9 of the F-sector size; wrong controls fail). Every tested mixed boundary term vanishes as R→∞ (Schwartz already 0 at R=10; harmonic tail slopes −2.0 to −3.0; dipole 4-form against that tail −5.8), on the tubes and the rest; a control with an F-component grows like R² (Stokes 9e-7). Order ε² was not started. | CROSS_TERMS_VANISH_NO_LINEAR_MIXING: at order ε, Lemma 4.75's mixed boundary terms vanish in the tested face model; no linear mixing; docs 121–122 stay conditional; not significant |
 | 162 | The p+q = 12 sectors of C(CP³), pre-registered (0b52ab6) before code. All seven built (dims 455–2415) and tested two ways with controls. H holds in all seven (no grey call), and every root obeys (λ+3)(λ+4) = Casimir. The predicted integer roots are present: 13 in (4,8) (reached type) and 12 in (6,6), nothing extra. In (4,8) the excess at 13 is 3 (both ways, genuine 3, not gauge), not the 1 the registered CONFIRMED wording needs, so **no registered outcome label applies** (not relabelled). Disclosed: the first lean builder overflowed (noise columns) and was fixed with a relative threshold. | not constructed, not disproven |
 | 162 (addendum 1, POST_HOC) | Why the excess is 3 (pre-registered ff723c3; doc 162's verdict is unchanged). Not an artifact, a semisimple triple (three independent simple zeros). It is not specific to order 13: the excess is 3 at both formula roots of all 10 sectors with full-fibre Hom dimensions [1,6,15,20,15,6] and 0 or 1 elsewhere (28 sectors, two ways), so it follows the Hom-space size. The registered symmetry detector failed its own planted control, so no symmetry is claimed. As the source sees it: (4,8) 3 U(2)-invariant and 3 swap-even; (6,6) 3 invariant, 0 swap-even. | not constructed, not disproven |
+| 163 | Doc 162 follow-up, pre-registered (6b98502) before any code. (A) The excess-count rule, written down in advance, holds on all 10 new sectors with p+q ≥ 14: e = 3 at both roots in the three full-fibre sectors (12,2), (14,2), (10,4), and e = 1 at both roots in the other seven, including the predicted integer roots 24 in (0,18) and 17 in (2,12); two ways, controls passing, no grey call; (14,4) remains NOT_FEASIBLE as registered. (B) An explicit-group irrep detector, which first passed its planted controls (including the no-symmetry control that failed in doc 162a1), gives NO_SYMMETRY on (4,8) at 13 and (6,6) at 12: no candidate other than the identity preserved the pencil. A 3-fold symmetry was not found within this candidate set; other hidden symmetries are not excluded. (C) ALL_3_REAL in both sectors, both ways (real dimension 3), so a real source can use all 3 modes. Doc 162's verdict and doc 162a1's POST_HOC status are unchanged. | not constructed, not disproven |
 
 ## What was ruled out
 
@@ -1143,6 +1144,25 @@ Questions, controls and rules were committed before any code.
 1. Order 6 and beyond (needs irreps up to (12,12) and more memory); the other flag-cone modes listed after the original doc 145.
 2. The finite-circle three-brane (ALC) solve: paid, only with Shawn's approval.
 3. Everything listed after docs 148, 150, 153, 155, 156, 159, 160 and 161 stays open; door one's global solve is paid (ask first); doc 139 stays reserved. Doc 162 is separately pre-registered.
+4. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 163: the excess-count rule on new sectors, a working symmetry test, and the real 3 modes (December 2026)
+
+**What was asked.** Doc 162 addendum 1 had found, after the fact, that the excess 3 follows the size of the Hom space. This follow-up, pre-registered before any code, asked three things: whether that count-of-three rule holds on new, larger sectors; whether a new symmetry detector, one that has to pass planted controls first, finds a 3-fold symmetry of the resonance modes; and whether a real source can use all 3 modes.
+
+**What came out.**
+- **The advance test of the count-of-three rule holds.** All 10 new sectors (p+q ≥ 14) match the predicted excess, both ways: 3 where the fibre is full, 1 otherwise. The new integer roots 24 in (0,18) and 17 in (2,12) both have excess 1, as predicted. (14,4) was left unbuilt, as registered, for memory.
+- **A 3-fold symmetry was not found within the tested candidates.** The new detector correctly reads a planted multiplet and a planted pencil with no symmetry. On (4,8) and (6,6) only the identity passed. Other hidden symmetries are not excluded.
+- **The 3 modes are real.** Both ways give real dimension 3 in (4,8) and in (6,6). A real source can use all 3.
+
+**Verdict.** Part A PASS; part B NO_SYMMETRY (not found within the tested framework); part C ALL_3_REAL. Doc 162's verdict is unchanged. Not significant on its own.
+
+**Open doors after doc 163.**
+1. Why the excess is 3 (the rule is a tested pattern, not a proof); the unbuilt full-fibre integer-root sector (14,4).
+2. Symmetries outside the registered candidate set.
+3. Everything listed after docs 148, 150, 153, 155, 156, 159, 160, 161 and 162 stays open; door one's global solve is paid (ask first); doc 139 stays reserved.
 4. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
