@@ -2,6 +2,7 @@
 
 **Originator: Shawn Lee Dykes.** No company affiliation.
 **Last updated:** 5 December 2026 (America/Chicago). Some items below are still in progress. They are marked as such, and this page will be updated when they finish.
+**Update, 6 December 2026 (America/Chicago):** docs 151–162 and the finished level 5 of the three-brane test are added in [section 7](#7-update-of-6-december-2026-docs-151162-and-three-brane-level-5) at the end of this page. Where section 7 differs from an earlier status line above (for example "in progress", "queued" or "paused"), section 7 is newer.
 
 This page gathers every test and finding in one readable place. It adds nothing new and changes no result. Each verdict is copied from its own doc, and each doc remains the authority on its own result. The running status page, with more detail, is [`THREE_CONE_SHAPE_STATUS.md`](THREE_CONE_SHAPE_STATUS.md). If this summary and a doc ever disagree, the doc wins.
 
@@ -146,3 +147,84 @@ Suggested form: *Dykes, S. L. (2026). SAM3-DualZero-Conoid: three-cone G₂ test
 ---
 
 *Last updated 5 December 2026 (America/Chicago). In progress at this date: three-brane level 5 (doc 145, paused), the order-13 / condition H test (doc 146, queued), and the remaining small leftover tests. This page will be updated, add-only, as they finish.*
+
+---
+
+## 7. Update of 6 December 2026: docs 151–162 and three-brane level 5
+
+**Originator: Shawn Dykes.** This section is add-only. Nothing above it was changed except the one pointer line near the top. Every verdict below is copied from its own doc, and the doc wins if this page and a doc ever disagree. Negative results mean only "not found within the tested framework", never "impossible". All of this used free, local compute, and **nothing here is called significant**: no doc's pre-registered rule supports that word. The bottom line stays the same: *not constructed, not disproven.*
+
+### 7.1 What changed since the section above was written
+
+- **Three-brane level 5 (doc 145) is finished.** It now reads **SURVIVES_ORDER_5** (addendum 4). The earlier level-5 attempt was undecided, because one cross-check missed its rule by about one part in a hundred million. A rerun that was written down before it started, using extended-precision arithmetic with every tolerance unchanged, passed. A same-code rerun in ordinary precision still missed that one rule (1.8e-10 against 1e-10). That miss is reported, and by the pre-stated rule it does not override the extended-precision pass. This is still a local statement at the tip of the cone, through fifth order, with one mode switched on. It says nothing about whether the full finite-size three-brane shape exists.
+- **The order-13 test (doc 162) has run.** Details in 7.3. It was listed above as "queued".
+- **Condition H (doc 146)** has now been checked in 7 more sectors, 28 in all (the 21 earlier ones plus the seven with p + q = 12). It holds in all of them. It is still not proven in general.
+- **The far-region chain (docs 151, 156, 157, 161) narrowed the "if" under docs 121–122.** See 7.2. Docs 121 and 122 **stay conditional**.
+- Docs 146–150 are in the table in section 2 above and are not repeated here.
+
+### 7.2 The far-region chain: docs 151, 156, 157, 161
+
+**Why these were run.** Docs 121–122 count one spare adjustable setting (the "+1") for the three-brane collision. That count rests on an assumption about how all the leftover edge effects fade far from the branes (examined in doc 148). The four tests below chip away at that one assumption. They use a linear model, the space of one brane (Taub-NUT times three flat directions, called the "brane tube"), not the full G₂ equations.
+
+| Doc | Question | Verdict (registered label) | Plain words | Limits |
+|---|---|---|---|---|
+| **151** Two-speed fading test | Along a brane, fields fade at a different speed than away from it. Is there a consistent rule with two speeds that reproduces doc 121's count, and do doc 122's leftover boundary terms on the brane tubes vanish? | WINDOW_EXISTS_AND_TUBE_TERMS_VANISH | Yes in the model tested. The allowed fading speeds leave room for exactly the 3 rigid shifts per brane, 9 in all, which matches doc 121's count. The boundary terms on the tubes fade fast (rate −7.1 against −4.0) and add nothing in the limit. Two ways agree, and the controls fail as they must. | Linear model only. The two-speed theory for the full G₂ equations is not built. Docs 121–122 stay conditional. |
+| **156** Remaining sectors | Do all the other pieces of doc 122's argument fade fast too? | SLOW_SECTOR_FOUND_CONDITION_NEEDED | All but one do. The exception is a single pattern tied to the brane itself (the brane's own "gauge field", a harmonic 2-form on Taub-NUT). It fades only like 1/distance. Any field whose torsion carries that pattern leaves a boundary term that does not shrink. So doc 122 needs **one extra condition**: that pattern must be absent from the actual deformation (zero "tail charge"). | Whether the real deformation has that pattern was not computed here. A small remaining sector (the continuum part) was predicted to fade fast but not solved. |
+| **157** Does the real deformation carry it? | Does doc 122's actual deformation have that pattern? | F_PART_ZERO_AT_ORDER_EPS__HIGHER_ORDER_OPEN | At first order in the small parameter ε: no. The tail charge is zero, to about 1e-9 of a single-kink control. What is left is an ordinary dipole tail that fades normally. | Part of that zero holds by construction (it is doc 122's bending equation in another form), so it is a consistency check more than brand-new evidence. **Order ε² is undecided**, because the second-order fields have never been written down. |
+| **161** Cross terms | Do the slow pattern and the ordinary fields mix, so that a mixed boundary term could appear? | CROSS_TERMS_VANISH_NO_LINEAR_MIXING | No linear mixing. Every mixed boundary term vanishes far out, for both types of 4-form of the actual first-order bending. A control that does carry the slow pattern grows like R², so the test can see a problem. | First order only. Quadratic mixing, and order ε², were not computed. |
+
+**Effect on docs 121–122, in one sentence:** in the model tested, at first order, every edge effect that sat under the far-region "if" is now accounted for, but the full G₂ theory behind it and order ε² are still open, so both docs **stay conditional**.
+
+### 7.3 Doc 146's open door: order 13 (doc 162)
+
+**Why it was run.** Doc 146 proved that the rate-1 mode survives at every order *if* hypothesis H holds. It also noted, with a formula that was **not pre-registered**, (λ+3)(λ+4) = Casimir, that the next special order (a "resonance") after order 4 should appear at order 13, in the sector (4,8). A prediction made before computing is stronger than a fit made afterwards, so it was tested, with the criteria committed before any code.
+
+| Doc | Question | Verdict | Plain words |
+|---|---|---|---|
+| **162** The p + q = 12 sectors | Does H hold in all seven sectors with p + q = 12? Does the order-13 resonance appear in (4,8) as predicted? | **H holds in all seven sectors.** For the resonance: **no registered label applies.** It is **not** CONFIRMED. | The resonance **is found, exactly where predicted**: the root 13 in (4,8), to 1e-14, with the kernel jumping from 7 to 10 at 13 and not at 12, 12.37 or 13.37. Both ways agree, there is no grey rank call, and it is not pure gauge. **But** the registered CONFIRMED needed the multiplicity (the excess) to be 1, and it came out as 3, in both ways. MISSED needed 0, and UNDETERMINED needed a disagreement or a failed control, and none of these happened. So the pre-registered list has no label for "present, with multiplicity 3". It was not relabelled CONFIRMED after the fact. The second prediction also holds: the root 12 appears in (6,6), again with multiplicity 3, and (6,6) is not reached by swap-even sources. There are no other integer roots up to 60 in any sector, and all 14 finite roots match the formula to about 1e-14. |
+
+**Disclosed:** a builder fix was needed along the way (it is in the doc). **Pending:** the reason for multiplicity 3 is **not explained**. A small, free follow-up on that is running at the time of writing. A group of three in a setup built on three branes may have a simple reason, but nobody has checked yet, so no claim is made. The result stands as: location predicted correctly, multiplicity not predicted. H is still proven only through the sectors built, not in general.
+
+### 7.4 The fourth-point lead: doc 160 (with docs 158 and 159)
+
+The fourth special position (doc 125), which could turn a free ratio into a forced number, is still **parked, not closed**.
+
+| Doc | Question | Verdict | Plain words | Limits |
+|---|---|---|---|---|
+| **158** Leftover doors of docs 131–133 | Mixed periods, instanton rigidity, stabilising the brane positions, matter vevs | One toy-level positive: matter-vev supersymmetric points at x = −1, in global supersymmetry only. Everything else is a clean negative or parked. | With matter fields switched on and a sum over image triangles, supersymmetric points showed up exactly at the half-period spot x = −1, the point earlier docs found no way to select. In the supergravity model there was no such point. | Rests on assumptions: unit prefactor on every image, a sum taken from the literature but not re-read, fixed T. A **lead, not a result**. |
+| **159** Matter at the mirror-fixed branch | Does matter live at the mirror-fixed branch (doc 102's next step)? | MATTER_AT_JUNCTION_ONLY | In the doc 103 model, no chiral matter sits on the mirror-fixed branch (0 massless chiral fields for every size tested). Chirality sits at the three-way junction. So doc 102's two hopes do not coincide at one point in this family. The mirror is a symmetry of the quotient model. | Formalises doc 103 rather than finding something new. D-terms and the M-theory resolution are not modelled. |
+| **160** Why the x = −1 points vanish in supergravity | Why does doc 158's point disappear in the fuller model, and can it come back? | x = −1 returns only with **one tuned flux relation**, and is not selected over x = +1. | Two things break it: the position modulus was held fixed in the simple model, and in supergravity a matter vev at the zero forces the superpotential W to vanish too. With one tuned relation between two settings, x = −1 returns, but x = +1 appears alongside it. That relation is exactly what gives the model an extra symmetry. If something deeper forces that symmetry, x = −1 could still turn out to be forced. Nobody has checked that, or whether the relation can happen with whole-number settings. | **Tentative.** A planted-solution control failed as registered (0 of 6 recovered by coordinates; 4 of 6 by invariant quantities), so the pass rule was not met. Tuned only, not forced. **Parked, not closed.** |
+
+### 7.5 Small checks: docs 149, 150, 152, 153, 154, 155
+
+These are leftover doors from the audit. All were run as small free tests, and each is "not significant".
+
+| Doc | Question | Verdict | Plain words | What stays open |
+|---|---|---|---|---|
+| **149** Unequal sizes, Z₃ broken | See the table in section 2. | (as in section 2) | Equal sizes are forced in doc 114's toy. Unequal sizes appear only when the toy is loosened (reversed arm, flux-carrying core). | Whether that occurs in a real compact model. |
+| **150** Lower-symmetry classes | See the table in section 2. | (as in section 2) | Continuous classes empty, conditional on A1. Discrete classes parked. | A memory-heavy 7D computation, and a proof of A1. |
+| **152** Hidden brane in a different volume class | Does a hidden brane in another allowed class push on our brane's position? | NOT_FOUND_WITHIN_F152 | Across the 24 other allowed classes, no new force on our brane without matter vevs. | Matter vevs, N = 2-sector thresholds, fluxes, non-factorizable branes, K-theory constraints. |
+| **153** Periodic K-flux branches, orbifolds, N = 2 sectors | Is the half-period position special on any flux branch, and can mixed moduli couple to our brane? | Q1 NOT_FOUND_WITHIN_F153; Q2 no coupling (parked); Q3 FOUND_WITHIN_TOY | Half-periods are never symmetric points on a flux branch. Mixed moduli do not couple to our brane. In a toy with an N = 2 sector, half-periods (and Z₃ points on a hexagonal torus) are supersymmetric positions, but that toy was never built as a consistent orbifold. | A consistent orbifold with those features is the concrete next test for the fourth point. |
+| **154** Symmetry breaking and the second-order block | Can breaking the symmetry, or deforming the links, remove the second-order block? Can a finite-circle annulus cancel it? | Q1 OBSTRUCTED_FOR_ALL_TESTED; Q2 NOT_FOUND_WITHIN_SELECTION_RULE_UP_TO_RATE_11 | All tested deformations stay blocked at second order. No rate-and-representation pair up to rate 11 could cancel the block. | Rates above 11, an actual finite-circle metric, other singularity models, the global compact background. |
+| **155** Interactions at order ε² and ε³ | Does moving the branes produce an interaction that could pin the +1 knob? | No interaction found through O(ε²) or in the bending part of O(ε³). The h₂ part of O(ε³) is parked. | Through second order the only effect is a regulator (cut-off) term. At third order the bending term depends on the cut-off and is exactly zero for a cut-off that moves with the branes. | The second-order equations with planar brane sources are not written anywhere, so the h₂ part was not attempted and nothing is claimed about it. |
+
+### 7.6 Doc 145 and the other updated statuses, in short
+
+| Item | Earlier status on this page | Status now |
+|---|---|---|
+| Three-brane flag cone, symmetric mode at rate ≈ 2.179 (doc 145) | SURVIVES_ORDER_4; level 5 in progress, paused | **SURVIVES_ORDER_5** (addendum 4), no logs, local formal expansion at the tip only |
+| Condition H and order 13 (doc 146) | Open door 2, queued | H checked in 28 sectors, holds in all. Order-13 resonance found where predicted, multiplicity 3, no registered label. Multiplicity follow-up pending |
+| Far-region assumption under docs 121–122 (doc 148) | Sharpened but conditional | Docs 151, 156, 157, 161 narrow it at first order in ε. Still conditional |
+| Small leftover tests (docs 149–150, 152–155, 158–159) | Listed as open | Run. All "not found within the tested framework", or parked, as above |
+| Fourth point (doc 125) | Parked | Still parked. Doc 160: x = −1 only with a tuned relation |
+
+### 7.7 What is still open after this update
+
+1. **The full-shape (global ALC) solve (door one)**: the only test that could show the shape exists beyond the tip. **On hold; not run.**
+2. **The reason for multiplicity 3 in doc 162**: follow-up running, not yet explained. A general proof of H, or of the root formula, is also still missing.
+3. **Order ε² in the far-region chain**, and the full G₂ version of the two-speed theory.
+4. **Other tip modes switched on together** with the rate-1 mode, and the rest of the three-brane list (orders 6 and up, the other modes).
+5. **The smooth, resolved compact G₂ (door three)**, **door two leftovers (138b)**, and a higher-resolution retry of doc 143's free trial.
+6. **The fourth point**, including whether the tuned relation of doc 160 can be forced.
+
+*Last updated 6 December 2026 (America/Chicago). Originator: Shawn Dykes.*
