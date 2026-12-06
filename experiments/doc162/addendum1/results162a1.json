@@ -1,0 +1,2611 @@
+{
+ "planted_controls": {
+  "A": {
+   "genuine_dim": 3,
+   "E2": {
+    "commutant_dim": 729,
+    "algebra_dim": 9,
+    "max_commutator": 0.002765117535348042,
+    "leak": 1.6305441552024735e-12,
+    "outcome": "NONABELIAN"
+   },
+   "E6": {
+    "values": [
+     [
+      0.00021143179706376773,
+      0.0002114317970637713,
+      0.00021143179706384978
+     ],
+     [
+      2.147380770482051e-05,
+      2.1473807704883777e-05,
+      2.1473807704885362e-05
+     ],
+     [
+      2.150714475391307e-06,
+      2.150714475391602e-06,
+      2.150714475478636e-06
+     ]
+    ],
+    "exponents": [
+     0.9993263016039003,
+     0.9993263016051204,
+     0.9993263015875776
+    ],
+    "outcome": "SEMISIMPLE_TRIPLE"
+   }
+  },
+  "B": {
+   "genuine_dim": 3,
+   "E2": {
+    "commutant_dim": 82,
+    "algebra_dim": 9,
+    "max_commutator": 0.018149915326897855,
+    "leak": 5.341029097281743e-14,
+    "outcome": "NONABELIAN"
+   },
+   "E6": {
+    "values": [
+     [
+      0.00035227921371046235,
+      0.0021740266766532065,
+      0.00360831027055209
+     ],
+     [
+      3.730819499121807e-05,
+      0.00021958486697637886,
+      0.0003610033050728
+     ],
+     [
+      3.7508460420225523e-06,
+      2.198005199083137e-05,
+      3.610169450896863e-05
+     ]
+    ],
+    "exponents": [
+     0.9976749995578005,
+     0.9995736913941087,
+     0.9999835910860778
+    ],
+    "outcome": "SEMISIMPLE_TRIPLE"
+   }
+  },
+  "C": {
+   "genuine_dim": 3,
+   "E2": {
+    "commutant_dim": 49,
+    "algebra_dim": 7,
+    "max_commutator": 0.058573795643176996,
+    "leak": 8.59410278595531e-14,
+    "outcome": "NONABELIAN"
+   },
+   "E6": {
+    "values": [
+     [
+      2.901721812503504e-06,
+      3.085939661444197e-05,
+      0.0068403381358296406
+     ],
+     [
+      2.9228077555356272e-08,
+      3.083765169152363e-07,
+      0.0006898378975657919
+     ],
+     [
+      2.924912363199302e-10,
+      3.0834942850475906e-09,
+      6.904116607859844e-05
+     ]
+    ],
+    "exponents": [
+     1.99968739285882,
+     2.0000381509722063,
+     0.9996389316507381
+    ],
+    "outcome": "JORDAN_LINKED"
+   }
+  },
+  "pass": false
+ },
+ "sectors": {
+  "(4, 8)": {
+   "E1": {
+    "way1": {
+     "kernel": 10,
+     "kth_largest_zero": 9.123774864492693e-16,
+     "next": 0.4165606188668512,
+     "gap": 456566087012947.25
+    },
+    "way2": {
+     "kernel": 10,
+     "kth_largest_zero": 8.498760438020521e-16,
+     "next": 0.4165606188668512,
+     "gap": 490142794240090.3
+    },
+    "outcome": "RULED_OUT"
+   },
+   "genuine_dim": 3,
+   "gauge_rank": 7,
+   "kernel": 10,
+   "teeth_kernel_at_shift": 7,
+   "E2": {
+    "commutant_dim": 1362,
+    "algebra_dim": 9,
+    "max_commutator": 0.0042006801425322465,
+    "leak": 5.511185811875313e-15,
+    "outcome": "NONABELIAN"
+   },
+   "E3": {
+    "blocks": {
+     "(-4.0, 16.0)": [
+      0.22730427467269548,
+      1
+     ],
+     "(-3.0, 12.0)": [
+      0.4744695964510206,
+      2
+     ],
+     "(-2.0, 4.0)": [
+      5.513547159236883e-32,
+      2
+     ],
+     "(-2.0, 12.0)": [
+      0.2852550957814114,
+      3
+     ],
+     "(-1.0, 4.0)": [
+      0.26016790227316533,
+      6
+     ],
+     "(0.0, 0.0)": [
+      0.29739177231437286,
+      4
+     ],
+     "(0.0, 8.0)": [
+      0.2082144893290403,
+      3
+     ],
+     "(1.0, 4.0)": [
+      0.2601679022731653,
+      6
+     ],
+     "(2.0, 4.0)": [
+      9.435927244625418e-32,
+      2
+     ],
+     "(2.0, 12.0)": [
+      0.28525509578141106,
+      3
+     ],
+     "(3.0, 12.0)": [
+      0.4744695964510206,
+      2
+     ],
+     "(4.0, 16.0)": [
+      0.22730427467269562,
+      1
+     ]
+    },
+    "top_block": "(-3.0, 12.0)",
+    "top_weight_frac": 0.15815653215034028,
+    "top_block_dim": 2,
+    "n_blocks_with_weight": 10,
+    "outcome": "RULED_OUT"
+   },
+   "E5": {
+    "D3": {
+     "at_root": 15,
+     "at_shift": 15,
+     "jump": 0
+    },
+    "D4Theta": {
+     "at_root": 20,
+     "at_shift": 20,
+     "jump": 0
+    },
+    "M": {
+     "at_root": 10,
+     "at_shift": 7,
+     "jump": 3
+    },
+    "outcome": "INTERSECTION_ONLY"
+   },
+   "E6": {
+    "way1": {
+     "values": [
+      [
+       0.00028656807215939024,
+       0.0002865680721594343,
+       0.0002865680721599522
+      ],
+      [
+       2.866462171700448e-05,
+       2.8664621717117586e-05,
+       2.8664621717753182e-05
+      ],
+      [
+       2.866540322268043e-06,
+       2.8665403223750255e-06,
+       2.8665403228733582e-06
+      ]
+     ],
+     "exponents": [
+      0.9999881596562005,
+      0.9999881596417057,
+      0.9999881595758359
+     ],
+     "outcome": "SEMISIMPLE_TRIPLE"
+    },
+    "way2": {
+     "values": [
+      [
+       0.0002865680721593345,
+       0.00028656807215940894,
+       0.0002865680721600312
+      ],
+      [
+       2.866462171705683e-05,
+       2.8664621717138186e-05,
+       2.8664621717789134e-05
+      ],
+      [
+       2.8665403223511023e-06,
+       2.8665403224336944e-06,
+       2.866540323082149e-06
+      ]
+     ],
+     "exponents": [
+      0.9999881596444097,
+      0.9999881596331293,
+      0.9999881595447477
+     ],
+     "outcome": "SEMISIMPLE_TRIPLE"
+    }
+   },
+   "E7_way1": {
+    "N_dim": 1,
+    "swap": [
+     1,
+     1
+    ],
+    "base_rank_genuine": 2,
+    "base_rank_gauge": 4,
+    "base_rank_joint": 5,
+    "hom_rank_genuine": 3,
+    "S_inv": 3,
+    "S_even": 3
+   }
+  },
+  "(6, 6)": {
+   "E1": {
+    "way1": {
+     "kernel": 10,
+     "kth_largest_zero": 6.650015522312735e-16,
+     "next": 0.4129405032061916,
+     "gap": 620961713278196.2
+    },
+    "way2": {
+     "kernel": 10,
+     "kth_largest_zero": 6.013362085953025e-16,
+     "next": 0.4129405032061917,
+     "gap": 686704870426486.1
+    },
+    "outcome": "RULED_OUT"
+   },
+   "genuine_dim": 3,
+   "gauge_rank": 7,
+   "kernel": 10,
+   "teeth_kernel_at_shift": 7,
+   "E2": {
+    "commutant_dim": 1362,
+    "algebra_dim": 9,
+    "max_commutator": 0.005963361887979654,
+    "leak": 3.326202828047112e-15,
+    "outcome": "NONABELIAN"
+   },
+   "E3": {
+    "blocks": {
+     "(-4.0, 16.0)": [
+      0.17680263520670988,
+      1
+     ],
+     "(-3.0, 12.0)": [
+      0.43685516520830653,
+      2
+     ],
+     "(-2.0, 4.0)": [
+      1.7210051805499473e-31,
+      2
+     ],
+     "(-2.0, 12.0)": [
+      0.32527970049192445,
+      3
+     ],
+     "(-1.0, 4.0)": [
+      0.2721112126884623,
+      6
+     ],
+     "(0.0, 0.0)": [
+      0.224631056549562,
+      4
+     ],
+     "(-0.0, 8.0)": [
+      0.3532715162596319,
+      3
+     ],
+     "(1.0, 4.0)": [
+      0.2721112126884623,
+      6
+     ],
+     "(2.0, 4.0)": [
+      1.1553424752186595e-31,
+      2
+     ],
+     "(2.0, 12.0)": [
+      0.3252797004919244,
+      3
+     ],
+     "(3.0, 12.0)": [
+      0.4368551652083065,
+      2
+     ],
+     "(4.0, 16.0)": [
+      0.17680263520670966,
+      1
+     ]
+    },
+    "top_block": "(-3.0, 12.0)",
+    "top_weight_frac": 0.14561838840276883,
+    "top_block_dim": 2,
+    "n_blocks_with_weight": 10,
+    "outcome": "RULED_OUT"
+   },
+   "E5": {
+    "D3": {
+     "at_root": 15,
+     "at_shift": 15,
+     "jump": 0
+    },
+    "D4Theta": {
+     "at_root": 20,
+     "at_shift": 20,
+     "jump": 0
+    },
+    "M": {
+     "at_root": 10,
+     "at_shift": 7,
+     "jump": 3
+    },
+    "outcome": "INTERSECTION_ONLY"
+   },
+   "E6": {
+    "way1": {
+     "values": [
+      [
+       0.000305266685029157,
+       0.00030526668502954855,
+       0.0003052666850298629
+      ],
+      [
+       3.05354804747516e-05,
+       3.053548047512982e-05,
+       3.05354804753279e-05
+      ],
+      [
+       3.053636171267493e-06,
+       3.053636171593302e-06,
+       3.0536361719201394e-06
+      ]
+     ],
+     "exponents": [
+      0.9999874666702799,
+      0.999987466629322,
+      0.9999874665856557
+     ],
+     "outcome": "SEMISIMPLE_TRIPLE"
+    },
+    "way2": {
+     "values": [
+      [
+       0.00030526668502917076,
+       0.00030526668502953505,
+       0.00030526668502984757
+      ],
+      [
+       3.053548047464383e-05,
+       3.053548047500651e-05,
+       3.053548047531925e-05
+      ],
+      [
+       3.0536361712210255e-06,
+       3.053636171583343e-06,
+       3.053636171896089e-06
+      ]
+     ],
+     "exponents": [
+      0.9999874666753559,
+      0.9999874666289845,
+      0.9999874665889532
+     ],
+     "outcome": "SEMISIMPLE_TRIPLE"
+    }
+   },
+   "E7_way1": {
+    "N_dim": 1,
+    "swap": [
+     1,
+     0
+    ],
+    "base_rank_genuine": 2,
+    "base_rank_gauge": 4,
+    "base_rank_joint": 5,
+    "hom_rank_genuine": 3,
+    "S_inv": 3,
+    "S_even": 0
+   }
+  },
+  "(0, 2)": {
+   "E1": {
+    "way1": {
+     "kernel": 4,
+     "kth_largest_zero": 6.07146991936299e-16,
+     "next": 0.3565260777713018,
+     "gap": 587215423128882.1
+    },
+    "way2": {
+     "kernel": 4,
+     "kth_largest_zero": 5.473819101483399e-16,
+     "next": 0.35652607777130185,
+     "gap": 651329667936384.1
+    },
+    "outcome": "RULED_OUT"
+   },
+   "genuine_dim": 1,
+   "gauge_rank": 3,
+   "kernel": 4,
+   "teeth_kernel_at_shift": 3,
+   "E2": {
+    "commutant_dim": 182,
+    "algebra_dim": 1,
+    "max_commutator": 0.0,
+    "leak": 4.7380423892811745e-16,
+    "outcome": "NONE"
+   },
+   "E3": {
+    "blocks": {
+     "(-2.0, 12.0)": [
+      0.03968253968253972,
+      1
+     ],
+     "(-1.0, 4.0)": [
+      0.2380952380952382,
+      3
+     ],
+     "(0.0, 0.0)": [
+      0.2857142857142857,
+      4
+     ],
+     "(0.0, 8.0)": [
+      0.15873015873015878,
+      1
+     ],
+     "(1.0, 4.0)": [
+      0.23809523809523808,
+      3
+     ],
+     "(2.0, 12.0)": [
+      0.03968253968253968,
+      1
+     ]
+    },
+    "top_block": "(0.0, 0.0)",
+    "top_weight_frac": 0.28571428571428564,
+    "top_block_dim": 4,
+    "n_blocks_with_weight": 6,
+    "outcome": "RULED_OUT"
+   },
+   "E5": {
+    "D3": {
+     "at_root": 5,
+     "at_shift": 5,
+     "jump": 0
+    },
+    "D4Theta": {
+     "at_root": 8,
+     "at_shift": 8,
+     "jump": 0
+    },
+    "M": {
+     "at_root": 4,
+     "at_shift": 3,
+     "jump": 1
+    },
+    "outcome": "INTERSECTION_ONLY"
+   },
+   "E6": {
+    "way1": {
+     "values": [
+      [
+       0.0009270401612499735
+      ],
+      [
+       9.276582930101146e-05
+      ],
+      [
+       9.27720095786203e-06
+      ]
+     ],
+     "exponents": [
+      0.9999710672445109
+     ],
+     "outcome": "SEMISIMPLE_TRIPLE"
+    },
+    "way2": {
+     "values": [
+      [
+       0.0009270401612500532
+      ],
+      [
+       9.276582930103375e-05
+      ],
+      [
+       9.27720095789658e-06
+      ]
+     ],
+     "exponents": [
+      0.9999710672429979
+     ],
+     "outcome": "SEMISIMPLE_TRIPLE"
+    }
+   },
+   "E7_way1": {
+    "N_dim": 1,
+    "swap": [
+     1,
+     1
+    ],
+    "base_rank_genuine": 1,
+    "base_rank_gauge": 3,
+    "base_rank_joint": 4,
+    "hom_rank_genuine": 1,
+    "S_inv": 1,
+    "S_even": 1
+   }
+  },
+  "(0, 4)": {
+   "E1": {
+    "way1": {
+     "kernel": 4,
+     "kth_largest_zero": 4.744166155067565e-16,
+     "next": 0.49618389728168977,
+     "gap": 1045882207881109.2
+    },
+    "way2": {
+     "kernel": 4,
+     "kth_largest_zero": 4.228444938099666e-16,
+     "next": 0.49618389728169,
+     "gap": 1173442966729710.8
+    },
+    "outcome": "RULED_OUT"
+   },
+   "genuine_dim": 1,
+   "gauge_rank": 3,
+   "kernel": 4,
+   "teeth_kernel_at_shift": 3,
+   "E2": {
+    "commutant_dim": 182,
+    "algebra_dim": 1,
+    "max_commutator": 0.0,
+    "leak": 1.1716966407146854e-15,
+    "outcome": "NONE"
+   },
+   "E3": {
+    "blocks": {
+     "(-2.0, 12.0)": [
+      0.010666666666666717,
+      1
+     ],
+     "(-1.0, 4.0)": [
+      0.2560000000000001,
+      3
+     ],
+     "(0.0, 0.0)": [
+      0.3359999999999995,
+      4
+     ],
+     "(-0.0, 8.0)": [
+      0.1306666666666668,
+      1
+     ],
+     "(1.0, 4.0)": [
+      0.25599999999999995,
+      3
+     ],
+     "(2.0, 12.0)": [
+      0.01066666666666674,
+      1
+     ]
+    },
+    "top_block": "(0.0, 0.0)",
+    "top_weight_frac": 0.3359999999999996,
+    "top_block_dim": 4,
+    "n_blocks_with_weight": 6,
+    "outcome": "RULED_OUT"
+   },
+   "E5": {
+    "D3": {
+     "at_root": 5,
+     "at_shift": 5,
+     "jump": 0
+    },
+    "D4Theta": {
+     "at_root": 8,
+     "at_shift": 8,
+     "jump": 0
+    },
+    "M": {
+     "at_root": 4,
+     "at_shift": 3,
+     "jump": 1
+    },
+    "outcome": "INTERSECTION_ONLY"
+   },
+   "E6": {
+    "way1": {
+     "values": [
+      [
+       0.0006068388872103032
+      ],
+      [
+       6.071321455085584e-05
+      ],
+      [
+       6.071614727228862e-06
+      ]
+     ],
+     "exponents": [
+      0.9999790221291401
+     ],
+     "outcome": "SEMISIMPLE_TRIPLE"
+    },
+    "way2": {
+     "values": [
+      [
+       0.0006068388872103022
+      ],
+      [
+       6.071321455086262e-05
+      ],
+      [
+       6.071614727166916e-06
+      ]
+     ],
+     "exponents": [
+      0.9999790221336194
+     ],
+     "outcome": "SEMISIMPLE_TRIPLE"
+    }
+   },
+   "E7_way1": {
+    "N_dim": 1,
+    "swap": [
+     1,
+     1
+    ],
+    "base_rank_genuine": 1,
+    "base_rank_gauge": 3,
+    "base_rank_joint": 4,
+    "hom_rank_genuine": 1,
+    "S_inv": 1,
+    "S_even": 1
+   }
+  }
+ },
+ "E7_way2": {
+  "(0, 4)": {
+   "N_dim": 1,
+   "swap_eig": [
+    0.9999999999999986,
+    -4.163336342344337e-17
+   ],
+   "saved_swap_consistent": true,
+   "ranks": {
+    "0": {
+     "n_hom": 1,
+     "rank": 1
+    },
+    "1": {
+     "n_hom": 2,
+     "rank": 2
+    },
+    "2": {
+     "n_hom": 5,
+     "rank": 5
+    },
+    "3": {
+     "n_hom": 8,
+     "rank": 8
+    },
+    "4": {
+     "n_hom": 5,
+     "rank": 5
+    },
+    "5": {
+     "n_hom": 2,
+     "rank": 2
+    }
+   },
+   "injective": true
+  },
+  "(2, 2)": {
+   "N_dim": 1,
+   "swap_eig": [
+    -0.9999999999999993,
+    -2.7755575615628914e-17
+   ],
+   "saved_swap_consistent": true,
+   "ranks": {
+    "0": {
+     "n_hom": 1,
+     "rank": 1
+    },
+    "1": {
+     "n_hom": 6,
+     "rank": 6
+    },
+    "2": {
+     "n_hom": 13,
+     "rank": 13
+    },
+    "3": {
+     "n_hom": 16,
+     "rank": 16
+    },
+    "4": {
+     "n_hom": 13,
+     "rank": 13
+    },
+    "5": {
+     "n_hom": 6,
+     "rank": 6
+    }
+   },
+   "injective": true
+  },
+  "(4, 2)": {
+   "N_dim": 1,
+   "swap_eig": [
+    1.0000000000000007,
+    1.1796119636642288e-16
+   ],
+   "saved_swap_consistent": true,
+   "ranks": {
+    "0": {
+     "n_hom": 1,
+     "rank": 1
+    },
+    "1": {
+     "n_hom": 6,
+     "rank": 6
+    },
+    "2": {
+     "n_hom": 15,
+     "rank": 15
+    },
+    "3": {
+     "n_hom": 20,
+     "rank": 20
+    },
+    "4": {
+     "n_hom": 15,
+     "rank": 15
+    },
+    "5": {
+     "n_hom": 6,
+     "rank": 6
+    }
+   },
+   "injective": true
+  }
+ },
+ "E4_rows": [
+  {
+   "pq": [
+    0,
+    0
+   ],
+   "dim": 1,
+   "gauge_rank": 1,
+   "roots": [
+    {
+     "root": -3.0,
+     "excess1": 0,
+     "kernel_at_shift": 1,
+     "grey1": false,
+     "excess2": 0,
+     "grey2": false
+    },
+    {
+     "root": -4.0,
+     "excess1": 1,
+     "kernel_at_shift": 1,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    0,
+    2
+   ],
+   "dim": 14,
+   "gauge_rank": 3,
+   "roots": [
+    {
+     "root": 1.0,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -8.0,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    0,
+    4
+   ],
+   "dim": 55,
+   "gauge_rank": 3,
+   "roots": [
+    {
+     "root": 4.0,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -11.0,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    0,
+    6
+   ],
+   "dim": 140,
+   "gauge_rank": 3,
+   "roots": [
+    {
+     "root": 6.904326023342406,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -13.904326023342406,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    0,
+    8
+   ],
+   "dim": 285,
+   "gauge_rank": 3,
+   "roots": [
+    {
+     "root": 9.775918047351754,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -16.77591804735175,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    0,
+    10
+   ],
+   "dim": 506,
+   "gauge_rank": 3,
+   "roots": [
+    {
+     "root": 12.632265804901678,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -19.632265804901678,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    0,
+    12
+   ],
+   "dim": 819,
+   "gauge_rank": 3,
+   "roots": [
+    {
+     "root": 15.480252896102307,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -22.480252896102307,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    2,
+    0
+   ],
+   "dim": 10,
+   "gauge_rank": 5,
+   "roots": [
+    {
+     "root": 0.0,
+     "excess1": 0,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 0,
+     "grey2": false
+    },
+    {
+     "root": -7.0,
+     "excess1": 0,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 0,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    2,
+    2
+   ],
+   "dim": 81,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 2.84428877022476,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -9.844288770224761,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    2,
+    4
+   ],
+   "dim": 260,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 5.67877987534291,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -12.67877987534291,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    2,
+    6
+   ],
+   "dim": 595,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 8.510412149464313,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -15.510412149464313,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    2,
+    8
+   ],
+   "dim": 1134,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 11.34082207965583,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -18.34082207965583,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    2,
+    10
+   ],
+   "dim": 1925,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 14.170597047072292,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -21.17059704707229,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    4,
+    0
+   ],
+   "dim": 35,
+   "gauge_rank": 5,
+   "roots": [
+    {
+     "root": 2.1789083458002736,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -9.178908345800274,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    4,
+    2
+   ],
+   "dim": 220,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 4.761355820929152,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -11.761355820929152,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    4,
+    4
+   ],
+   "dim": 625,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 7.4658560997306544,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -14.465856099730654,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    4,
+    6
+   ],
+   "dim": 1330,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 10.220422734012244,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -17.220422734012246,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    4,
+    8
+   ],
+   "dim": 2415,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 13.0,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -20.0,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    6,
+    0
+   ],
+   "dim": 84,
+   "gauge_rank": 5,
+   "roots": [
+    {
+     "root": 4.262087348130012,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -11.262087348130013,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    6,
+    2
+   ],
+   "dim": 455,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 6.710288928331069,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -13.71028892833107,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    6,
+    4
+   ],
+   "dim": 1190,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 9.316005617976296,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -16.316005617976295,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    6,
+    6
+   ],
+   "dim": 2401,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 12.0,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -19.0,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    8,
+    0
+   ],
+   "dim": 165,
+   "gauge_rank": 5,
+   "roots": [
+    {
+     "root": 6.310708435174291,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -13.310708435174291,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    8,
+    2
+   ],
+   "dim": 810,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 8.675795661885921,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -15.675795661885921,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    8,
+    4
+   ],
+   "dim": 1995,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 11.205441169852742,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -18.20544116985274,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  },
+  {
+   "pq": [
+    10,
+    0
+   ],
+   "dim": 286,
+   "gauge_rank": 5,
+   "roots": [
+    {
+     "root": 8.34271928232701,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -15.34271928232701,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    10,
+    2
+   ],
+   "dim": 1309,
+   "gauge_rank": 7,
+   "roots": [
+    {
+     "root": 10.650971698084906,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    },
+    {
+     "root": -17.650971698084906,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    0
+   ]
+  },
+  {
+   "pq": [
+    12,
+    0
+   ],
+   "dim": 455,
+   "gauge_rank": 5,
+   "roots": [
+    {
+     "root": 10.365424623862047,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    },
+    {
+     "root": -17.365424623862047,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false
+    }
+   ],
+   "swap": [
+    1,
+    1
+   ]
+  }
+ ],
+ "summary": {
+  "originator": "Shawn Dykes",
+  "criteria_commit": "ff723c3",
+  "status": "POST_HOC",
+  "doc162_verdict_unchanged": true,
+  "planted_controls": {
+   "A_E2": "NONABELIAN",
+   "B_E2": "NONABELIAN",
+   "C_E2": "NONABELIAN",
+   "E6": [
+    "SEMISIMPLE_TRIPLE",
+    "SEMISIMPLE_TRIPLE",
+    "JORDAN_LINKED"
+   ],
+   "E6_ok": true,
+   "E2_B_ok": false
+  },
+  "E1": {
+   "(4, 8)": "RULED_OUT",
+   "(6, 6)": "RULED_OUT",
+   "(0, 2)": "RULED_OUT",
+   "(0, 4)": "RULED_OUT"
+  },
+  "E2": "UNDETERMINED_CONTROL_FAILED",
+  "E2_raw": {
+   "(4, 8)": {
+    "outcome": "NONABELIAN",
+    "algebra_dim": 9,
+    "commutant_dim": 1362
+   },
+   "(6, 6)": {
+    "outcome": "NONABELIAN",
+    "algebra_dim": 9,
+    "commutant_dim": 1362
+   },
+   "(0, 2)": {
+    "outcome": "NONE",
+    "algebra_dim": 1,
+    "commutant_dim": 182
+   },
+   "(0, 4)": {
+    "outcome": "NONE",
+    "algebra_dim": 1,
+    "commutant_dim": 182
+   }
+  },
+  "E3": {
+   "(4, 8)": "RULED_OUT",
+   "(6, 6)": "RULED_OUT",
+   "(0, 2)": "RULED_OUT",
+   "(0, 4)": "RULED_OUT"
+  },
+  "E4": {
+   "rule_found": "excess is 3 at BOTH formula roots of every sector whose Hom dims are the full fibre dims [1,6,15,20,15,6], and 0 or 1 in every other sector",
+   "matches_registered_UNIFORM_3": false,
+   "registered_label": "SECTOR_SPECIFIC",
+   "rule_holds_in_all_rows": true,
+   "grey_any": false,
+   "n_sectors": 28,
+   "saturated_sectors": [
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     10,
+     2
+    ]
+   ],
+   "n_saturated_roots": 20,
+   "non_saturated_excess_values": [
+    0,
+    1
+   ],
+   "table": [
+    {
+     "pq": [
+      0,
+      0
+     ],
+     "homs": [
+      1,
+      0,
+      2,
+      2,
+      2,
+      0
+     ],
+     "saturated": false,
+     "gauge_rank": 1,
+     "excess": [
+      0,
+      1
+     ],
+     "excess_way2": [
+      0,
+      1
+     ]
+    },
+    {
+     "pq": [
+      0,
+      2
+     ],
+     "homs": [
+      1,
+      2,
+      5,
+      8,
+      5,
+      2
+     ],
+     "saturated": false,
+     "gauge_rank": 3,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      0,
+      4
+     ],
+     "homs": [
+      1,
+      2,
+      5,
+      8,
+      5,
+      2
+     ],
+     "saturated": false,
+     "gauge_rank": 3,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      0,
+      6
+     ],
+     "homs": [
+      1,
+      2,
+      5,
+      8,
+      5,
+      2
+     ],
+     "saturated": false,
+     "gauge_rank": 3,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      0,
+      8
+     ],
+     "homs": [
+      1,
+      2,
+      5,
+      8,
+      5,
+      2
+     ],
+     "saturated": false,
+     "gauge_rank": 3,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      0,
+      10
+     ],
+     "homs": [
+      1,
+      2,
+      5,
+      8,
+      5,
+      2
+     ],
+     "saturated": false,
+     "gauge_rank": 3,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      0,
+      12
+     ],
+     "homs": [
+      1,
+      2,
+      5,
+      8,
+      5,
+      2
+     ],
+     "saturated": false,
+     "gauge_rank": 3,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      2,
+      0
+     ],
+     "homs": [
+      1,
+      4,
+      7,
+      8,
+      7,
+      4
+     ],
+     "saturated": false,
+     "gauge_rank": 5,
+     "excess": [
+      0,
+      0
+     ],
+     "excess_way2": [
+      0,
+      0
+     ]
+    },
+    {
+     "pq": [
+      2,
+      2
+     ],
+     "homs": [
+      1,
+      6,
+      13,
+      16,
+      13,
+      6
+     ],
+     "saturated": false,
+     "gauge_rank": 7,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      2,
+      4
+     ],
+     "homs": [
+      1,
+      6,
+      13,
+      16,
+      13,
+      6
+     ],
+     "saturated": false,
+     "gauge_rank": 7,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      2,
+      6
+     ],
+     "homs": [
+      1,
+      6,
+      13,
+      16,
+      13,
+      6
+     ],
+     "saturated": false,
+     "gauge_rank": 7,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      2,
+      8
+     ],
+     "homs": [
+      1,
+      6,
+      13,
+      16,
+      13,
+      6
+     ],
+     "saturated": false,
+     "gauge_rank": 7,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      2,
+      10
+     ],
+     "homs": [
+      1,
+      6,
+      13,
+      16,
+      13,
+      6
+     ],
+     "saturated": false,
+     "gauge_rank": 7,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      4,
+      0
+     ],
+     "homs": [
+      1,
+      4,
+      9,
+      12,
+      9,
+      4
+     ],
+     "saturated": false,
+     "gauge_rank": 5,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      4,
+      2
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      4,
+      4
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      4,
+      6
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      4,
+      8
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      6,
+      0
+     ],
+     "homs": [
+      1,
+      4,
+      9,
+      12,
+      9,
+      4
+     ],
+     "saturated": false,
+     "gauge_rank": 5,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      6,
+      2
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      6,
+      4
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      6,
+      6
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      8,
+      0
+     ],
+     "homs": [
+      1,
+      4,
+      9,
+      12,
+      9,
+      4
+     ],
+     "saturated": false,
+     "gauge_rank": 5,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      8,
+      2
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      8,
+      4
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      10,
+      0
+     ],
+     "homs": [
+      1,
+      4,
+      9,
+      12,
+      9,
+      4
+     ],
+     "saturated": false,
+     "gauge_rank": 5,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    },
+    {
+     "pq": [
+      10,
+      2
+     ],
+     "homs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6
+     ],
+     "saturated": true,
+     "gauge_rank": 7,
+     "excess": [
+      3,
+      3
+     ],
+     "excess_way2": [
+      3,
+      3
+     ]
+    },
+    {
+     "pq": [
+      12,
+      0
+     ],
+     "homs": [
+      1,
+      4,
+      9,
+      12,
+      9,
+      4
+     ],
+     "saturated": false,
+     "gauge_rank": 5,
+     "excess": [
+      1,
+      1
+     ],
+     "excess_way2": [
+      1,
+      1
+     ]
+    }
+   ]
+  },
+  "E5": {
+   "(4, 8)": "INTERSECTION_ONLY",
+   "(6, 6)": "INTERSECTION_ONLY",
+   "(0, 2)": "INTERSECTION_ONLY",
+   "(0, 4)": "INTERSECTION_ONLY"
+  },
+  "E6": {
+   "(4, 8)": [
+    "SEMISIMPLE_TRIPLE",
+    "SEMISIMPLE_TRIPLE"
+   ],
+   "(6, 6)": [
+    "SEMISIMPLE_TRIPLE",
+    "SEMISIMPLE_TRIPLE"
+   ],
+   "(0, 2)": [
+    "SEMISIMPLE_TRIPLE",
+    "SEMISIMPLE_TRIPLE"
+   ],
+   "(0, 4)": [
+    "SEMISIMPLE_TRIPLE",
+    "SEMISIMPLE_TRIPLE"
+   ]
+  },
+  "E7": {
+   "sectors": {
+    "(4, 8)": {
+     "N_dim": 1,
+     "swap": [
+      1,
+      1
+     ],
+     "base_rank_genuine": 2,
+     "base_rank_gauge": 4,
+     "base_rank_joint": 5,
+     "hom_rank_genuine": 3,
+     "S_inv": 3,
+     "S_even": 3
+    },
+    "(6, 6)": {
+     "N_dim": 1,
+     "swap": [
+      1,
+      0
+     ],
+     "base_rank_genuine": 2,
+     "base_rank_gauge": 4,
+     "base_rank_joint": 5,
+     "hom_rank_genuine": 3,
+     "S_inv": 3,
+     "S_even": 0
+    }
+   },
+   "way2_theorem_control": {
+    "(0, 4)": {
+     "N_dim": 1,
+     "swap_eig": [
+      0.9999999999999986,
+      -4.163336342344337e-17
+     ],
+     "saved_swap_consistent": true,
+     "ranks": {
+      "0": {
+       "n_hom": 1,
+       "rank": 1
+      },
+      "1": {
+       "n_hom": 2,
+       "rank": 2
+      },
+      "2": {
+       "n_hom": 5,
+       "rank": 5
+      },
+      "3": {
+       "n_hom": 8,
+       "rank": 8
+      },
+      "4": {
+       "n_hom": 5,
+       "rank": 5
+      },
+      "5": {
+       "n_hom": 2,
+       "rank": 2
+      }
+     },
+     "injective": true
+    },
+    "(2, 2)": {
+     "N_dim": 1,
+     "swap_eig": [
+      -0.9999999999999993,
+      -2.7755575615628914e-17
+     ],
+     "saved_swap_consistent": true,
+     "ranks": {
+      "0": {
+       "n_hom": 1,
+       "rank": 1
+      },
+      "1": {
+       "n_hom": 6,
+       "rank": 6
+      },
+      "2": {
+       "n_hom": 13,
+       "rank": 13
+      },
+      "3": {
+       "n_hom": 16,
+       "rank": 16
+      },
+      "4": {
+       "n_hom": 13,
+       "rank": 13
+      },
+      "5": {
+       "n_hom": 6,
+       "rank": 6
+      }
+     },
+     "injective": true
+    },
+    "(4, 2)": {
+     "N_dim": 1,
+     "swap_eig": [
+      1.0000000000000007,
+      1.1796119636642288e-16
+     ],
+     "saved_swap_consistent": true,
+     "ranks": {
+      "0": {
+       "n_hom": 1,
+       "rank": 1
+      },
+      "1": {
+       "n_hom": 6,
+       "rank": 6
+      },
+      "2": {
+       "n_hom": 15,
+       "rank": 15
+      },
+      "3": {
+       "n_hom": 20,
+       "rank": 20
+      },
+      "4": {
+       "n_hom": 15,
+       "rank": 15
+      },
+      "5": {
+       "n_hom": 6,
+       "rank": 6
+      }
+     },
+     "injective": true
+    }
+   },
+   "S_inv": {
+    "(4, 8)": 3,
+    "(6, 6)": 3
+   },
+   "S_even": {
+    "(4, 8)": 3,
+    "(6, 6)": 0
+   },
+   "theorem_injective_all": true
+  },
+  "teeth_kernel_at_shift_equals_gauge": {
+   "(4, 8)": true,
+   "(6, 6)": true,
+   "(0, 2)": true,
+   "(0, 4)": true
+  }
+ }
+}

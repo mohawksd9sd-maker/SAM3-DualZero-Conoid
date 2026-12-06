@@ -1,0 +1,6 @@
+gaps {'min_kept_sv': 2.828427124746187, 'max_dropped_sv': 1.5580845210524116e-07, 'rounds': 9}
+a1 E7 way2 (0,4): {'N_dim': 1, 'swap_eig': [0.9999999999999986, -4.163336342344337e-17], 'saved_swap_consistent': True, 'ranks': {'0': {'n_hom': 1, 'rank': 1}, '1': {'n_hom': 2, 'rank': 2}, '2': {'n_hom': 5, 'rank': 5}, '3': {'n_hom': 8, 'rank': 8}, '4': {'n_hom': 5, 'rank': 5}, '5': {'n_hom': 2, 'rank': 2}}, 'injective': True}
+gaps {'min_kept_sv': 1.4142135623730951, 'max_dropped_sv': 1.1356114570423654e-07, 'rounds': 7}
+a1 E7 way2 (2,2): {'N_dim': 1, 'swap_eig': [-0.9999999999999993, -2.7755575615628914e-17], 'saved_swap_consistent': True, 'ranks': {'0': {'n_hom': 1, 'rank': 1}, '1': {'n_hom': 6, 'rank': 6}, '2': {'n_hom': 13, 'rank': 13}, '3': {'n_hom': 16, 'rank': 16}, '4': {'n_hom': 13, 'rank': 13}, '5': {'n_hom': 6, 'rank': 6}}, 'injective': True}
+gaps {'min_kept_sv': 1.9999999999999978, 'max_dropped_sv': 1.549566415524576e-07, 'rounds': 9}
+a1 E7 way2 (4,2): {'N_dim': 1, 'swap_eig': [1.0000000000000007, 1.1796119636642288e-16], 'saved_swap_consistent': True, 'ranks': {'0': {'n_hom': 1, 'rank': 1}, '1': {'n_hom': 6, 'rank': 6}, '2': {'n_hom': 15, 'rank': 15}, '3': {'n_hom': 20, 'rank': 20}, '4': {'n_hom': 15, 'rank': 15}, '5': {'n_hom': 6, 'rank': 6}}, 'injective': True}
