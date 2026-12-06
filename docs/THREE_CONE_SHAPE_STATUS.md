@@ -1050,3 +1050,19 @@ Questions, controls and rules were committed before any code.
 1. The resolved geometry: twisted periods and the full zero-mode count.
 2. Whether the x = −1 matter-vev points survive with dynamical moduli in supergravity; re-read the image-sum prefactors.
 3. The doc 125 fourth point stays **parked, not closed**.
+
+## Update, doc 159: does matter live on the mirror-fixed branch? (December 2026)
+
+**What was asked.** Doc 102 ended with one loose end: in the cones over CP³ or SU(3)/T², does matter sit at the branch the mirror fixes? Reading docs 103–111 first showed that doc 103 already gave the three-branch picture and the chiral quiver; nothing had counted the matter on the mirror-fixed branch. Questions, controls and rules were committed before any code.
+
+**What came out.**
+- **On the mirror-fixed branch there is no chiral matter left.** Giving the mirror-fixed bridge a vev joins two stacks, and the cubic coupling then gives every remaining field a mass. Counted two ways for rings of 1 to 5 branes per stack. At the junction, chirality is intact.
+- **The mirror survives the quotient.** It is an antiholomorphic symmetry of the quotient quiver: it fixes one branch and swaps the other two.
+- **The CP³ quotient keeps no chiral matter at its branch point** (the check there is weaker, see the doc).
+
+**Verdict.** Matter at the junction only, within the doc 103 model (couplings only; no D-terms or resolution). The Z₂-fixed branch and the chiral sites do not coincide. **Not significant**; it formalises doc 103.
+
+**Open doors after doc 159:**
+1. A model with the geometry's D-terms and FI parameters.
+2. Other singularity families that put both at the same point.
+3. The doc 125 fourth point stays **parked, not closed**.
