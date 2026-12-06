@@ -647,6 +647,78 @@
     }
    ],
    "status": "PASS"
+  },
+  "(2, 12)": {
+   "pq": [
+    2,
+    12
+   ],
+   "dim": 3016,
+   "homs": [
+    1,
+    6,
+    13,
+    16,
+    13,
+    6
+   ],
+   "r1_pred": [
+    1,
+    6,
+    13,
+    16,
+    13,
+    6
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    0
+   ],
+   "gauge_rank": 7,
+   "finite_eigs": [
+    [
+     -24.0,
+     0.0
+    ],
+    [
+     17.0,
+     0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 17.0,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -24.0,
+     "excess1": 1,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
   }
  },
  "controls": {

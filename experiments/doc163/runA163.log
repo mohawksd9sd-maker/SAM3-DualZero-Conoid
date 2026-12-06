@@ -35,3 +35,6 @@ gaps {'min_kept_sv': 2.8284271247461863, 'max_dropped_sv': 5.480610549174181e-07
 doc162 build (10,4) done: dim 3080 cas=276.000000 (formula 276) bracket=3.2e-14 u2inv/swap-even=(1, 0) homs=[1, 6, 15, 20, 15, 6] dd=3.2e-13 orth=3.8e-15 (2657s, available 6939 MB)
 doc163 A (10,4): homs=[1, 6, 15, 20, 15, 6] r1_ok=True roots=13.1208 e=3/3 pred=3 PASS; -20.1208 e=3/3 pred=3 PASS eig_ok=True cons={'cas': True, 'dd': True, 'orth': True, 'bracket': True, 'sv_gap': True} status=PASS
 doc162 build (2,12) dim 3016 started (available 9251 MB)
+gaps {'min_kept_sv': 1.4142135623730923, 'max_dropped_sv': 6.311852328056415e-07, 'rounds': 27}
+doc162 build (2,12) done: dim 3016 cas=420.000000 (formula 420) bracket=7.2e-14 u2inv/swap-even=(1, 0) homs=[1, 6, 13, 16, 13, 6] dd=6.6e-13 orth=4.7e-15 (19460s, available 3897 MB)
+doc163 A (2,12): homs=[1, 6, 13, 16, 13, 6] r1_ok=True roots=17.0000 e=1/1 pred=1 PASS; -24.0000 e=1/1 pred=1 PASS eig_ok=True cons={'cas': True, 'dd': True, 'orth': True, 'bracket': True, 'sv_gap': True} status=PASS

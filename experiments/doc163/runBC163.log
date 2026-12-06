@@ -1,0 +1,2 @@
+doc163 BC main (4,8) at 13.0000: genuine=3 B=NO_SYMMETRY passing=1 n_res=[(1.325516734890676, 0.07773220743364716)] C=ALL_3_REAL realdim=3/3 compat=2.4e-15 leakQ=2.6e-15 homleak=2.1e-13
+doc163 BC main (6,6) at 12.0000: genuine=3 B=NO_SYMMETRY passing=1 n_res=[(1.32651620149019, 0.08246031991618732)] C=ALL_3_REAL realdim=3/3 compat=2.0e-15 leakQ=3.2e-15 homleak=2.1e-13
