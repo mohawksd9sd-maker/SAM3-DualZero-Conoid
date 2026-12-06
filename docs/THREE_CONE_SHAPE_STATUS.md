@@ -1105,3 +1105,20 @@ Questions, controls and rules were committed before any code.
 4. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
+
+## Update, doc 160: why the x = −1 matter points vanish in supergravity (December 2026)
+
+**What was asked.** Doc 158 found points with matter vevs at x = −1, but only in a simplified (global) version with one modulus held fixed. Follow-up: why do they vanish with gravity, and does a minimal, stated change bring them back without tuning? What would count as "forced" and "only with tuning" was committed before any code.
+
+**What came out.**
+- **Two reasons.** Letting the modulus move removes the points. With gravity, a matter vev at the special position would also need the superpotential to vanish, which fixes several flux parameters at once.
+- **Gravity has its own matter points.** They exist for every flux choice we tried, but sit at x = +1 or at arbitrary positions, never at x = −1.
+- **What brings x = −1 back:** one tuned relation between two fluxes, the one that makes the model shift-symmetric. Then x = −1 appears, together with x = +1, so it is not singled out. Changing the matter metric does not help, and D-terms remove the points.
+- **Control not fully met:** one planted-solution control failed as registered (see the doc), so the classification is tentative.
+
+**Verdict.** x = −1 only with tuning (one real condition), not selected over x = +1. **Not significant.**
+
+**Open doors after doc 160:**
+1. Whether flux quantisation allows the tuned relation, and anything that would choose x = −1.
+2. A derived matter metric; a better planted-solution control.
+3. The doc 125 fourth point stays **parked, not closed**.
