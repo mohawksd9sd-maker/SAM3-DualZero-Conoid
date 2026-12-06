@@ -1,0 +1,8 @@
+Doc 156, first pass of S3 (before the volume quadrature was refined). Kept for the record (see doc 156 Disclosures).
+The way-1 boundary integrals and the tube slopes were identical to the final run; only the way-2 Stokes volume integral differed.
+slow candidate: log-log slopes (R >= 20): B1_tube -1.000, B1_rest 1.051, B1_total 1.050, B1_volume 1.069, B2_tube -1.000, B2_rest 1.051; Stokes boundary-vs-volume max rel diff 4.71e-02
+   (volume vs boundary at R=320: -1.04058e+03 vs -9.95515e+02; the polar (rho, phi) quadrature with 24 x 24 nodes per segment under-resolved the thin brane tube and the r^-2 profile of F)
+fast control: log-log slopes (R >= 20): B1_tube -3.001, B1_rest 0.038, B1_total 0.038, B1_volume 0.039; Stokes max rel diff 1.32e-03
+S3 pass False  (only the pre-registered Stokes tolerance 1e-3 failed)
+Fix (not a change of any pre-registered number): volume integral redone in (r, s) coordinates with geometric r-segments; final Stokes agreement 6.9e-07 (slow) and 1.7e-04 (fast).
+Also before the final S1 run: the sign test 'star F = -F' compared a float to the integer -1 with ==, so S1 printed pass False although every number was fine; changed to |ratio + 1| < 1e-6.

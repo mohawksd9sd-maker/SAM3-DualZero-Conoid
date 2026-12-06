@@ -1,0 +1,33 @@
+S1 way1 (sympy): curl A - grad V 2.1e-17; dF 0.0e+00; *F+F 4.2e-17; *omega-omega 2.2e-16; |nabla omega| 1.4e-17; |nabla F| (control, must be nonzero) 0.034; ||F||^2 39.478418 (4 pi ell q = 39.478418)
+S1 way2 (engine, 4D): dF 1.5e-11; F vs exact 1.8e-12; *F = -1 F; lap F rel 1.2e-06; lap omega 1.7e-10; lap (1+r)F rel (control) 0.49; ||F||^2 quad 39.478365
+S1 7D: lap7_f_engine_vs_analytic 2.08e-10; lap7(f omega_a) - (lap f) omega_a rel 2.45e-10; control (1+r) f omega_a rel (must be large) 6.74e-01; lap7(I_a d f) - I_a d(lap f) rel 3.12e-10; control (1+r) I_a d f rel (must be large) 4.47e-01
+S1 pass True
+S2 way2 (7D engine): lap7(c F2) - (lap_t c) F rel 3.80e-06; lap7(c dt1^F) - (lap_t c) dt1^F rel 3.80e-06; harmonic c=1/|t| residual rel 9.21e-07; control (1+r)cF rel (must be large) 1.70e+00
+S2 Poisson (shell theorem): c(D) D / (Q/4pi) at D = 5..160: 1.000000, 1.000000, 1.000000, 1.000000, 1.000000, 1.000000
+S2 rates of |c F| for the F-sector tail c = Q/(4 pi D): face mu -1.0000 (pred -1), generic ray nu -2.9840 (pred -3), nu-(mu-2) = 0.0160; doc 151 scalar-sector control: mu = nu = -4
+S2 pass True
+S3 calibration: flux of t_i d_ti through S_12 = 315551119.566594, 3 Vol(B_12) = 315551046.282501, sigma = 1.000000
+S3[slow_c=Q/(4pi)(s^2+1)^-1/2] (118s)
+   R=    10  B1 tube -3.1681e-01 rest -2.2786e+01 total -2.31027e+01 vol -2.31027e+01 | B2 tube -3.1681e-01 rest -2.2786e+01 total -2.31027e+01 vol -2.31027e+01
+   R=    20  B1 tube -1.5824e-01 rest -5.3675e+01 total -5.38330e+01 vol -5.38330e+01 | B2 tube -1.5824e-01 rest -5.3675e+01 total -5.38330e+01 vol -5.38330e+01
+   R=    40  B1 tube -7.9102e-02 rest -1.1619e+02 total -1.16273e+02 vol -1.16273e+02 | B2 tube -7.9102e-02 rest -1.1619e+02 total -1.16273e+02 vol -1.16273e+02
+   R=    80  B1 tube -3.9549e-02 rest -2.4168e+02 total -2.41718e+02 vol -2.41718e+02 | B2 tube -3.9549e-02 rest -2.4168e+02 total -2.41718e+02 vol -2.41718e+02
+   R=   160  B1 tube -1.9774e-02 rest -4.9291e+02 total -4.92926e+02 vol -4.92925e+02 | B2 tube -1.9774e-02 rest -4.9291e+02 total -4.92926e+02 vol -4.92925e+02
+   R=   320  B1 tube -9.8870e-03 rest -9.9550e+02 total -9.95515e+02 vol -9.95515e+02 | B2 tube -9.8870e-03 rest -9.9550e+02 total -9.95515e+02 vol -9.95515e+02
+   log-log slopes (R >= 20): B1_tube -1.000, B1_rest 1.051, B1_total 1.050, B1_volume 1.050, B2_tube -1.000, B2_rest 1.051; Stokes boundary-vs-volume max rel diff 6.86e-07
+S3[fast_control_c=Q/(4pi)(s^2+1)^-1] (114s)
+   R=    10  B1 tube -3.2094e-03 rest -1.9314e+00 total -1.93458e+00 vol -1.93457e+00 | B2 tube -3.2094e-03 rest -1.9314e+00 total -1.93458e+00 vol -1.93457e+00
+   R=    20  B1 tube -3.9688e-04 rest -2.1926e+00 total -2.19301e+00 vol -2.19301e+00 | B2 tube -3.9688e-04 rest -2.1926e+00 total -2.19301e+00 vol -2.19301e+00
+   R=    40  B1 tube -4.9478e-05 rest -2.3285e+00 total -2.32854e+00 vol -2.32854e+00 | B2 tube -4.9478e-05 rest -2.3285e+00 total -2.32854e+00 vol -2.32854e+00
+   R=    80  B1 tube -6.1807e-06 rest -2.3976e+00 total -2.39761e+00 vol -2.39761e+00 | B2 tube -6.1807e-06 rest -2.3976e+00 total -2.39761e+00 vol -2.39761e+00
+   R=   160  B1 tube -7.7246e-07 rest -2.4325e+00 total -2.43246e+00 vol -2.43242e+00 | B2 tube -7.7246e-07 rest -2.4325e+00 total -2.43246e+00 vol -2.43242e+00
+   R=   320  B1 tube -9.6554e-08 rest -2.4503e+00 total -2.45030e+00 vol -2.44989e+00 | B2 tube -9.6554e-08 rest -2.4503e+00 total -2.45030e+00 vol -2.44989e+00
+   log-log slopes (R >= 20): B1_tube -3.001, B1_rest 0.038, B1_total 0.038, B1_volume 0.038, B2_tube -3.001, B2_rest 0.038; Stokes boundary-vs-volume max rel diff 1.67e-04
+   slow: B1_total / (Q^2 ell q R) = -0.7354, -0.8568, -0.9253, -0.9618, -0.9806, -0.9903  (prediction -> 1/(4pi)*... see doc)
+S3 term table (Stokes volume integrals over rho<20; a = dc^V^-1 eta part, b = c F part; channel0 = dt123, channel1 = sum dt_a^omega_a): dX_a^dX_a^phi_channel0: +1.8009e-25; dX_a^dX_a^phi_channel1: +1.7793e-12; dX_a^dX_b^phi_channel0: +2.0333e-12; dX_a^dX_b^phi_channel1: -8.9145e-13; dX_b^dX_b^phi_channel0: -5.3833e+01; dX_b^dX_b^phi_channel1: +0.0000e+00
+S3 (F-sector candidates) pass True
+S3fast scalar-sector X = I_a d f from the doc 151 solution (0.8 s): tube (r=1) slopes f -4.03, fs -5.04, fr -6.05, fss -6.04, frr -6.03, fsr -7.06; bulk diagonal f -3.99, fs -4.98, fr -5.00, fss -5.95, frr -6.02, fsr -5.99
+S3fast bound exponents |X||dX| x area: tube -9.07 (pred <= -6), bulk -5.93 (pred <= -4)
+S3fast pass True
+S3 fast control: |B1_total(R=320)| = 2.4503 vs ||F||^2 int c^2 d^3t = 2.4674 (ratio 0.9931)
+OUTCOME SLOW_SECTOR_FOUND_CONDITION_NEEDED [284.3 s]
