@@ -1,0 +1,842 @@
+{
+ "sectors": {
+  "(14, 0)": {
+   "pq": [
+    14,
+    0
+   ],
+   "dim": 680,
+   "homs": [
+    1,
+    4,
+    9,
+    12,
+    9,
+    4
+   ],
+   "r1_pred": [
+    1,
+    4,
+    9,
+    12,
+    9,
+    4
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    0
+   ],
+   "gauge_rank": 5,
+   "finite_eigs": [
+    [
+     -19.38238017,
+     -0.0
+    ],
+    [
+     12.38238017,
+     0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 12.38238017426859,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -19.38238017426859,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(16, 0)": {
+   "pq": [
+    16,
+    0
+   ],
+   "dim": 969,
+   "homs": [
+    1,
+    4,
+    9,
+    12,
+    9,
+    4
+   ],
+   "r1_pred": [
+    1,
+    4,
+    9,
+    12,
+    9,
+    4
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    1
+   ],
+   "gauge_rank": 5,
+   "finite_eigs": [
+    [
+     -21.39553017,
+     -0.0
+    ],
+    [
+     14.39553017,
+     0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 14.39553016817328,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -21.39553016817328,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(18, 0)": {
+   "pq": [
+    18,
+    0
+   ],
+   "dim": 1330,
+   "homs": [
+    1,
+    4,
+    9,
+    12,
+    9,
+    4
+   ],
+   "r1_pred": [
+    1,
+    4,
+    9,
+    12,
+    9,
+    4
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    0
+   ],
+   "gauge_rank": 5,
+   "finite_eigs": [
+    [
+     -23.40602924,
+     -0.0
+    ],
+    [
+     16.40602924,
+     0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 16.40602923739438,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -23.40602923739438,
+     "excess1": 1,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(0, 14)": {
+   "pq": [
+    0,
+    14
+   ],
+   "dim": 1240,
+   "homs": [
+    1,
+    2,
+    5,
+    8,
+    5,
+    2
+   ],
+   "r1_pred": [
+    1,
+    2,
+    5,
+    8,
+    5,
+    2
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    1
+   ],
+   "gauge_rank": 3,
+   "finite_eigs": [
+    [
+     -25.32315284,
+     0.0
+    ],
+    [
+     18.32315284,
+     0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 18.323152842795196,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -25.323152842795196,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(0, 16)": {
+   "pq": [
+    0,
+    16
+   ],
+   "dim": 1785,
+   "homs": [
+    1,
+    2,
+    5,
+    8,
+    5,
+    2
+   ],
+   "r1_pred": [
+    1,
+    2,
+    5,
+    8,
+    5,
+    2
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    1
+   ],
+   "gauge_rank": 3,
+   "finite_eigs": [
+    [
+     -28.16272491,
+     -0.0
+    ],
+    [
+     21.16272491,
+     -0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 21.16272491027705,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -28.16272491027705,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(12, 2)": {
+   "pq": [
+    12,
+    2
+   ],
+   "dim": 1976,
+   "homs": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6
+   ],
+   "r1_pred": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    1
+   ],
+   "gauge_rank": 7,
+   "finite_eigs": [
+    [
+     -19.6322658,
+     -0.0
+    ],
+    [
+     12.6322658,
+     -0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 12.632265804901678,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false,
+     "predicted": 3,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -19.632265804901678,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false,
+     "predicted": 3,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(0, 18)": {
+   "pq": [
+    0,
+    18
+   ],
+   "dim": 2470,
+   "homs": [
+    1,
+    2,
+    5,
+    8,
+    5,
+    2
+   ],
+   "r1_pred": [
+    1,
+    2,
+    5,
+    8,
+    5,
+    2
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    1
+   ],
+   "gauge_rank": 3,
+   "finite_eigs": [
+    [
+     -31.0,
+     -0.0
+    ],
+    [
+     24.0,
+     -0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 24.0,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -31.0,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(14, 2)": {
+   "pq": [
+    14,
+    2
+   ],
+   "dim": 2835,
+   "homs": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6
+   ],
+   "r1_pred": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    0
+   ],
+   "gauge_rank": 7,
+   "finite_eigs": [
+    [
+     -21.61767093,
+     -0.0
+    ],
+    [
+     14.61767093,
+     0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 14.617670931993437,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false,
+     "predicted": 3,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -21.617670931993437,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false,
+     "predicted": 3,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(10, 4)": {
+   "pq": [
+    10,
+    4
+   ],
+   "dim": 3080,
+   "homs": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6
+   ],
+   "r1_pred": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    0
+   ],
+   "gauge_rank": 7,
+   "finite_eigs": [
+    [
+     -20.12077014,
+     0.0
+    ],
+    [
+     13.12077014,
+     0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 13.120770138594661,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false,
+     "predicted": 3,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -20.12077013859466,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false,
+     "predicted": 3,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  }
+ },
+ "controls": {
+  "(4, 8)": {
+   "pq": [
+    4,
+    8
+   ],
+   "dim": 2415,
+   "homs": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6
+   ],
+   "r1_pred": [
+    1,
+    6,
+    15,
+    20,
+    15,
+    6
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    1
+   ],
+   "gauge_rank": 7,
+   "finite_eigs": [
+    [
+     -20.0,
+     -0.0
+    ],
+    [
+     13.0,
+     -0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {
+    "cas": true,
+    "dd": true,
+    "orth": true,
+    "bracket": true,
+    "sv_gap": true
+   },
+   "roots": [
+    {
+     "root": 13.0,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false,
+     "predicted": 3,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -20.0,
+     "excess1": 3,
+     "kernel_at_shift": 7,
+     "grey1": false,
+     "excess2": 3,
+     "grey2": false,
+     "predicted": 3,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(0, 2)": {
+   "pq": [
+    0,
+    2
+   ],
+   "dim": 14,
+   "homs": [
+    1,
+    2,
+    5,
+    8,
+    5,
+    2
+   ],
+   "r1_pred": [
+    1,
+    2,
+    5,
+    8,
+    5,
+    2
+   ],
+   "r1_ok": true,
+   "swap": [
+    1,
+    1
+   ],
+   "gauge_rank": 3,
+   "finite_eigs": [
+    [
+     -8.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0
+    ]
+   ],
+   "eig_ok": true,
+   "consistency": {},
+   "roots": [
+    {
+     "root": 1.0,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -8.0,
+     "excess1": 1,
+     "kernel_at_shift": 3,
+     "grey1": false,
+     "excess2": 1,
+     "grey2": false,
+     "predicted": 1,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  },
+  "(2, 0)": {
+   "pq": [
+    2,
+    0
+   ],
+   "dim": 10,
+   "homs": [
+    1,
+    4,
+    7,
+    8,
+    7,
+    4
+   ],
+   "r1_pred": null,
+   "r1_ok": true,
+   "swap": [
+    1,
+    0
+   ],
+   "gauge_rank": 5,
+   "finite_eigs": [],
+   "eig_ok": false,
+   "consistency": {},
+   "roots": [
+    {
+     "root": 0.0,
+     "excess1": 0,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 0,
+     "grey2": false,
+     "predicted": 0,
+     "label": "PASS",
+     "teeth": true
+    },
+    {
+     "root": -7.0,
+     "excess1": 0,
+     "kernel_at_shift": 5,
+     "grey1": false,
+     "excess2": 0,
+     "grey2": false,
+     "predicted": 0,
+     "label": "PASS",
+     "teeth": true
+    }
+   ],
+   "status": "PASS"
+  }
+ }
+}
