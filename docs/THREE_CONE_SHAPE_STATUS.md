@@ -66,6 +66,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 151 | Doc 148 next step, pre-registered (f6f8e60) before any code. (1) Two-weight test on the model around one brane: fading rate along the brane μ = m − 1 for a bending of degree m (and −2, −3, … singular), rate away from it ν = μ − 2, no root in (−2, 0); the FHN window holds exactly μ = 0, the 3 rigid shifts per brane, 9 in all, as doc 121 counted (quadrature vs closed form 3e-15; non-harmonic control breaks). (2) On R³ × Taub-NUT, decaying harmonic functions fade at the bulk rate −4 along the brane too (flat control 7e-4; the infinite-circle control differs, −5 vs −2.5). Doc 122's boundary terms on the tubes fade at rate −7 against −4. | WINDOW_EXISTS_AND_TUBE_TERMS_VANISH in the tested linear model; docs 121–122 stay conditional (no G₂ theorem); not significant |
 | 156 | Doc 151 follow-up on the remaining form sectors and doc 122's boundary leftovers, pre-registered (b258825, amended at b20636b with a corrected control prediction, both before any code). (1) Every sector reducible to a scalar problem (all parallel-form sectors and the 1-forms I_a df) fades at −4 along the brane; the one sector built on Taub-NUT's single square-integrable harmonic 2-form F fades only like 1/D (rate −1 along the brane, −3 on generic rays, the lower end of the FHN window), exactly (Δ(cF) = (Δ_t c)F, two ways). (2) Both integrations by parts of KL Lemma 4.75 checked term by term (boundary vs volume 7e-7): on the tubes every term vanishes (slopes −1, −3, ≤ −9), but on the bulk of the end any deformation with an F-component in dX leaves a boundary term that grows like R or tends to a constant. The continuum part of Λ²₋ was not solved. | SLOW_SECTOR_FOUND_CONDITION_NEEDED: tubes fine, one extra condition in the F-sector (no F-component of dX / zero tail charge, not computed); docs 121–122 stay conditional; not significant |
 | 157 | Doc 156 open door 1, pre-registered (55cf9e0) before any code: does doc 122's actual deformation have an F-part in dX (is the tail charge zero)? The obstruction element ξ has no F-part (it is pure Λ²₇, F is pure Λ²₁₄; two ways to 2e-12). The F-part of dX is the F-component of the torsion, and for the bending form a_i dt^i∧F that torsion is exactly (div a) dt₁₂₃∧F (coefficient +1, checked against the nonlinear Θ to 2e-11). Doc 122's order-ε bending cancels it by its own equation (zero by construction); the actual bending has zero monopole tail charge and a dipole 1/r tail that sits in Λ³₂₇, so it does not feed f or X. | F_PART_ZERO_AT_ORDER_EPS__HIGHER_ORDER_OPEN: doc 156's extra condition holds at order ε; order ε² needs the second-order fields (parked); docs 121–122 stay conditional; not significant |
+| 161 | Doc 157 open door 2, first committed locally as doc 158 (before any code) and renumbered because 158–160 were taken; criteria on this branch at facbaf2. F×non-F cross terms of both Lemma 4.75 integrations by parts, and the linear coupling of the F-sector with the parallel sectors. (cF)∧β∧dt₁₂₃ = −c ⟨F,β⟩ vol (3e-12); this term vanishes iff β is orthogonal to F. The Hodge Laplacian and the linearised torsion do not mix sectors (Θ' linearity 5e-12; F-component of dΘ'(parallel) is 3e-9 of the F-sector size; wrong controls fail). Every tested mixed boundary term vanishes as R→∞ (Schwartz already 0 at R=10; harmonic tail slopes −2.0 to −3.0; dipole 4-form against that tail −5.8), on the tubes and the rest; a control with an F-component grows like R² (Stokes 9e-7). Order ε² was not started. | CROSS_TERMS_VANISH_NO_LINEAR_MIXING: at order ε, Lemma 4.75's mixed boundary terms vanish in the tested face model; no linear mixing; docs 121–122 stay conditional; not significant |
 
 ## What was ruled out
 
@@ -1066,3 +1067,24 @@ Questions, controls and rules were committed before any code.
 1. A model with the geometry's D-terms and FI parameters.
 2. Other singularity families that put both at the same point.
 3. The doc 125 fourth point stays **parked, not closed**.
+
+## Update, doc 161: do the mixed F×non-F boundary terms vanish, and do the sectors mix? (December 2026)
+
+**What was asked.** Doc 156 checked the F×F terms of the leftover boundary step and found they grow unless dX has no F-part. Doc 157 showed that the actual order-ε bending has no such F-part, and that its 4-form is a dipole. Do the mixed terms — that 4-form against a non-F field — vanish far out? And do the linear operators mix the two sectors? Criteria were committed before any code (first as a local doc 158, then as facbaf2 after a renumber because docs 158–160 had been taken). Order ε² was not started.
+
+**What was found.**
+- **The mixed 7-form is present only when the 2-form has an F-part.** (cF)∧β∧dt₁₂₃ equals −c ⟨F, β⟩ times the volume, checked two ways to 3·10⁻¹². The other channel of φ contributes nothing for TN 2-forms.
+- **The two sectors do not mix at the linear level.** The Laplacian and the linearised torsion both preserve the split (to 10⁻⁷ or better). A parallel field produces no F-torsion. The deliberately wrong controls fail, so the test can see mixing if it is there. Quadratic mixing is order ε² and was not computed.
+- **The mixed boundary terms vanish.** Against a rapidly decaying non-F field they are already 0 at radius 10. Against a 1/D⁴ harmonic tail they fade at rate −2 to −3 (and −6 for the dipole 4-form of the actual bending). The tubes fade faster still. A control whose dX has an F-part grows like R², so the test has teeth. The first pass used an axisymmetric quadrature that does not apply to every field; every boundary term was rerun with a full angular grid (disclosed in doc 161).
+- **Not started.** Order ε², which needs the second-order fields parked in doc 155.
+
+**Verdict.** CROSS_TERMS_VANISH_NO_LINEAR_MIXING within the tested linear model. At order ε, the leftover boundary step of doc 122 has no extra mixed contribution. Docs 121–122 stay conditional. Not significant on its own.
+
+**Open doors after doc 161:**
+1. The F-torsion source at order ε², which needs h₂ (doc 155's parked door).
+2. The continuum part of the anti-self-dual 2-forms (doc 156 door 2).
+3. A proof of the two-speed theory for G₂; watch for FHN's promised paper.
+4. Everything listed after docs 148, 150, 153, 155, 156 and 159 stays open; door one's global solve is paid (ask first); doc 139 stays reserved.
+5. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
