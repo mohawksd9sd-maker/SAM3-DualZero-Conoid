@@ -65,6 +65,7 @@ The target is a seven-dimensional space with **G₂ holonomy**, the kind of spac
 | 147 | Doc 134 open door 1: S-duality on T0 dropped, so Dorey's constant C is free (pre-registered, 820fb89). (a) With C one free number, a tuned double zero (W = 0 and ∂W/∂T0 = 0) needs a flat point of e_k: exactly one exists in the strip Im T0 ∈ [0.25, 6], up to shift and mirror, at T0 = ±0.388 + 0.372i with C = 0.094 ∓ 0.349i (two ways: findroot and argument principle, agreeing cell by cell). It sits at Im T0 = 0.372 (g² ≈ 34), outside validity; none for Im T0 ≥ 1. With two free numbers (c₀ + c₁q or c₀ + c₁E₂) a double zero can be tuned anywhere, so nothing is selected. No flux-quantisation or tadpole limit on C found within the framework. A tuned double zero is supersymmetric Minkowski with T₁–T₃ flat. (b) Proven within the framework for any C(τ): V > 0 except at double zeros and V scales as λ⁻⁹ in the volumes, so no non-supersymmetric critical point; 384 numeric searches agree. Doc 134 reproduced at C = 0. | computed two ways; not significant; door parked |
 | 151 | Doc 148 next step, pre-registered (f6f8e60) before any code. (1) Two-weight test on the model around one brane: fading rate along the brane μ = m − 1 for a bending of degree m (and −2, −3, … singular), rate away from it ν = μ − 2, no root in (−2, 0); the FHN window holds exactly μ = 0, the 3 rigid shifts per brane, 9 in all, as doc 121 counted (quadrature vs closed form 3e-15; non-harmonic control breaks). (2) On R³ × Taub-NUT, decaying harmonic functions fade at the bulk rate −4 along the brane too (flat control 7e-4; the infinite-circle control differs, −5 vs −2.5). Doc 122's boundary terms on the tubes fade at rate −7 against −4. | WINDOW_EXISTS_AND_TUBE_TERMS_VANISH in the tested linear model; docs 121–122 stay conditional (no G₂ theorem); not significant |
 | 156 | Doc 151 follow-up on the remaining form sectors and doc 122's boundary leftovers, pre-registered (b258825, amended at b20636b with a corrected control prediction, both before any code). (1) Every sector reducible to a scalar problem (all parallel-form sectors and the 1-forms I_a df) fades at −4 along the brane; the one sector built on Taub-NUT's single square-integrable harmonic 2-form F fades only like 1/D (rate −1 along the brane, −3 on generic rays, the lower end of the FHN window), exactly (Δ(cF) = (Δ_t c)F, two ways). (2) Both integrations by parts of KL Lemma 4.75 checked term by term (boundary vs volume 7e-7): on the tubes every term vanishes (slopes −1, −3, ≤ −9), but on the bulk of the end any deformation with an F-component in dX leaves a boundary term that grows like R or tends to a constant. The continuum part of Λ²₋ was not solved. | SLOW_SECTOR_FOUND_CONDITION_NEEDED: tubes fine, one extra condition in the F-sector (no F-component of dX / zero tail charge, not computed); docs 121–122 stay conditional; not significant |
+| 157 | Doc 156 open door 1, pre-registered (55cf9e0) before any code: does doc 122's actual deformation have an F-part in dX (is the tail charge zero)? The obstruction element ξ has no F-part (it is pure Λ²₇, F is pure Λ²₁₄; two ways to 2e-12). The F-part of dX is the F-component of the torsion, and for the bending form a_i dt^i∧F that torsion is exactly (div a) dt₁₂₃∧F (coefficient +1, checked against the nonlinear Θ to 2e-11). Doc 122's order-ε bending cancels it by its own equation (zero by construction); the actual bending has zero monopole tail charge and a dipole 1/r tail that sits in Λ³₂₇, so it does not feed f or X. | F_PART_ZERO_AT_ORDER_EPS__HIGHER_ORDER_OPEN: doc 156's extra condition holds at order ε; order ε² needs the second-order fields (parked); docs 121–122 stay conditional; not significant |
 
 ## What was ruled out
 
@@ -1007,5 +1008,28 @@ Questions, controls and rules were committed before any code.
 3. A proof of the two-speed (quasi-fibred-boundary) theory for G₂; watch for FHN's promised paper.
 4. Everything listed after docs 148, 150, 153 and 155 stays open; door one's global solve is paid (ask first); doc 139 stays reserved.
 5. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
+
+## Update, doc 157: does doc 122's actual deformation carry the slow F-part? (December 2026)
+
+**What was asked.** Doc 156 found that one sector of the brane-tube shape fades only like 1/D, and that doc 122's proof step needs the deformation to have no part in it. Does the real deformation have such a part? Criteria committed before any code (55cf9e0); code and results 757b776; write-up ad68ef0.
+
+**What was found.**
+- **The obstruction element has no such part.** By type, the slow sector and the obstruction element are orthogonal at every point (checked two ways).
+- **The slow part of the torsion is exactly the brane-bending equation.** For a bending of the brane position, the torsion in the slow sector is exactly the divergence of the displacement (coefficient 1, checked against the full nonlinear formula to 2·10⁻¹¹). A bend that is divergence-free produces none.
+- **Doc 122's actual bending cancels it at order ε, and its tail is harmless here.** It cancels because doc 122's bending equation says so (so this is a consistency check, not new evidence). The bending's tail has zero monopole charge (the two kinks are mirror images with opposite sign); what remains is a dipole tail 1/r that lies in a type of form which does not feed the quantities the lemma uses.
+- **Not decided.** At order ε² the same condition is again one Poisson equation per brane, which can be solved, but its source needs the second-order fields that nobody has written down (doc 155 parked them). The cross terms between the slow part and the other parts in doc 156's boundary integral were not checked. The step that identifies doc 122's source with this torsion is an assumption.
+- **Disclosed.** Two badly scaled thresholds in the test code were fixed after the first pass (numbers unchanged); the order-ε zero is by construction.
+
+**Verdict.** F_PART_ZERO_AT_ORDER_EPS__HIGHER_ORDER_OPEN within the tested linear model. Docs 121–122 stay conditional. Not significant on its own.
+
+**Open doors after doc 157:**
+1. The F-torsion source at order ε², which needs h₂ (doc 155's parked door).
+2. The cross terms between the F-sector 4-form and the other parts of dX (small, free).
+3. The continuum part of the anti-self-dual 2-forms (doc 156 door 2).
+4. A proof of the two-speed theory for G₂; watch for FHN's promised paper.
+5. Everything listed after docs 148, 150, 153, 155 and 156 stays open; door one's global solve is paid (ask first); doc 139 stays reserved.
+6. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
