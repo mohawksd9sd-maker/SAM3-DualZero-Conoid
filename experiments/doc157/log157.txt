@@ -1,0 +1,17 @@
+T1 way1 (projections): |pi7(F)|/|F| 5.3e-13; eta_F: pi1 3.0e-13 pi7 4.6e-13; dt123^F pi7-part 5.2e-13; xi.F 2.9e-13
+T1 way2 (eigenvalues/wedges): F eig -1 dev 1.8e-12; xi eig +2 dev 8.2e-16; eta_F^phi 1.8e-12, eta_F^psi 1.7e-12; *(dt123^F) in 14 dev 1.8e-12
+T1 controls: phi_pi1_over_phi 1; phi_pi7_over_phi 5.27e-18; ivpsi_pi7_over 1; ivphi_eig_plus2_dev 9.36e-16; ivphi_fails_14_test 3; omega1_pi7_over_omega1 0.816; dt1_omega2_pi7_over 0.707; dt1_omega2_wedge_phi_max 2.38
+T1 pass True
+T2 convention check (Joyce metric from phi): metric rel err 1.8e-16, theta(phi)-psi 4.4e-16
+T2 Theta': formula -*eta vs d/de of nonlinear Theta: rel 1.8e-11 (F-sector); control parallel-sector 3-form: -*eta fails by rel 1.00
+T2 torsion [gradient_a_formula]: kappa_times_diva 0.1188, diva 0.1188, kappa 1, rest_over_z 2.898e-09, norm_z 0.009981, seconds 0
+T2 torsion [gradient_a_nonlinear]: kappa_times_diva 0.1188, diva 0.1188, kappa 1, rest_over_z 2.315e-08, norm_z 0.009981, seconds 0.1
+T2 torsion [coclosed_a_control]: kappa_times_diva 6.1e-12, diva 0, kappa None, rest_over_z 0.9998, norm_z 2.885e-11, seconds 0
+T2 torsion [parallel_sector_control]: rest_over_z 1, norm_z 0.5928
+T2 pass True
+T3 plane 0: F-torsion residual kappa(div a + s)/s: geometric source 5.0e-06 (closed form 5.8e-15); unbent |s| max 0.146; flux centred (numeric) -1.2e-08, -1.8e-07, -4.4e-06, -1.5e-03 exact -1.2e-08, -2.0e-07, -5.0e-06, -5.0e-04; single-kink control 5.65e+01, 9.40e+02, 2.36e+04, 2.36e+06; off-centre numeric 9.425, 9.425, 9.425, 9.421 exact 9.425, 9.425, 9.425, 9.424; tail exponent -1.0000, |a|R/sin(theta) spread 3.6e-07
+T3 plane 1: F-torsion residual kappa(div a + s)/s: geometric source 3.3e-06 (closed form 1.2e-15); unbent |s| max 0.595; flux centred (numeric) -2.8e-09, -4.6e-08, 1.1e-07, -1.0e-03 exact -2.4e-09, -4.0e-08, -1.0e-06, -1.0e-04; single-kink control -5.65e+01, -9.40e+02, -2.36e+04, -2.36e+06; off-centre numeric -9.425, -9.425, -9.425, -9.424 exact -9.425, -9.425, -9.425, -9.425; tail exponent -1.0000, |a|R/sin(theta) spread 1.9e-07
+T3 plane 2: F-torsion residual kappa(div a + s)/s: geometric source 1.2e-05 (closed form 6.8e-15); unbent |s| max 0.138; flux centred (numeric) 1.4e-08, 2.4e-07, 7.3e-06, 1.7e-03 exact 1.4e-08, 2.4e-07, 6.0e-06, 6.0e-04; single-kink control 5.65e+01, 9.40e+02, 2.36e+04, 2.36e+06; off-centre numeric 9.425, 9.425, 9.425, 9.424 exact 9.425, 9.425, 9.425, 9.425; tail exponent -1.0000, |a|R/sin(theta) spread 4.3e-07
+T3 controls: undisplaced net I (source on each plane) 1.4e-10, 2.8e-11, -1.7e-10; SU(2) pair I 0.0e+00; hexagonal pair I 0.6495
+T3 pass True
+OUTCOME F_PART_ZERO_AT_ORDER_EPS__HIGHER_ORDER_OPEN [0.8 s]

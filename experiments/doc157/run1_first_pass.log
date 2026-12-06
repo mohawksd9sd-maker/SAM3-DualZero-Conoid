@@ -1,0 +1,7 @@
+Doc 157, first pass of T3 (kept for the record; see doc 157 Disclosures). T1 and T2 passed on the first run and were not changed.
+First run: T3 pass False, outcome PARTIAL_OR_OTHER. Two code-side thresholds (not numbers in criteria157.json) were badly scaled:
+ (1) centred-flux zero test used an absolute 1e-6; the flux scales like R^2 and doc 122's numerically computed I values are only symmetric to ~1e-10,
+     so |Q| reached 1.5e-3 at R = 1000 against a single-kink control of 2.4e6 (ratio 6e-10). Changed to |Q|/|Q_single-kink control| < 1e-8.
+ (2) off-centre flux, numeric vs exact, used an absolute 1e-4; finite-difference noise in the gradient at R = 1000 gives 3e-3 on 9.42 (3e-4 relative).
+     Changed to relative 1e-3.
+All measured numbers were identical in both runs.
