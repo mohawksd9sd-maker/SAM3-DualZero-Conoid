@@ -140,6 +140,7 @@ Ranked by how much each could change the picture. Nothing here is closed.
 - **Author:** Shawn Lee Dykes (originator). No company affiliation.
 - **Concept DOI (all versions):** [10.5281/zenodo.24868109](https://doi.org/10.5281/zenodo.24868109)
 - **Latest version DOI:** [10.5281/zenodo.24869806](https://doi.org/10.5281/zenodo.24869806)
+- **Newer version (6 December 2026, v2026.12.06, includes section 7):** [10.5281/zenodo.24887495](https://doi.org/10.5281/zenodo.24887495). The concept DOI above always points to the newest version.
 - Repository: https://github.com/mohawksd9sd-maker/SAM3-DualZero-Conoid (see also [`../CITATION.cff`](../CITATION.cff)).
 
 Suggested form: *Dykes, S. L. (2026). SAM3-DualZero-Conoid: three-cone G₂ tests and findings. Zenodo. https://doi.org/10.5281/zenodo.24868109*
