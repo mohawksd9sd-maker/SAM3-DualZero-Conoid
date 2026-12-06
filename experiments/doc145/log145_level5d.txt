@@ -1,0 +1,6 @@
+X feasible: True; designated: X
+gauge D: agree 4.16e-10 contour 1.8e-10 fit 2.5e-11 cond 1.74e+02 pass=False deviation=False disagree=[] maxqr=5.8e-10 (712.2s)
+gauge X: agree 2.77e-10 contour 3.5e-12 fit 9.7e-14 cond 1.74e+02 pass=True deviation=False disagree=[] maxqr=5.8e-11 (6187.9s)
+main_optional D: agree 7.75e-10 contour 7.6e-13 fit 2.1e-13 cond 1.74e+02 pass=True deviation=False disagree=[] maxqr=2.1e-10 (2174.1s)
+main_optional X: agree 7.66e-10 contour 1.8e-14 fit 2.0e-13 cond 1.74e+02 pass=True deviation=False disagree=[] maxqr=1.8e-10 (7021.9s)
+outcome: SURVIVES_ORDER_5

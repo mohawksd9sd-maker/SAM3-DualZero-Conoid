@@ -1,0 +1,32 @@
+{
+ "theta_rel_diff_main_level1_inputs": [
+  5.417068292012966e-16,
+  6.120522339208808e-16,
+  6.495708233972212e-16,
+  8.1259212974838795e-16,
+  6.45681777776215e-16,
+  4.28061150238484e-16
+ ],
+ "theta_rel_diff_gauge_level5_inputs": [
+  4.3025652029323666e-16,
+  4.2054744094373577e-16,
+  3.7712857108107834e-16
+ ],
+ "level2_cauchy": [
+  {
+   "X_vs_D": 1.0059895036478777e-14,
+   "X_vs_series": 3.894138007153169e-15
+  },
+  {
+   "X_vs_D": 9.308395882433679e-15,
+   "X_vs_series": 4.50426771289143e-15
+  }
+ ],
+ "secs_per_evaluation_X": 0.02105448246002197,
+ "secs_per_evaluation_D": 0.005761623382568359,
+ "projected_hours_gauge_X": 0.3743019104003906,
+ "rule_i_theta": true,
+ "rule_i_cauchy": true,
+ "rule_ii_time": true,
+ "X_feasible": true
+}

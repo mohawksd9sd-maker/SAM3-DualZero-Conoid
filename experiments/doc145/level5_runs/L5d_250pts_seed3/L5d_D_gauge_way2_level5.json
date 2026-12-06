@@ -1,0 +1,97 @@
+{
+ "tag": "gauge",
+ "level": 5,
+ "ns": 250,
+ "seed": 3,
+ "Npts": [
+  128,
+  256
+ ],
+ "rho": 0.12953976357825267,
+ "rho_rule": "sum",
+ "contour_N_vs_2N": 1.831450985460533e-10,
+ "fit_residual": 2.4926700825579375e-11,
+ "fit_cond": 173.91116090735284,
+ "max_rel_coeff_diff_vs_way1": 4.1583870877355743e-10,
+ "sectors": {
+  "(0, 0)": {
+   "residual_qr": 0.0,
+   "rhs_norm": 2.3754129387816264e-11,
+   "rhs_rel": 1.8056200524227852e-10,
+   "source_closed": true,
+   "agree_homogeneous_verdict": true
+  },
+  "(1, 1)": {
+   "residual_qr": 1.127333451135736e-11,
+   "rhs_norm": 0.5390059314197806,
+   "rhs_rel": 0.33700005618666834,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  },
+  "(2, 2)": {
+   "residual_qr": 1.2778708077931316e-11,
+   "rhs_norm": 1.4232973952257812,
+   "rhs_rel": 0.27532161938795086,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  },
+  "(3, 3)": {
+   "residual_qr": 6.841362458189461e-11,
+   "rhs_norm": 0.6291572463699245,
+   "rhs_rel": 0.11238447831744758,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  },
+  "(4, 4)": {
+   "residual_qr": 7.728646998194414e-11,
+   "rhs_norm": 0.6648505038117332,
+   "rhs_rel": 0.1409865015289627,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  },
+  "(5, 5)": {
+   "residual_qr": 5.799328992667882e-10,
+   "rhs_norm": 0.19036651063489196,
+   "rhs_rel": 0.030115588527502752,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  },
+  "(6, 6)": {
+   "residual_qr": 8.371949568334792e-11,
+   "rhs_norm": 1.6504878181086822,
+   "rhs_rel": 0.36039459872321034,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  },
+  "(7, 7)": {
+   "residual_qr": 2.617447417559789e-10,
+   "rhs_norm": 0.676440927890893,
+   "rhs_rel": 0.2896416180507095,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  },
+  "(8, 8)": {
+   "residual_qr": 3.7676744191750155e-10,
+   "rhs_norm": 0.49255954571406085,
+   "rhs_rel": 0.12772832740088158,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  },
+  "(9, 9)": {
+   "residual_qr": 4.994890200528843e-10,
+   "rhs_norm": 0.47382180865604645,
+   "rhs_rel": 0.20885345790738694,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  },
+  "(10, 10)": {
+   "residual_qr": 3.240542985248438e-10,
+   "rhs_norm": 0.9183363759741578,
+   "rhs_rel": 0.40807250436422776,
+   "source_closed": false,
+   "agree_homogeneous_verdict": true
+  }
+ },
+ "secs": 712.2,
+ "pass_": false
+}

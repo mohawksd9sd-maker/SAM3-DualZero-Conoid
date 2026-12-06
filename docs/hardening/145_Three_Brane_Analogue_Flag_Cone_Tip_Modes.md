@@ -195,3 +195,53 @@ Fifth order only, one mode switched on, local formal expansion at the tip, minim
 2. Everything in the list above stays open, with the doc 125 fourth point **parked, not closed**.
 
 *Still: not constructed, not disproven.*
+
+---
+
+# Addendum 4 (add-only, December 2026): the pre-registered gauge-control way-2 rerun (run L5d)
+
+**Originator: Shawn Dykes.** The text above, including the earlier level-5 addendum (outcome UNDETERMINED), is unchanged. This rerun was pre-registered before any L5d code: `experiments/doc145/criteria145_level5_addendum4.json` (commit f6f4c47). Code and results: `level5d_145.py`, `assemble5d_145.py`, `results145_level5d.json`, `log145_level5d.txt`, `results145_level5d_validation.json`, `results145_level5d_validation_attempt1.json`, `level5_runs/L5d_250pts_seed3/`, driver `drivers/runL5d.sh`. Tests: `tests/test_doc145_level5d.py` (5). Free, local, at most 2 BLAS threads.
+
+## How addendum 4 treats the two evaluations (D versus X)
+
+Addendum 4 required two variants of the same way-2 check, and it named which one is the registered way 2 **before the run**:
+- **D** is the existing double-precision Hitchin map and contour (the same code as earlier runs).
+- **X** is an extended-precision copy of that same separately coded Hitchin map, in `numpy` longdouble / clongdouble (64-bit mantissa), used only if a pre-registered feasibility rule passed: Hitchin-map and level-2 Cauchy agreement with D to 1e-12, and a timing test projecting the full gauge X run to at most 3 hours.
+- **The designated (registered) way 2 is X if feasible, otherwise D.** "The verdict uses the designated run only; the other variant is reported alongside and cannot override it."
+- X was feasible (see the validation disclosure below), so **X is the registered way 2**. D is reported and does not decide the outcome.
+
+Every tolerance was left unchanged from addenda 1–3: fit residual ≤ 1e-10, fit condition ≤ 1e8, contour N vs 2N ≤ 1e-10, coefficient agreement with way 1 ≤ 1e-9 (the band (1e-9, 1e-7] is a reported deviation that still passes), identical solvable/unsolvable verdicts in all 11 sectors (QR residual ≤ 1e-8 meaning solvable).
+
+The outcome rule, also stated in advance: if the designated gauge run passes every one of those rules, then together with the existing way-1 results, the registered L5c main way-2 pass, and controls K1 and K4, the level-5 outcome is **SURVIVES_ORDER_5**. If it fails any rule, the outcome stays **UNDETERMINED**.
+
+## Verdict: SURVIVES_ORDER_5 (by those pre-stated rules). Not significant on its own.
+
+**Plain words.** At order 5 the main mode already solved in every sector by the first way, with ordinary powers of r and no log terms. The second way now also passes for the required gauge control, once it is evaluated in extended precision as addendum 4 registered. The same second way also still passes for the main mode. So, within this local formal expansion at the flag-cone tip, no obstruction to the symmetric three-brane mode was found through fifth order. That is the same kind of statement docs 137c–137f made, order by order, for the two-brane crossing. It says nothing about whether the finite-circle (ALC) three-brane geometry exists.
+
+## What was run
+Way 2 only, 250 independent sample points (seed 3, a fresh seed), contour N = 128 vs 256, same radius rule. Way 1 was not rerun; the comparison is to the committed L5b way-1 files.
+
+| run | coefficient agreement with way 1 (limit 1e-9) | contour N vs 2N (limit 1e-10) | fit residual (limit 1e-10) | fit condition (limit 1e8) | sector verdicts | result |
+|---|---|---|---|---|---|---|
+| **gauge X (designated)** | 2.77e-10 | 3.5e-12 | 9.7e-14 | 1.74e2 | all 11 agree; worst QR 5.8e-11 | **pass** |
+| gauge D (reported, not designated) | 4.16e-10 | **1.8e-10** | 2.5e-11 | 1.74e2 | all 11 agree; worst QR 5.8e-10 | **fails the contour rule** |
+| main D (optional) | 7.75e-10 | 7.6e-13 | 2.1e-13 | 1.74e2 | all 11 agree | pass |
+| main X (optional) | 7.66e-10 | 1.8e-14 | 2.0e-13 | 1.74e2 | all 11 agree | pass |
+
+The 250-point fit is well posed (condition 174, versus 1.4e4 at 140 points). Random-source, scaling, and way-1 controls from L5b still stand. The L5c main way-2 pass (with a reported 1.46e-9 deviation) also still stands; the optional main reruns here agree more tightly (7.7e-10) and do not replace it.
+
+## Disclosures
+- **Gauge D missed the contour check** (1.8e-10 against 1e-10). All other D numbers were inside tolerance, and every sector verdict agreed with way 1. Because X was feasible, addendum 4 says this miss is reported and does not override the designated X pass. The miss is the same contour shortfall that L5c had (1.3e-10 at 140 points); more sample points alone did not fix it. Extended precision did: the X contour error is 3.5e-12.
+- **Validation attempt 1 (test-setup fix).** The first feasibility check of X failed rule (i) on the level-2 Cauchy coefficient, at 1.5e-12 against 1e-12. The cause was the test, not the map: it compared X at N = 16 with D at N = 32, so the difference was contour aliasing. The file is kept as `results145_level5d_validation_attempt1.json`. The test was then run with the same N = 32 on both sides (no tolerance changed). Attempt 2 passed: Hitchin-map X vs D at 8e-16 or better; Cauchy X vs D at 1.0e-14 and X vs the exact series at 3.9e-15; projected time 0.37 hours, under the 3-hour cap. That is the recorded feasibility result.
+- **Timing projection versus wall time.** The 0.37-hour figure timed only the Hitchin-map evaluation. The X contour helper also re-evaluated 512 points on the 2N call (a wasteful cache miss, valid arithmetic). Gauge X took 1 hour 43 minutes (6,188 s, finished 8:58 PM CST); main X took 1 hour 57 minutes. Both were still under the 3-hour cap, and addendum 4 has no separate overrun rule once X has started. The run was left to finish.
+- No tolerance was loosened. Seed 3 and 250 points were pre-registered. All four L5d files are kept.
+
+## Limits
+Fifth order only, one mode switched on, local formal expansion at the tip, minimum-norm choices. Nothing here concerns the finite-circle (ALC) geometry, which is paid-scale and needs Shawn's approval. Nothing is called significant.
+
+## Open doors (additions; the lists above stand)
+1. Order 6 and beyond (needs irreps up to (12,12), dimension about 2,100, and more memory).
+2. The other modes listed after the original doc 145, and the finite-circle three-brane (ALC) solve (paid, only with Shawn's approval).
+3. The doc 125 fourth point stays **parked, not closed**.
+
+*Still: not constructed, not disproven.*
