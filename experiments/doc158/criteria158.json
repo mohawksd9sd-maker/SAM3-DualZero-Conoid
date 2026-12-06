@@ -1,0 +1,34 @@
+{
+ "doc": "158",
+ "title": "Docs 131-133 leftover doors in the T7/S3 orbifold: mixed and twisted periods, membrane-instanton rigidity and zero modes, stabilising Phi1 and Phi2, matter vevs through the triangle Yukawa",
+ "originator": "Shawn Dykes",
+ "source": "doc 131 open doors 3-4, doc 132 open door 2, doc 133 open door 4, doc 126 open door 3 (matter vevs); leftover-tests list item 7",
+ "framework": "T7/S3 flat G2 orbifold of doc 131 (joyce131.py), doc 130/131 N=1 supergravity toy (K = -3 log Vol7 slice form), doc 133 per-torus triangle fluxes. Negatives mean 'not found within this framework'.",
+ "questions": {
+  "M1a": "The 3 mixed untwisted periods: is the doc 130/131 diagonal slice a consistent truncation (d Vol7 / d P_mixed = 0 on the slice), and is the 7-period Kahler metric positive definite there?",
+  "M1b": "Off-diagonal twisted periods: how many singular T3 loci (and so twisted 3-forms, 3 per locus) does T7/S3 have after identification by Gamma? Their Kahler potential beyond the orbifold point needs the resolution (doc 131 did not build it): PARK that part.",
+  "M2": "Triangle membrane instanton: (a) is it rigid (no deformations keeping its edges on the three planes)? (b) zero modes: b1 of the 3-sphere, stabiliser of the triangle in Gamma, charged zero modes at the corners. (c) Other flat associatives through the lattice: are any rigid?",
+  "M3": "Stabilising Phi1, Phi2 in the doc 130/131 supergravity toy extended to three brane moduli (X = s0 - (1/4) sum u_i^2/v_i), W = c + N0 T0 + sum Na_i T_i + sum ND_i Phi_i^2/T_i: (a) with only ND_3 on (doc 131/132 set-up), are Phi1, Phi2 flat at the SUSY vacua? (b) with all three ND_i on (doc 133 says allowed), are they fixed, and where? (c) does adding the untwisted flux remove doc 133's runaway for W_eff = A/(T1 T2 T3)?",
+  "M4": "Matter vevs through the triangle Yukawa: W = ND Phi^2/T + G(Phi, M), M = Q1 Q2 Q3. (a) Are powers of M the only gauge-invariant monomials (U(1)^3 charges of doc 131)? (b) Euler identity: sum Q_i dW/dQ_i = 3 M dG/dM = 0 at any SUSY point, so if Phi enters G only through X = e^{-A(Phi)} M, dW/dPhi = 2 ND Phi/T and Phi = 0. (c) With the sum over all image triangles (CIM-type), Y(Phi) = sum_m exp(i (Phi + m T L)^2 / T) = e^{i Phi^2/T} theta3(L Phi | T L^2/pi): its zeros give SUSY points with M != 0 at Phi* where Y(Phi*) = 0, M* = -2 ND Phi*/(T Y'(Phi*)). Where are they (prediction: position y = L/2, i.e. x = -1, from the theta3 zero at z = pi/2 + pi tau/2)? (d) Does any of this survive in the doc 131 J4 supergravity toy, with and without extra untwisted fluxes?"
+ },
+ "methods_two_ways": {
+  "M1a": "way 1 numerical gradient of the Hitchin volume along the 3 mixed directions at random slice points; way 2 search the 3456 block lattice automorphisms (hexagonal automorphisms per torus x sign of x7) for one that normalises Gamma, fixes every slice form and flips the mixed forms (which forces the gradient to vanish); metric: eigenvalues of the Hessian of -3 log Vol7",
+  "M1b": "way 1 count fixed T3 components of each reflection in Gamma (lattice Smith form, as doc 131 J1) and identify under conjugation by Gamma; way 2 count via orbit enumeration of fixed points on a discrete grid of T7",
+  "M2": "(a) way 1 rank of the 18x18 linear system for the three vertices (each on two planes); way 2 principal (Kahler) angles of each pair: number of zero angles = dim of intersection of tangent planes; (b) b1(S3) = 0 [P]; stabiliser by mapping the triangle vertices with all 6 elements; corner matter from doc 131 J4 selection rule; (c) enumerate flat 3-tori spanned by lattice directions on which phi has calibration value 1, compute b1 = 3 for flat T3",
+  "M3": "way 1 numerical SUSY F-term solutions (least squares, random starts) and null space of the real Jacobian; way 2 analytic: F_Phi_i = 2 ND_i Phi_i/T_i + K_Phi_i W with K_Phi_i proportional to Im Phi_i, so Phi_i = 0 solves, Re Phi_i is a shift (flat) direction iff ND_i = 0; runaway: homogeneity of W_eff broken by c + N.T, numerical search",
+  "M4": "(a) way 1 integer kernel of the charge matrix, way 2 brute-force enumeration of monomials up to total degree 9; (b) way 1 algebra, way 2 numerics: random polynomials g(X) of degree 1-4, random starts, record max |Phi| over SUSY solutions; (c) way 1 theta3 zero formula, way 2 numerical root finding of Y with the image sum truncated at |m| <= 12 and a direct F-term solve of the full W in (Phi, Q1, Q2, Q3); (d) numerical F-term search in the doc 131 J4 model (K with |Q|^2), single image vs image sum, and with c + N0 T0 + Na T added (complex c)"
+ },
+ "controls": {
+  "C1": "M1a: the diagonal-slice volume (P0^4 P1 P2 P3)^(1/3) of doc 131 reproduced",
+  "C2": "M2: a deliberately parallel pair of planes must show 3 zero angles (non-rigid) - the finder must detect it",
+  "C3": "M3: ND = 0 for a modulus must leave its Re part as an exact null direction",
+  "C4": "M4: single-image Y = e^{i Phi^2/T} (no zeros) must give Phi = 0 only (doc 131 J4 behaviour); a Phi-dependent prefactor control (G = (1 + b Phi) e^{-A} M) must break the Euler-identity conclusion (the method must see a non-zero Phi when the premise fails)"
+ },
+ "predictions": {"M1a": "consistent truncation (mixed gradient 0), metric positive definite", "M2": "rigid, b1 = 0, corners carry charged matter (Q^3)", "M3": "(a) Re Phi1, Re Phi2 flat; (b) all Phi_i fixed at 0 when ND_i != 0; (c) uncertain", "M4": "(b) Phi = 0; (c) zeros at y = L/2 (x = -1) with M != 0 in global SUSY; (d) uncertain - in the J4 model W != 0 at Phi* so F_T0 = K_T0 W is likely non-zero"},
+ "disclosure": "the theta3-zero mechanism in M4(c) was found analytically while writing these criteria, before any code",
+ "pass_rules": {"P1": "controls pass", "P2": "the two ways agree in every reported count/statement", "P3": "toy-level positives are reported as FOUND_WITHIN_TOY only; nothing is called significant unless it holds in the supergravity model as well and its assumptions are listed"},
+ "verdict_labels": ["M1a: CONSISTENT_TRUNCATION / MIXED_PERIODS_SOURCED / CHECK", "M1b: COUNTED; beyond-orbifold Kahler PARKED", "M2: RIGID_TWO_ZERO_MODES_PLUS_CORNER_MATTER / NOT_RIGID / CHECK", "M3: per case", "M4: per case: FOUND_WITHIN_TOY / NOT_FOUND / CHECK"],
+ "assumptions": ["[A] T7/S3 orbifold limit; no resolution", "[A] N=1 supergravity, K = -3 log Vol7 slice form extended with X = s0 - (1/4) sum u_i^2/v_i", "[A] per-torus triangle fluxes (doc 133)", "[A] CIM-type image sum for the triangle Yukawa with unit prefactor; [R not re-read] Cremades-Ibanez-Marchesano hep-th/0302105 theta-function Yukawas", "[A] U(1)^3 corner charges of doc 131"],
+ "wording_rule": "negatives are 'not found within F'; nothing closed; not significant unless it is",
+ "compute": "free, local, 2 BLAS threads, minutes"
+}
