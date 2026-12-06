@@ -3,13 +3,27 @@ message: "If you use or build on this work, please cite it as below."
 title: "SAM-3 Dual-Zero Conoid"
 authors:
   - family-names: Dykes
-    given-names: Shawn
+    given-names: "Shawn Lee"
 abstract: "SAM-3 / Dual-Zero framework, originated by Shawn Dykes: geometric and spectral research on a right conoid with Dual-Zero regularisation."
 repository-code: "https://github.com/mohawksd9sd-maker/SAM3-DualZero-Conoid"
 date-released: 2026-12-06
 type: software
 version: v2026.12.06
-doi: 10.5281/zenodo.24868110
+doi: 10.5281/zenodo.24868109
+license: CC-BY-SA-4.0
 identifiers:
   - type: doi
+    value: 10.5281/zenodo.24868109
+    description: "Concept DOI (all versions)"
+  - type: doi
     value: 10.5281/zenodo.24868110
+    description: "Version-specific DOI of v2026.12.05"
+  - type: doi
+    value: 10.5281/zenodo.24869806
+    description: "Version-specific DOI of v2026.12.05-2"
+  - type: doi
+    value: 10.5281/zenodo.24887495
+    description: "Version-specific DOI of v2026.12.06"
+  - type: doi
+    value: 10.5281/zenodo.24893463
+    description: "Version-specific DOI of the v2026.12.06-findings GitHub release (Zenodo version field still reads v2026.12.06)"
