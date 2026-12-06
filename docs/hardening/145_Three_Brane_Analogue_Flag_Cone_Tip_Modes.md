@@ -137,3 +137,61 @@ Main mode η₁: closed to 1.1e-14, d(Θ′η₁) = 0 to 2.2e-14, real up to a g
 Negatives here would mean **not found within the local formal-expansion framework at the flag-cone tip**. Nothing in this doc is a negative: within that framework, the expansion continues through fourth order.
 
 *Still: not constructed, not disproven.*
+
+---
+
+# Addendum (add-only, December 2026): order 5 of the flag-cone main mode
+
+**Originator: Shawn Dykes.** The text above is unchanged. This addendum was pre-registered before any level-5 code: `experiments/doc145/criteria145_level5_addendum.json` (commit 86b071b). Two later amendments were also committed before the runs they govern: addendum 2 (c262f8c) and addendum 3 (d700237). Code and results are in `experiments/doc145/` (`irrbig145.py`, `validate5_145.py`, `build5_145.py`, `level5_145.py`, `level5c_145.py`, `assemble5_145.py`, `results145_level5.json`, `log145_level5.txt`, `level5_runs/`, drivers in `drivers/`). Tests: `tests/test_doc145_level5.py` (5). All free, local, at most 2 BLAS threads.
+
+## Verdict: UNDETERMINED (by the pre-registered rules). Not "survives order 5", and not obstructed.
+
+**Plain words.** At order 5 (rate 5λ₁ = 10.894542) the main mode's equation was solved in every sector, from (0,0) to (10,10), with pure powers of r and no log term. That is the first of the two required ways. The second way agrees on every main-mode sector verdict and passes its rules for the main mode, with a precision deviation that the rules say to report. But the same second-way check on the pure-gauge control misses its registered precision limits, and the rules make that control mandatory. So the rules do not let me write SURVIVES_ORDER_5. No threshold was moved. Order 5 stays pre-registered, solved by one way, and **not confirmed by two ways**.
+
+## What was run
+- **New code only for memory.** The irreps (9,9) and (10,10) (dimensions 1000 and 1331) were built with a sparse, block-by-block construction (`irrbig145.py`). Before use it was checked against the doc-145 construction for (j,j), j = 1..6: same dimension, Casimir 4j²+8j (to 1e-9), and the same Hom_T dimensions, function-Laplacian values and 2-form spectrum (to 1e-8). All passed. Built (9,9) and (10,10) have Casimir exact to 5e-13 and d∘d = 0 to 3e-13.
+- **Run L5a (registered, 60 sample points): UNDETERMINED by its own control.** The pure-gauge control failed (worst residual 0.53) and so did the main mode (0.61). Cause: the fit has 1860 unknowns and 60 points gave rank 1830 (condition 5e16), so the fitted source was not unique. This is a sampling limit, not a statement about the geometry. The files are kept in `level5_runs/L5a_60pts/`.
+- **Run L5b (addendum 2: 120 points way 1, 140 points way 2).** Fit condition 3.0e3 (way 1) and 1.4e4 (way 2), full rank.
+  - **Way 1, main mode:** every sector homogeneous-solvable, worst residual 6.4e-10 (limit 1e-8). The (0,0) source is closed to round-off (relative 3.7e-12), as at lower levels; the other sectors have relative sources of 0.035 to 0.58.
+  - **Way 1, controls:** gauge homogeneous-solvable (worst 6.7e-11); scaling solvable; random sources fail in every sector (minimum residual 0.085, above the 1e-4 rule).
+  - **Way 2 at N = 64/128 contour points:** main-mode verdicts all agree; main coefficient agreement 1.6e-9; gauge contour N vs 2N 1.6e-10 (limit 1e-10) and its (5,5) residual 1.8e-8 (grey).
+- **Run L5c (addendum 3: way 2 only, N = 128/256, tolerances unchanged).**
+
+| | coefficient agreement way 1 vs way 2 (limit 1e-9; band to 1e-7 is a reported deviation) | contour N vs 2N (limit 1e-10) | way-2 fit | sector verdicts agree | result |
+|---|---|---|---|---|---|
+| main, rate 10.8945 | 1.46e-9 | 5.7e-13 | 2.0e-13 | all 11 sectors | pass, with deviation reported |
+| gauge control, rate 8.4233 | 9.6e-9 | 1.3e-10 | 1.7e-11 | 8 of 11: (5,5) 3.8e-8, (7,7) 1.2e-8, (8,8) 1.4e-8 exceed 1e-8 | **fails** |
+
+Way 1 residuals in those three gauge sectors are 6.7e-11, 1.4e-11 and 1.1e-11. So the controls rule K2 (gauge solvable both ways) fails, and the outcome is UNDETERMINED.
+
+## Diagnosis (our reading; not proven)
+- **Not N convergence.** Doubling the contour points from 64/128 to 128/256 did not move the numbers: main agreement 1.59e-9 → 1.46e-9; gauge contour 1.6e-10 → 1.3e-10; gauge agreement 6.1e-9 → 9.6e-9. If aliasing limited it, it would have dropped by orders of magnitude.
+- **Consistent with round-off growth plus conditioning.** The way-2 error grows level by level, together with the radius shrinking and the fit condition rising:
+
+| level | main agreement | gauge agreement | way-2 fit condition |
+|---|---|---|---|
+| 2 | 4e-14 | 5e-14 | 24 |
+| 3 | 3.5e-12 | 4.6e-13 | 130 |
+| 4 | 2.0e-10 | 4.5e-11 | 2.0e3 |
+| 5 | 1.5e-9 | 9.6e-9 | 1.4e4 |
+
+  The contour method divides by ρ⁵ (ρ = 0.07 main, 0.14 gauge), so round-off in the Hitchin map is amplified, and the least-squares fit amplifies it again by the condition number.
+- **Not a genuine mismatch, as far as the data show.** A real disagreement would show as O(1) differences. The largest coefficient difference is 1e-8 relative, the way-1 residuals are 1e-11, and obstructed or random sources give residuals of 0.09 to 0.6. The three failing gauge sectors sit at 1.2e-8 to 3.8e-8 against a 1e-8 line, which is noise-level. This is an inference from the sizes; it is not a proof, and the rules still call it UNDETERMINED.
+
+## Is a further free rerun allowed, and what would it be?
+The registered criteria do not contain another rerun, so one would need a new add-only addendum 4, committed first. A candidate, not started: **way 2 for the gauge control only** with about 250 independent sample points (lowers the fit condition, as 60 → 120 did for way 1) and, if wanted, an extended-precision contour evaluation, with every tolerance unchanged. Estimated cost: the L5c gauge run took 7 minutes at 140 points, so about 12 to 15 minutes at 250 points, with at most 2 BLAS threads and roughly 1 to 1.5 GB. If it fails again, the honest result stays UNDETERMINED. Nothing in this addendum authorises it; it is listed for Shawn's decision.
+
+## Disclosures
+- Order 5 needed three runs (L5a, L5b, L5c); all are kept and reported, not only the best.
+- Two settings changed after registration, each registered before its run: sample points 60 → 120/140 (addendum 2) and way-2 contour points 64/128 → 128/256 (addendum 3). No tolerance was loosened. The "precision deviation" band (1e-9 to 1e-7) is a pre-registered reporting rule from addendum 1.
+- Way 2 reuses η₁…η₄ from way 1, as stated for the lower levels.
+- Order 5 needed new irreps (9,9) and (10,10) built by new code; validation above.
+
+## Limits
+Fifth order only, one mode switched on, local formal expansion at the tip, minimum-norm choices. Nothing here concerns the finite-circle (ALC) geometry, which is paid-scale and needs Shawn's approval. Nothing is called significant.
+
+## Open doors (additions; the list above stands)
+1. A free addendum-4 rerun of the gauge-control way 2 (see above), then order 5 would read SURVIVES_ORDER_5 if it passes. Order 6 would need irreps up to (12,12), dimension about 2,100, and more memory.
+2. Everything in the list above stays open, with the doc 125 fourth point **parked, not closed**.
+
+*Still: not constructed, not disproven.*
