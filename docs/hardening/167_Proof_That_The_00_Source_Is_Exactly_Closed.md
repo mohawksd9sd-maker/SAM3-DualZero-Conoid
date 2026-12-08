@@ -55,3 +55,11 @@ Doc 145 measured the (0,0) closure as |D₄s|/(‖D₄‖|s|) ≤ 5e-12 at level
 - Disclosure 1 of doc 145 (the "source already closed" rule) is now justified by proof rather than added after the fact.
 - Limit: without the S₃ symmetry, the invariant 4-forms include separate ω_i∧ω_j terms, and the single test with X = r∂_r would not settle them alone. That case is not covered here.
 - This does not prove that a complete global G₂ metric exists. That is still not constructed and not disproven.
+
+## Addendum (same day): the non-symmetric case
+Checked by hand (calculation first drafted with outside help, then verified here). Without S₃, write S = r^a(x₁ω₂∧ω₃ + x₂ω₃∧ω₁ + x₃ω₁∧ω₂) + r^{a−1}dr∧(y ReΩ + z ImΩ).
+- On the homogeneous flag, dω_i = ReΩ for each i, so d(ω_i∧ω_j) = 0.
+- dS = r^{a−1} dr∧[c₁ω₂∧ω₃ + c₂ω₃∧ω₁ + c₃ω₁∧ω₂], with c_i = a x_i + 4z.
+- Lemma B with X = r∂_r gives c₁+c₂+c₃ = 0. With X tangent to F it gives nothing, because a (2,0)+(0,2) form wedged with a (2,2) form vanishes in complex dimension 3.
+- So Lemma B alone leaves the two trace-free combinations free. **Assumption A is genuinely needed** for this argument, not just convenient. With x₁ = x₂ = x₃ (S₃ symmetry) the single condition is exactly a c_k + 2c̃_k = 0 from Step 3, so the two computations agree.
+- Open: a proof that the source stays S₃-even at every order. This would follow if the S₃ action preserves φ_C and the seed mode, so that the whole expansion is S₃-equivariant. Not checked in this doc.
