@@ -63,3 +63,12 @@ Checked by hand (calculation first drafted with outside help, then verified here
 - Lemma B with X = r∂_r gives c₁+c₂+c₃ = 0. With X tangent to F it gives nothing, because a (2,0)+(0,2) form wedged with a (2,2) form vanishes in complex dimension 3.
 - So Lemma B alone leaves the two trace-free combinations free. **Assumption A is genuinely needed** for this argument, not just convenient. With x₁ = x₂ = x₃ (S₃ symmetry) the single condition is exactly a c_k + 2c̃_k = 0 from Step 3, so the two computations agree.
 - Open: a proof that the source stays S₃-even at every order. This would follow if the S₃ action preserves φ_C and the seed mode, so that the whole expansion is S₃-equivariant. Not checked in this doc.
+
+## Addendum 2 (same day): Assumption A reduced to a stated fact
+Checked by hand (first drafted with outside help).
+- The 3-cycle R_c in the Weyl group S₃ = N(T²)/T² acts on F from the right, commuting with the left SU(3) action. It permutes the root spaces cyclically and preserves J, so R_c*ω = ω and R_c*Ω = Ω. Extended by r ↦ r, it is an orientation-preserving diffeomorphism of C(F) with R_c*φ_C = φ_C.
+- Θ(φ) = *_φ φ is natural under orientation-preserving diffeomorphisms, and d commutes with pullback. By induction, if the seed η₁ is R_c-invariant, then every ηₘ can be chosen R_c-invariant (average a solution over Z₃), and every source S_k is R_c-invariant.
+- R_c commutes with projection to the (0,0) sector and cycles (ω₂∧ω₃, ω₃∧ω₁, ω₁∧ω₂). So R_c-invariance alone forces x₁ = x₂ = x₃. The transposition is **not needed**.
+- Doc 145's table lists the main mode as S₃-even, hence Z₃-even.
+- **Result:** with the seed mode Z₃-invariant (doc 145) and each order solved Z₃-invariantly, the (0,0) source is exactly closed at every order k ≥ 2, with no further assumption.
+- Not used: the outside draft's treatment of the transposition via r ↦ −r. It is not a map of the cone (r > 0), and r^a with irrational a is undefined for r < 0.
