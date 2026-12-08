@@ -45,3 +45,12 @@ An outside check (ChatGPT, verified here) worked out the weights:
 - **Repair (added here):** the rank of family (c) together with (a),(b) is the rank of a matrix whose entries are polynomial in λ. So independence either fails for every λ or only at finitely many λ, namely the roots of a nonzero minor. At λ = −9/2 the boundary term vanishes. Cartan exactness holds there (λ+4 and λ+5 are nonzero). Y would have vector weight −7/2, which is not the weight of any φ_C-preserving field: link automorphisms sit at λ = −1, and translations exist only for S⁶. So independence holds at λ = −9/2, and therefore at generic λ. **Step 4 stands for generic λ. [PROVEN, with this repair]**
 - **Correction to "Result":** the exceptional set is the finite set of roots of that minor. Those roots are algebraic numbers that are not known to be integers. So the claim that irrational kλ₁ automatically avoids them is **not proven** and is withdrawn. Whether rank drops at λ = kλ₁ is a direct numeric check in each built sector. It is added to Friday's (Dec 11) run alongside the collision check.
 - Updated reduction: all-orders continuation of the flag-cone main mode ⇐ (K) + non-resonance of kλ₁ + no rank drop of family (c) at kλ₁. The last two are both finite checks per sector.
+
+## Addendum 2 (December 8, 2026): radial split in Step 3 checked
+An outside check (ChatGPT, verified here) settled expert-check item 3:
+- Pointwise, Λ⁵ = Λ⁵₇ ⊕ Λ⁵₁₄. By Schur, P vanishes on Λ⁵₁₄ and is an isomorphism Λ⁵₇ → Λ⁶. A test vector confirms P ≠ 0.
+- In an orthonormal coframe, φ_C has r⁰ components and a weight-λ 5-form has r^λ components. So P(v) is a single 6-form of the same weight, λ′ = λ, with no mixing of powers of r. P involves no derivatives.
+- P is G-equivariant because g*φ_C = φ_C. Taking W-intertwiners of a compact group preserves surjectivity.
+- **So P: Ω⁵_W(λ) → Ω⁶_W(λ) is onto for every λ, and family (c) has dimension exactly d₀ + d₁. Step 3 [PROVEN] for all λ.**
+
+Remaining open items for H on the flag cone: fact (K) (exact citation/check), plus Friday's finite checks at λ = kλ₁ (non-resonance, and no rank drop of family (c)).
