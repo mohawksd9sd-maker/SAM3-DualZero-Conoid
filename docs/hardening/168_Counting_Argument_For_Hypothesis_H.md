@@ -54,3 +54,12 @@ An outside check (ChatGPT, verified here) settled expert-check item 3:
 - **So P: Ω⁵_W(λ) → Ω⁶_W(λ) is onto for every λ, and family (c) has dimension exactly d₀ + d₁. Step 3 [PROVEN] for all λ.**
 
 Remaining open items for H on the flag cone: fact (K) (exact citation/check), plus Friday's finite checks at λ = kλ₁ (non-resonance, and no rank drop of family (c)).
+
+## Addendum 3 (December 8, 2026): fact (K)
+An outside check (ChatGPT, verified here) worked through fact (K):
+1. **Gauge injectivity.** L_Xφ_C = 0 forces X to be Killing for g_C. For CP³ and SU(3)/T² (not round S⁶), the only such fields are link automorphisms of (ω, Ω), at one integer weight. The outside answers used different weight conventions, which gave −1 or +1, but either way it is a single integer. So X ↦ L_Xφ_C is injective away from a finite set. [PROVEN]
+2. **Gauge fixing.** Solve d*d(ι_Xφ_C) = d*η on W at weight λ. This is a square matrix polynomial in λ, so it is invertible except at finitely many λ provided it is invertible at one λ. The outside answer's positivity claim at λ = −7/2 was only sketched. [PLAUSIBLE; standard]
+3. **Discreteness.** Gauge-fixed solutions are harmonic on the cone and reduce to (λ+3)(λ+4) = eigenvalue of a link operator on W. This is the same root form already used in doc 146. So indicial roots are finite on each W. [PLAUSIBLE; standard]
+4. **Reference.** Karigiannis–Lotay, "Deformation theory of G₂ conifolds," Comm. Anal. Geom. 28(5) (2020), arXiv:1212.6457, §4. Docs 145/146 already rely on its Lemma 4.38. The exact proposition number for the full indicial-root statement is not confirmed here.
+
+**Status of H (flag cone), after addenda 1–3:** H_i is proven at generic λ in every sector, given standard cone deformation theory (K, as in Karigiannis–Lotay §4). What remains is finite and computable: at λ = kλ₁, confirm non-resonance and that family (c) keeps full rank. Both are on Friday's (Dec 11) run. This is still not a construction of a complete G₂ metric.
