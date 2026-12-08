@@ -63,3 +63,12 @@ An outside check (ChatGPT, verified here) worked through fact (K):
 4. **Reference.** Karigiannis–Lotay, "Deformation theory of G₂ conifolds," Comm. Anal. Geom. 28(5) (2020), arXiv:1212.6457, §4. Docs 145/146 already rely on its Lemma 4.38. The exact proposition number for the full indicial-root statement is not confirmed here.
 
 **Status of H (flag cone), after addenda 1–3:** H_i is proven at generic λ in every sector, given standard cone deformation theory (K, as in Karigiannis–Lotay §4). What remains is finite and computable: at λ = kλ₁, confirm non-resonance and that family (c) keeps full rank. Both are on Friday's (Dec 11) run. This is still not a construction of a complete G₂ metric.
+
+## Addendum 4 (December 8, 2026): the gauge-fixing step, completed
+An outside answer (ChatGPT) worked the gauge-fixing step. It was checked here, and one gap was closed with an argument added here.
+- **Gauge.** π₇(d*η̃) = 0. This gives d₁ + d₀ equations for d₁ + d₀ unknowns in X, so the counts match. [PROVEN]
+- **Operator.** X ↦ π₇ d* d(ι_Xφ_C) on weight-λ W-forms is a square matrix with entries polynomial in λ. The outside answer claimed it equals (2/3)ι_{ΔX}φ. That claim is not relied on here: in general a ∇(div X) term may also appear, and its cited Karigiannis–Lotay proposition numbers are unverified.
+- **Invertibility (argument added here).** As λ → ∞, the λ² coefficient of the matrix is the principal symbol of the operator at the radial covector ξ = dr. That symbol is σ(ξ)X = π₇ ι_ξ^♯(ξ ∧ ι_Xφ), up to sign. Then ⟨σ(ξ)X, ι_Xφ⟩ = |ξ ∧ ι_Xφ|². For X ≠ 0, ι_Xφ is a rank-6 2-form, so ξ ∧ ι_Xφ ≠ 0 for every ξ ≠ 0. So σ(dr) is injective, hence invertible, and the determinant is a nonzero polynomial in λ. **The gauge-fixing equation has a unique solution except at finitely many λ in each W. [PROVEN]**
+- **Exceptional roots.** They are roots of 1-form-Laplacian-type equations on L, for example (λ+1)(λ+5) = μ. Such roots can lie in quadratic fields, so whether kλ₁ avoids them is part of Friday's finite check, not automatic. The outside answer's "never hits" remark is not adopted.
+
+**Status of H (flag cone) after addenda 1–4:** H_i is proven at generic λ in every sector. Its only outside input is the discreteness of indicial roots (Karigiannis–Lotay §4, standard). What remains is Friday's (Dec 11) finite check at λ = kλ₁: non-resonance, no rank drop of family (c), and no gauge-operator root.
