@@ -38,3 +38,10 @@ Suppose ⟨ξ, G(u,v)⟩ = w(du) + w′(dv) for all (u,v).
 1. Fact (K) for these links, with exact citation.
 2. The reflected-weight bookkeeping in Step 4.
 3. That the equivariant bundle-map surjectivity in Step 3 survives the radial weight split (Ω^m = Λ^m ⊕ dr∧Λ^{m−1}).
+
+## Addendum (December 8, 2026): checking the Step 4 weight bookkeeping
+An outside check (ChatGPT, verified here) worked out the weights:
+- At fixed weight, the transpose of d: Ω⁴_W(λ) → Ω⁵_W(λ) is the codifferential plus an algebraic radial term proportional to (2λ+9)ι_{∂r}. So "transpose = 0 ⇒ d*η = 0" holds exactly only at λ = −9/2. The outside draft skipped over this term.
+- **Repair (added here):** the rank of family (c) together with (a),(b) is the rank of a matrix whose entries are polynomial in λ. So independence either fails for every λ or only at finitely many λ, namely the roots of a nonzero minor. At λ = −9/2 the boundary term vanishes. Cartan exactness holds there (λ+4 and λ+5 are nonzero). Y would have vector weight −7/2, which is not the weight of any φ_C-preserving field: link automorphisms sit at λ = −1, and translations exist only for S⁶. So independence holds at λ = −9/2, and therefore at generic λ. **Step 4 stands for generic λ. [PROVEN, with this repair]**
+- **Correction to "Result":** the exceptional set is the finite set of roots of that minor. Those roots are algebraic numbers that are not known to be integers. So the claim that irrational kλ₁ automatically avoids them is **not proven** and is withdrawn. Whether rank drops at λ = kλ₁ is a direct numeric check in each built sector. It is added to Friday's (Dec 11) run alongside the collision check.
+- Updated reduction: all-orders continuation of the flag-cone main mode ⇐ (K) + non-resonance of kλ₁ + no rank drop of family (c) at kλ₁. The last two are both finite checks per sector.
