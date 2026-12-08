@@ -245,3 +245,6 @@ Fifth order only, one mode switched on, local formal expansion at the tip, minim
 3. The doc 125 fourth point stays **parked, not closed**.
 
 *Still: not constructed, not disproven.*
+
+## Note added December 8, 2026
+Open Door 4 (why the (0,0) source is exactly closed) is **closed by doc 167**. It is proven from doc 146 Lemma B with X = r∂_r, given the U(2)×S₃ symmetry of the source. Nothing above was changed.
