@@ -70,3 +70,6 @@ Not done: no positive control on a known S³×S³ result, no re-run of the CP³ 
 Take the Z₃-symmetric rate-1 mode on S³×S³ (the sum over the three orderings of (2,0,0)). Run the same formal-series survival test as docs 137c–137e (levels 2–4). The outcome would say whether this mode is obstructed, survives with a log, or survives cleanly. Compare that with the CP³ mode's survival pattern.
 
 *Not constructed, not ruled out: no hidden match to the S³×S³ cone was found within the framework tested.*
+
+## Addendum (doc 166, same day)
+The modes in the table above are **closed-and-coclosed candidates**. They have not yet been filtered by the first-order torsion-free check or by the pencil kernel-jump test of doc 146. Doc 166 applied both to the rate-1 triplet, and to the rate-3 and rate-4 entries in the same irreps. They were **not found to pass**. The other rates are untested. The conclusion "no hidden match found within the framework tested" is unchanged, but the table should be read as a candidate list.
