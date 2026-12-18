@@ -1,0 +1,103 @@
+{
+ "N2_residual": 3.590885143830401e-13,
+ "generic_kernel": 5,
+ "generic_rankY": 19,
+ "rates": {
+  "1.424429": {
+   "lam": 1.424428900898052,
+   "kernel": 5,
+   "jump": 0,
+   "dimL": 19,
+   "rankY": 19,
+   "excess": 0,
+   "H_ii": true,
+   "grey": false,
+   "predicted_excess": 0
+  },
+  "2.848858": {
+   "lam": 2.848857801796104,
+   "kernel": 5,
+   "jump": 0,
+   "dimL": 19,
+   "rankY": 19,
+   "excess": 0,
+   "H_ii": true,
+   "grey": false,
+   "predicted_excess": 0
+  },
+  "4.273287": {
+   "lam": 4.273286702694156,
+   "kernel": 5,
+   "jump": 0,
+   "dimL": 19,
+   "rankY": 19,
+   "excess": 0,
+   "H_ii": true,
+   "grey": false,
+   "predicted_excess": 0
+  },
+  "5.697716": {
+   "lam": 5.697715603592208,
+   "kernel": 5,
+   "jump": 0,
+   "dimL": 19,
+   "rankY": 19,
+   "excess": 0,
+   "H_ii": true,
+   "grey": false,
+   "predicted_excess": 0
+  },
+  "7.122145": {
+   "lam": 7.12214450449026,
+   "kernel": 5,
+   "jump": 0,
+   "dimL": 19,
+   "rankY": 19,
+   "excess": 0,
+   "H_ii": true,
+   "grey": false,
+   "predicted_excess": 0
+  },
+  "8.546573": {
+   "lam": 8.546573405388312,
+   "kernel": 5,
+   "jump": 0,
+   "dimL": 19,
+   "rankY": 19,
+   "excess": 0,
+   "H_ii": true,
+   "grey": false,
+   "predicted_excess": 0
+  }
+ },
+ "homs_numeric": [
+  1,
+  4,
+  10,
+  14,
+  10,
+  4
+ ],
+ "homs_exact": [
+  1,
+  4,
+  10,
+  14,
+  10,
+  4
+ ],
+ "homs_match": true,
+ "dim": 429,
+ "low_dim": 70,
+ "inv_err": 2.0243714127854316e-11,
+ "orth_err": 8.691329321443379e-14,
+ "diag_spin_mult": {
+  "0": 1,
+  "2": 2,
+  "4": 3,
+  "6": 3,
+  "8": 3
+ },
+ "all_as_predicted": true,
+ "secs": 17.3
+}

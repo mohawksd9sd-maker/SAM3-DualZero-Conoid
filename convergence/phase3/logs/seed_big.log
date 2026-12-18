@@ -1,0 +1,13 @@
+06:04:32 (8, 6, 6) dim 441 low 140 homs [1, 6, 15, 20, 15, 6] match True genKer 7 rankY 28 N2 3.3e-13 inv 2.8e-12 nonzero {} ok True (120.0s)
+06:05:40 (8, 8, 4) dim 405 low 115 homs [1, 6, 15, 20, 15, 6] match True genKer 7 rankY 28 N2 3.4e-13 inv 5.6e-12 nonzero {} ok True (68.4s)
+06:08:01 (8, 8, 6) dim 567 low 147 homs [1, 6, 15, 20, 15, 6] match True genKer 7 rankY 28 N2 3.3e-13 inv 1.1e-11 nonzero {} ok True (140.5s)
+06:09:18 (10, 6, 6) dim 539 low 119 homs [1, 6, 14, 18, 14, 6] match True genKer 7 rankY 27 N2 3.3e-13 inv 6.6e-12 nonzero {} ok True (76.9s)
+06:10:23 (10, 8, 4) dim 495 low 110 homs [1, 6, 14, 18, 14, 6] match True genKer 7 rankY 27 N2 3.4e-13 inv 2.0e-12 nonzero {} ok True (65.7s)
+06:10:41 (12, 6, 4) dim 455 low 70 homs [0, 2, 5, 6, 5, 2] match True genKer 2 rankY 9 N2 2.6e-13 inv 1.9e-12 nonzero {} ok True (18.0s)
+06:14:14 (8, 8, 8) dim 729 low 165 homs [1, 6, 15, 20, 15, 6] match True genKer 7 rankY 28 N2 3.3e-13 inv 2.5e-11 nonzero {} ok True (212.2s)
+06:16:26 (10, 8, 6) dim 693 low 140 homs [1, 6, 15, 20, 15, 6] match True genKer 7 rankY 28 N2 3.3e-13 inv 1.4e-11 nonzero {} ok True (132.8s)
+06:17:41 (10, 10, 4) dim 605 low 115 homs [1, 6, 15, 20, 15, 6] match True genKer 7 rankY 28 N2 3.4e-13 inv 7.6e-12 nonzero {} ok True (74.4s)
+06:18:27 (12, 6, 6) dim 637 low 95 homs [1, 4, 10, 14, 10, 4] match True genKer 5 rankY 19 N2 3.5e-13 inv 7.4e-12 nonzero {} ok True (45.8s)
+06:19:11 (12, 8, 4) dim 585 low 95 homs [1, 4, 10, 14, 10, 4] match True genKer 5 rankY 19 N2 3.6e-13 inv 1.2e-11 nonzero {} ok True (44.4s)
+06:19:28 (12, 10, 2) dim 429 low 70 homs [1, 4, 10, 14, 10, 4] match True genKer 5 rankY 19 N2 3.6e-13 inv 2.0e-11 nonzero {} ok True (17.3s)
+EXIT 0 

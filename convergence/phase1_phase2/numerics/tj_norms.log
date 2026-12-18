@@ -1,0 +1,83 @@
+built a=0 inv_err 0.0e+00 N2 5.9e-13 (0s)
+built a=2 inv_err 8.9e-16 N2 4.3e-13 (0s)
+built a=4 inv_err 5.1e-15 N2 4.5e-13 (0s)
+built a=6 inv_err 3.3e-14 N2 4.3e-13 (0s)
+built a=8 inv_err 2.5e-13 N2 4.2e-13 (1s)
+built a=10 inv_err 8.8e-13 N2 4.0e-13 (1s)
+built a=12 inv_err 4.1e-12 N2 3.9e-13 (1s)
+built a=14 inv_err 1.3e-11 N2 3.9e-13 (2s)
+built a=16 inv_err 8.7e-11 N2 3.8e-13 (2s)
+built a=18 inv_err 8.2e-11 N2 3.8e-13 (2s)
+built a=20 inv_err 4.3e-10 N2 3.7e-13 (3s)
+built a=22 inv_err 1.0e-09 N2 3.7e-13 (3s)
+built a=24 inv_err 1.2e-09 N2 3.7e-13 (3s)
+built a=26 inv_err 9.0e-09 N2 3.7e-13 (3s)
+built a=28 inv_err 8.4e-09 N2 3.7e-13 (3s)
+built a=30 inv_err 8.9e-09 N2 3.7e-13 (4s)
+built a=32 inv_err 1.5e-08 N2 3.6e-13 (4s)
+built a=34 inv_err 2.8e-08 N2 3.6e-13 (4s)
+built a=36 inv_err 4.0e-08 N2 3.6e-13 (5s)
+built a=38 inv_err 6.3e-08 N2 3.6e-13 (5s)
+built a=40 inv_err 9.0e-08 N2 3.6e-13 (6s)
+built a=42 inv_err 3.1e-07 N2 3.6e-13 (6s)
+built a=44 inv_err 1.6e-07 N2 3.6e-13 (7s)
+built a=46 inv_err 6.3e-07 N2 3.6e-13 (7s)
+built a=48 inv_err 8.1e-07 N2 3.6e-13 (8s)
+built a=50 inv_err 1.2e-06 N2 3.6e-13 (9s)
+built a=52 inv_err 1.8e-06 N2 3.6e-13 (10s)
+built a=54 inv_err 3.8e-06 N2 3.6e-13 (12s)
+built a=56 inv_err 2.6e-06 N2 3.6e-13 (13s)
+built a=58 inv_err 4.0e-06 N2 3.6e-13 (15s)
+built a=60 inv_err 3.6e-06 N2 3.6e-13 (17s)
+built a=62 inv_err 8.5e-06 N2 3.6e-13 (20s)
+built a=64 inv_err 1.1e-05 N2 3.6e-13 (22s)
+built a=66 inv_err 9.5e-06 N2 3.6e-13 (26s)
+built a=68 inv_err 2.7e-05 N2 3.6e-13 (29s)
+built a=70 inv_err 1.2e-05 N2 3.6e-13 (34s)
+built a=72 inv_err 2.4e-05 N2 3.6e-13 (39s)
+built a=74 inv_err 4.4e-05 N2 3.6e-13 (45s)
+built a=76 inv_err 5.8e-05 N2 3.6e-13 (52s)
+built a=78 inv_err 6.9e-05 N2 3.6e-13 (60s)
+built a=80 inv_err 5.3e-05 N2 3.6e-13 (70s)
+j=2 rate 2.8489 max|T| 4.001 (a=2) nearest a=2 dist 1.4244 |T| there 4.001 gain_med 0.997 share 0.456 res 6.7e-01
+j=3 rate 4.2733 max|T| 11.200 (a=4) nearest a=4 dist 0.7267 |T| there 11.200 gain_med 2.686 share 0.483 res 6.6e-01
+j=4 rate 5.6977 max|T| 12.680 (a=4) nearest a=4 dist 0.6977 |T| there 12.680 gain_med 4.138 share 0.458 res 6.6e-01
+j=5 rate 7.1221 max|T| 8.175 (a=6) nearest a=6 dist 1.3883 |T| there 8.175 gain_med 1.864 share 0.472 res 6.7e-01
+j=6 rate 8.5466 max|T| 332.347 (a=6) nearest a=6 dist 0.0362 |T| there 332.347 gain_med 54.121 share 0.415 res 6.6e-01
+j=7 rate 9.9710 max|T| 8.744 (a=6) nearest a=6 dist 1.4606 |T| there 8.744 gain_med 1.899 share 0.428 res 6.6e-01
+j=8 rate 11.3954 max|T| 25.135 (a=8) nearest a=8 dist 0.6046 |T| there 25.135 gain_med 9.382 share 0.623 res 6.7e-01
+j=9 rate 12.8199 max|T| 19.408 (a=8) nearest a=8 dist 0.8199 |T| there 19.408 gain_med 5.201 share 0.392 res 6.5e-01
+j=10 rate 14.2443 max|T| 14.868 (a=10) nearest a=10 dist 1.2360 |T| there 14.868 gain_med 3.943 share 0.434 res 6.7e-01
+j=11 rate 15.6687 max|T| 101.177 (a=10) nearest a=10 dist 0.1885 |T| there 101.177 gain_med 22.196 share 0.392 res 6.6e-01
+j=12 rate 17.0931 max|T| 12.284 (a=10) nearest a=10 dist 1.6129 |T| there 12.284 gain_med 2.895 share 0.510 res 6.6e-01
+j=13 rate 18.5176 max|T| 50.768 (a=12) nearest a=12 dist 0.4379 |T| there 50.768 gain_med 9.999 share 0.523 res 6.6e-01
+j=14 rate 19.9420 max|T| 23.268 (a=12) nearest a=12 dist 0.9865 |T| there 23.268 gain_med 3.726 share 0.382 res 6.6e-01
+j=15 rate 21.3664 max|T| 23.935 (a=14) nearest a=14 dist 1.0614 |T| there 23.935 gain_med 7.365 share 0.520 res 6.5e-01
+j=16 rate 22.7909 max|T| 71.901 (a=14) nearest a=14 dist 0.3631 |T| there 71.901 gain_med 27.981 share 0.600 res 6.9e-01
+j=17 rate 24.2153 max|T| 16.982 (a=16) nearest a=16 dist 1.6828 |T| there 16.982 gain_med 3.598 share 0.540 res 6.7e-01
+j=18 rate 25.6397 max|T| 113.252 (a=16) nearest a=16 dist 0.2584 |T| there 113.252 gain_med 34.608 share 0.532 res 6.6e-01
+j=19 rate 27.0641 max|T| 25.718 (a=16) nearest a=16 dist 1.1660 |T| there 25.718 gain_med 4.227 share 0.366 res 6.6e-01
+j=20 rate 28.4886 max|T| 36.912 (a=18) nearest a=18 dist 0.8786 |T| there 36.912 gain_med 12.686 share 0.611 res 6.6e-01
+<work>/sam3-convergence/engine/tj_norms.py:42: RuntimeWarning: invalid value encountered in scalar divide
+  shares.append(float(abs(ystar.conj() @ f) / np.linalg.norm(f)))
+j=21 rate 29.9130 max|T| 60.710 (a=18) nearest a=18 dist 0.5459 |T| there 60.710 gain_med 16.844 share 0.578 res 1.0e+00
+j=22 rate 31.3374 max|T| 23.767 (a=20) nearest a=20 dist 1.4978 |T| there 23.767 gain_med 6.458 share 0.464 res 6.6e-01
+j=23 rate 32.7619 max|T| 494.620 (a=20) nearest a=20 dist 0.0734 |T| there 494.620 gain_med 136.765 share 0.481 res 7.3e-01
+j=24 rate 34.1863 max|T| 27.401 (a=20) nearest a=20 dist 1.3510 |T| there 27.401 gain_med 9.353 share 0.596 res 6.8e-01
+j=25 rate 35.6107 max|T| 57.025 (a=22) nearest a=22 dist 0.6919 |T| there 57.025 gain_med 19.323 share 0.533 res 6.5e-01
+j=26 rate 37.0352 max|T| 54.837 (a=22) nearest a=22 dist 0.7325 |T| there 54.837 gain_med 12.816 share 0.446 res 6.6e-01
+j=27 rate 38.4596 max|T| 32.538 (a=24) nearest a=24 dist 1.3099 |T| there 32.538 gain_med 6.149 share 0.385 res 1.5e+00
+j=28 rate 39.8840 max|T| 378.359 (a=24) nearest a=24 dist 0.1145 |T| there 378.359 gain_med 139.983 share 0.476 res 6.6e-01
+j=29 rate 41.3084 max|T| 28.623 (a=24) nearest a=24 dist 1.5389 |T| there 28.623 gain_med 11.157 share 0.606 res 6.6e-01
+j=30 rate 42.7329 max|T| 92.395 (a=26) nearest a=26 dist 0.5031 |T| there 92.395 gain_med 25.232 share 0.490 res 6.6e-01
+j=31 rate 44.1573 max|T| 51.228 (a=26) nearest a=26 dist 0.9213 |T| there 51.228 gain_med 16.670 share 0.572 res 6.6e-01
+j=32 rate 45.5817 max|T| 44.312 (a=28) nearest a=28 dist 1.1204 |T| there 44.312 gain_med 12.745 share 0.507 res 6.5e-01
+j=33 rate 47.0062 max|T| 165.598 (a=28) nearest a=28 dist 0.3041 |T| there 165.598 gain_med 34.231 share 0.388 res 6.6e-01
+j=34 rate 48.4306 max|T| 30.397 (a=30) nearest a=28 dist 1.7285 |T| there 29.551 gain_med 8.608 share 0.476 res 6.5e-01
+j=35 rate 49.8550 max|T| 170.985 (a=30) nearest a=30 dist 0.3129 |T| there 170.985 gain_med 45.367 share 0.316 res 6.5e-01
+j=36 rate 51.2794 max|T| 48.788 (a=30) nearest a=30 dist 1.1115 |T| there 48.788 gain_med 18.666 share 0.629 res 6.5e-01
+j=37 rate 52.7039 max|T| 60.953 (a=32) nearest a=32 dist 0.9297 |T| there 60.953 gain_med 17.225 share 0.543 res 6.6e-01
+j=38 rate 54.1283 max|T| 115.993 (a=32) nearest a=32 dist 0.4947 |T| there 115.993 gain_med 22.549 share 0.516 res 6.5e-01
+j=39 rate 55.5527 max|T| 38.693 (a=34) nearest a=34 dist 1.5464 |T| there 38.693 gain_med 10.344 share 0.555 res 6.6e-01
+j=40 rate 56.9772 max|T| 496.457 (a=34) nearest a=34 dist 0.1219 |T| there 496.457 gain_med 178.540 share 0.523 res 6.5e-01
+done 70.02265691757202

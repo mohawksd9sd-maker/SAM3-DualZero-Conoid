@@ -1,0 +1,19 @@
+{
+ "lam1": 1.424428900898052,
+ "D1_exact_vs_fd_max": 1.766364832178624e-12,
+ "first_order": {
+  "closed_rel": 1.0620835620917391e-14,
+  "dTheta_prime_rel": 1.53639370727952e-14,
+  "equivariance_residual": 7.290789795458048e-16,
+  "pi1_rel": 6.273121328739305e-15,
+  "pi7_rel": 4.525180889026681e-15,
+  "pass_": true
+ },
+ "sector2": {
+  "inv_err": 4.440892098500626e-16,
+  "kinv_err": 1.1102230246251565e-16,
+  "low": 9
+ },
+ "series_fast_vs_core137e_max_rel": 3.5212872902955887e-15,
+ "t2_vs_half_hessian_max_abs": 6.661369999642908e-16
+}

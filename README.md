@@ -1,8 +1,10 @@
 # SAM3-DualZero-Conoid
 
 > **Looking for the $G_2$ flag-cone deformation mode $C(\mathrm{SU}(3)/T^2)$ and convergence work?**
+> **Cleaner, standalone pure-mathematics version of the $G_2$ flag-cone work:** go to [`mohawksd9sd-maker/sam3-g2-flagcone`](https://github.com/mohawksd9sd-maker/sam3-g2-flagcone) (v1.1.0) to see the cleaner version, with the self-contained exposition in [`docs/00`](https://github.com/mohawksd9sd-maker/sam3-g2-flagcone/blob/main/docs/00_exposition_motivation_methodology.md).
 > See [`docs/FLAG_CONE_EXPOSITION_AND_CONVERGENCE.md`](docs/FLAG_CONE_EXPOSITION_AND_CONVERGENCE.md) and the standalone pure-mathematics repositories:
 > **Full exposition in this repository (motivation, main result, significance, and methodology in detail):** [`docs/FLAG_CONE_FULL_EXPOSITION.md`](docs/FLAG_CONE_FULL_EXPOSITION.md). Convergence of the formal series remains open.
+> **Convergence working record (Phases 1–4) in this repository:** [`convergence/`](convergence/README.md) holds the Phase 1 and Phase 2 reports, the Phase 3 report with its scripts, results and logs, and the Phase 4 report with its scripts, per-level results for N = 2 to 23 and Route B results. Convergence remains open (neither proved nor refuted).
 > - **Flag cone $C(\mathrm{SU}(3)/T^2)$** (exposition, methodology, all-orders non-resonance, flag-cone small-divisor scan to $j \le 10^7$): [`mohawksd9sd-maker/sam3-g2-flagcone`](https://github.com/mohawksd9sd-maker/sam3-g2-flagcone) (v1.1.0, Zenodo concept DOI [`10.5281/zenodo.25094186`](https://doi.org/10.5281/zenodo.25094186))
 > - **Companion cone $C(\mathbb{CP}^3)$**: [`mohawksd9sd-maker/sam3-g2-cp3cone`](https://github.com/mohawksd9sd-maker/sam3-g2-cp3cone) (v1.0.0, Zenodo DOI [`10.5281/zenodo.25108131`](https://doi.org/10.5281/zenodo.25108131))
 > - **Companion cone $C(S^3 \times S^3)$ & Phase 4 convergence / Route B study**: [`mohawksd9sd-maker/sam3-g2-s3s3cone`](https://github.com/mohawksd9sd-maker/sam3-g2-s3s3cone) (v1.1.0, Zenodo DOI [`10.5281/zenodo.25254812`](https://doi.org/10.5281/zenodo.25254812))

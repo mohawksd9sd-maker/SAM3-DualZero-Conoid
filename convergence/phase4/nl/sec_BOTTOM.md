@@ -1,0 +1,21 @@
+- **Route B did not fully close.** It is now reduced to three explicit lemmas, listed in section 6. Everything else in the chain is either proved or numerically verified with real numbers.
+  - Lemma A: a uniform large-Casimir bound for the model resolvent.
+  - Lemma NB: nonlinear admissibility with a cutoff.
+  - Lemma K: the explicit product (algebra) constant in the weighted b-Sobolev space.
+  - So the convergence/existence statement stays **[O]**, but it is conditional only on those three lemmas.
+- **Exact-cone resolvent on the Mellin line Re lam = mu [V]:**
+  - K-invariant problem at mu = 2 lam1: sup over tau and over sectors a = 2..60 of ||T(mu + i tau)|| = 4.0008.
+  - Over the general even sectors with labels sum <= 18 at mu = 1.9726: 10.4708, at (4,0,0).
+  - The supremum is always attained at tau = 0. Per-sector sups decrease to 1.0072 at a = 60.
+  - Small divisors do not appear on a fixed line Re lam = mu.
+- **Actual nonlinear recursion, computed to N = 23 [V]:**
+  - The worst-case small-divisor amplification never materializes. At the six near-resonant levels with dist < 0.45 (N = 6, 11, 13, 16, 18, 23), the actual gain is only 0.011% to 0.34% of the model worst case ||T_N||.
+  - For N = 6: ||T|| = 332.35, but actual gain = 0.493.
+  - For N = 23 (dist 0.0734): ||T|| = 494.62, but actual gain = 0.053, a 9300x suppression.
+  - For N >= 4, the actual gain in every sector is <= 1.31.
+  - Admissibility (Lemma B on actual sources) holds at every order, with mass-weighted residual <= 2.6e-6 (<= 6e-8 through N = 19).
+  - The trivial sector a = 0 is automatically closed: |d S_N| / (|D4| |S_N|) <= 5e-14 through N = 19, growing by accumulated round-off to 4e-9 at N = 23. This is consistent with the tau2 / Lambda^5_7 identity.
+- **Growth of the formal series:** ||eta_N|| grows geometrically, with ratio ||eta_N|| / ||eta_{N-1}|| = 1.6188 (N=10), 1.6746 (N=15), 1.7581 (N=23).
+  - The ratio is still creeping up, by +0.0135, +0.0126, +0.0113, +0.0103, +0.0096, +0.0092, +0.0087, +0.0082 over the last eight steps, so the increments are shrinking.
+  - The data cannot yet distinguish a finite limit (radius > 0; fit ~1.83-1.87) from slowly unbounded growth (the best fit over N = 16..23 is ratio = 1.157 + 0.192 ln N, rss 1.4e-6; next is R + c/N with R = 1.916, rss 5.1e-6; then a + bN, rss 2.0e-5).
+  - So convergence of the formal series is **not** established numerically. It is not refuted either.
