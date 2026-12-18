@@ -18,6 +18,10 @@ Since December 11, 2026, the $G_2$ cone deformation work originally developed in
 
 ---
 
+**Full exposition in this repository:** [`docs/FLAG_CONE_FULL_EXPOSITION.md`](FLAG_CONE_FULL_EXPOSITION.md) gives the motivation, main result, significance, and methodology in detail (five steps), matching `docs/00_exposition_motivation_methodology.md` of the standalone flag-cone repository.
+
+---
+
 ## Summary of the Flag-Cone Result and Convergence Status
 
 Status labels: **[P]** proven, **[C]** computed numerically, **[O]** open.
